@@ -1,271 +1,522 @@
-<!-- ===== RP MIRACLE | INICIO | FOOTER GLOBAL (PROTOCOLO 01) ===== -->
+<!-- ===== RP MIRACLE | INICIO | FOOTER GLOBAL LUXURY (PROTOCOLO 01) ===== -->
 
-<!-- ===== INICIO FOOTER CSS ===== -->
 <style>
-/* ===== RP MIRACLE FOOTER — AJUSTE VISUAL EQUILIBRADO ===== */
-
-.rp-footer{
-  width:100%;
-  margin:0;
-  margin-bottom:0;
-  padding:70px 20px 30px 20px;
-
-  background:#0b1020;
-  box-shadow: 0 -18px 40px rgba(0,0,0,.60);
-  border-top:1px solid rgba(212,175,55,.60);
-  background-image: linear-gradient(to bottom, rgba(212,175,55,.14), rgba(0,0,0,0));
-  background-repeat: no-repeat;
-  background-size: 100% 22px;
-  background-position: top;
-
-  color:#f1f5f9;
-  font-family:Arial, sans-serif;
-
-  /* FIX: evita scroll horizontal en móvil */
-  overflow-x: hidden;
-}
-
-/* ===== CONTENEDOR 3 COLUMNAS ===== */
-.rp-footer-container{
-  width: 100%;
-  max-width: 1400px;
-  margin: 0 auto;
-
-  padding: 55px 90px 35px 90px;
-
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  box-sizing: border-box;
-}
-
-/* columnas proporcionales */
-.rp-footer-container > div{
-  flex: 0 0 auto;
-}
-
-/* COLUMNA 1 — sello */
-.rp-footer-container > div:first-child{
-  width: 420px;
-  margin-left: 20px;
-}
-
-/* COLUMNA 2 — enlaces */
-.rp-footer-container > div:nth-child(2){
-  width: 260px;
-  margin-left: 40px;
-}
-
-/* COLUMNA 3 — contacto */
-.rp-footer-container > div:nth-child(3){
-  width: 300px;
-}
-
-/* Logo */
-.rp-footer-logo{
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  margin-bottom: 12px;
-}
-
-.rp-footer-logo img{
-  width: 58px;
-  height: 58px;
-}
-
-/* Títulos */
-.rp-footer h4{
-  margin: 0 0 14px 0;
-  letter-spacing: 1px;
-}
-
-/* Links */
-.rp-footer a{
-  text-decoration: none;
-}
-
-.rp-footer a:hover{
-  text-decoration: underline;
-}
-
-/* Línea dorada superior */
-.rp-footer-divider{
-  height: 1px;
-  width: 100%;
-  margin: 18px 0 10px 0;
-  background: rgba(212,175,55,0.40);
-}
-
-/* Parte baja */
-.rp-footer-bottom-wrapper{
-  text-align: center;
-}
-
-.rp-footer-bottom{
-  font-size: 14px;
-  opacity: 0.9;
-  margin: 12px 0 10px 0;
-}
-
-/* Línea legal (FIX: sin 100vw ni translate que causan overflow) */
-.rp-legal-divider{
-  height: 1px;
-  width: 100%;
-  background: rgba(212,175,55,0.45);
-  margin: 18px 0 16px 0;
-}
-
-/* Texto legal (FIX: que rompa palabras y no se salga) */
-.rpm-legal{
-  max-width: 900px;
-  margin: 0 auto;
-  padding: 0 12px;              /* FIX: margen interno en móvil */
-  font-size: 12px;
-  line-height: 1.6;
-  opacity: 0.7;
-
-  overflow-wrap: anywhere;      /* FIX */
-  word-break: break-word;       /* FIX */
-}
-
-/* También protege links/párrafos del footer */
-.rp-footer p,
-.rp-footer a{
-  overflow-wrap: anywhere;
-  word-break: break-word;
-}
-
-/* Responsive */
-@media (max-width: 900px){
-  .rp-footer-container{
-    flex-direction: column;
-    gap: 30px;
-    padding: 45px 25px 25px 25px;
-  }
-
-  .rp-footer-container > div{
+  .rp-footer {
+    position: relative;
     width: 100%;
-    margin-left: 0;
+    margin: 0;
+    padding: 84px 24px 38px;
+    background:
+      radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.08) 0%, rgba(212, 175, 55, 0) 52%),
+      linear-gradient(180deg, #060a18 0%, #030611 100%);
+    border-top: 1px solid rgba(212, 175, 55, 0.34);
+    color: #f8f6f0;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+    overflow-x: hidden;
+    box-sizing: border-box;
   }
-}
 
-/* ===== COLORES FORZADOS FOOTER ===== */
+  /* Filete especular dorado superior */
+  .rp-footer::before {
+    content: "";
+    position: absolute;
+    top: -1px;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(
+      90deg,
+      rgba(212, 175, 55, 0) 0%,
+      rgba(245, 226, 156, 0.78) 50%,
+      rgba(212, 175, 55, 0) 100%
+    );
+    pointer-events: none;
+  }
 
-.rp-footer h4{
-  color:#c8a44d !important;
-}
+  .rp-footer *,
+  .rp-footer *::before,
+  .rp-footer *::after {
+    box-sizing: border-box;
+  }
 
-.rp-footer p{
-  color:#cbd5e1 !important;
-}
+  .rp-footer-inner {
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+  }
 
-.rp-footer a{
-  color:#cbd5e1 !important;
-  text-decoration:none;
-}
+  /* ===== GRILLA SUPERIOR DE 4 COLUMNAS ===== */
+  .rp-footer-grid {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr 0.85fr 1.15fr;
+    gap: 44px;
+    padding-bottom: 56px;
+  }
 
-.rp-footer a:hover{
-  color:#ffffff !important;
-}
+  /* Columna 1: Sello + Identidad */
+  .rp-footer-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
 
-/* ===== EFECTO HOVER SELLO ===== */
+  .rp-footer-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    text-decoration: none !important;
+    margin-bottom: 18px;
+  }
 
-.rp-footer-logo img{
-  transition: transform .35s ease, filter .35s ease;
-}
+  .rp-footer-seal {
+    width: 64px;
+    height: 64px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translate3d(0, 0, 0) scale(1.005);
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    filter:
+      drop-shadow(0 6px 14px rgba(0, 0, 0, 0.65))
+      drop-shadow(0 0 12px rgba(212, 175, 55, 0.22));
+    transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), filter 0.32s ease;
+  }
 
-.rp-footer-logo img:hover{
-  transform: translateY(-6px) scale(1.05);
-  filter: drop-shadow(0 10px 18px rgba(212,175,55,.35));
-}
+  .rp-footer-logo:hover .rp-footer-seal {
+    transform: translate3d(0, -3px, 0) scale(1.05);
+    filter:
+      drop-shadow(0 10px 20px rgba(0, 0, 0, 0.72))
+      drop-shadow(0 0 18px rgba(212, 175, 55, 0.38));
+  }
 
-/* FIX DEFINITIVO: evita overflow horizontal en móvil */
-html, body{
-  max-width: 100%;
-  overflow-x: hidden !important;
-}
+  .rp-footer-seal img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+  }
 
-/* Asegura que el footer nunca pueda "salirse" */
-.rp-footer, .rp-footer *{
-  max-width: 100%;
-  box-sizing: border-box;
-}
+  .rp-footer-brand-titles {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+  }
 
-/* Fuerza corte de texto y evita líneas largas */
-.rp-footer p,
-.rp-footer a,
-.rp-footer div{
-  overflow-wrap: anywhere !important;
-  word-break: break-word !important;
-}
+  .rp-footer-brand-name {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 27px;
+    font-weight: 700;
+    letter-spacing: 2.4px;
+    color: #f8f6f0;
+    white-space: nowrap;
+  }
 
-/* FIX común: si algún elemento usa 100vw, lo neutraliza dentro del footer */
-.rp-footer .rp-legal-divider{
-  width: 100% !important;
-  left: auto !important;
-  transform: none !important;
-}
+  .rp-footer-brand-name sup {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    color: #d4af37;
+    margin-left: 2px;
+    top: -0.75em;
+  }
+
+  .rp-footer-brand-motto {
+    margin-top: 5px;
+    font-size: 9.5px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #dfc068;
+  }
+
+  .rp-footer-desc {
+    margin: 0 0 22px;
+    font-size: 14.5px;
+    line-height: 1.72;
+    color: rgba(248, 246, 240, 0.72);
+    max-width: 340px;
+  }
+
+  .rp-footer-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 14px;
+    border-radius: 999px;
+    background: rgba(212, 175, 55, 0.08);
+    border: 1px solid rgba(212, 175, 55, 0.28);
+    color: #f5e29c;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+  }
+
+  /* Títulos de columnas */
+  .rp-footer-heading {
+    margin: 6px 0 20px;
+    font-size: 11.5px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #d4af37;
+    position: relative;
+    padding-bottom: 12px;
+  }
+
+  .rp-footer-heading::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 32px;
+    height: 1.5px;
+    background: linear-gradient(90deg, #f5e29c, rgba(212, 175, 55, 0));
+  }
+
+  /* Listas de navegación */
+  .rp-footer-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+  }
+
+  .rp-footer-list a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: rgba(248, 246, 240, 0.76) !important;
+    text-decoration: none !important;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.45;
+    transition: color 0.2s ease, transform 0.2s ease;
+  }
+
+  .rp-footer-list a:hover {
+    color: #f5e29c !important;
+    transform: translateX(3px);
+  }
+
+  .rp-footer-tag-new {
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: rgba(212, 175, 55, 0.16);
+    border: 1px solid rgba(212, 175, 55, 0.38);
+    color: #f5e29c;
+    font-size: 9.5px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+  }
+
+  /* Columna 4: Contacto Directo */
+  .rp-footer-contact-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .rp-footer-contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .rp-footer-contact-icon {
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+    border-radius: 10px;
+    background: rgba(212, 175, 55, 0.09);
+    border: 1px solid rgba(212, 175, 55, 0.28);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #f5e29c;
+    margin-top: 1px;
+  }
+
+  .rp-footer-contact-icon svg {
+    width: 16px;
+    height: 16px;
+    stroke: currentColor;
+    stroke-width: 1.85;
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .rp-footer-contact-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .rp-footer-contact-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    color: rgba(248, 246, 240, 0.50);
+  }
+
+  .rp-footer-contact-value,
+  .rp-footer-contact-value a {
+    font-size: 14px;
+    font-weight: 600;
+    color: rgba(248, 246, 240, 0.90) !important;
+    text-decoration: none !important;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+    transition: color 0.2s ease;
+  }
+
+  .rp-footer-contact-value a:hover {
+    color: #f5e29c !important;
+  }
+
+  /* ===== FRANJA MEDIA: COPYRIGHT + CRÉDITOS DE ESTUDIO ===== */
+  .rp-footer-divider {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(
+      90deg,
+      rgba(212, 175, 55, 0.06) 0%,
+      rgba(212, 175, 55, 0.36) 50%,
+      rgba(212, 175, 55, 0.06) 100%
+    );
+  }
+
+  .rp-footer-meta-bar {
+    padding: 26px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+
+  .rp-footer-copy {
+    font-size: 13.5px;
+    color: rgba(248, 246, 240, 0.72);
+    line-height: 1.6;
+  }
+
+  .rp-footer-credit {
+    font-size: 13px;
+    color: rgba(248, 246, 240, 0.68);
+    line-height: 1.55;
+    text-align: right;
+  }
+
+  .rp-footer-credit strong {
+    color: #f5e29c;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+  }
+
+  .rp-footer-credit span {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: rgba(212, 175, 55, 0.72);
+    margin-top: 2px;
+  }
+
+  /* ===== BLOQUE INFERIOR: AVISO DE CUMPLIMIENTO LEGAL ===== */
+  .rp-footer-legal-box {
+    margin-top: 6px;
+    padding: 16px 22px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    text-align: center;
+  }
+
+  .rp-footer-legal-text {
+    margin: 0 auto;
+    max-width: 880px;
+    font-size: 12px;
+    line-height: 1.65;
+    color: rgba(248, 246, 240, 0.54);
+    overflow-wrap: anywhere;
+  }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 1080px) {
+    .rp-footer-grid {
+      grid-template-columns: 1fr 1fr;
+      gap: 38px 32px;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .rp-footer {
+      padding: 64px 18px 30px;
+    }
+
+    .rp-footer-grid {
+      grid-template-columns: 1fr;
+      gap: 34px;
+      padding-bottom: 40px;
+    }
+
+    .rp-footer-meta-bar {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 22px 0;
+    }
+
+    .rp-footer-credit {
+      text-align: center;
+    }
+
+    .rp-footer-legal-box {
+      padding: 14px 16px;
+    }
+  }
 </style>
-<!-- ===== FIN FOOTER CSS ===== -->
 
+<footer class="rp-footer" aria-label="Pie de página global RP Miracle">
+  <div class="rp-footer-inner">
 
-<!-- ===== INICIO FOOTER MARKUP ===== -->
-<footer class="rp-footer">
+    <div class="rp-footer-grid">
 
-  <div class="rp-footer-container">
+      <!-- COLUMNA 1: SELLO + MARCA -->
+      <div class="rp-footer-brand">
+        <a href="/" class="rp-footer-logo" aria-label="RP Miracle - Volver al inicio">
+          <span class="rp-footer-seal">
+            <img src="rc_images/rp_sello.png" alt="Sello Oficial RP Miracle">
+          </span>
+          <span class="rp-footer-brand-titles">
+            <span class="rp-footer-brand-name">RP MIRACLE<sup>®</sup></span>
+            <span class="rp-footer-brand-motto">Salud • Compromiso • Servicio</span>
+          </span>
+        </a>
 
-    <!-- ===== COLUMNA 1 | SELLO + DESCRIPCIÓN ===== -->
-    <div>
-      <div class="rp-footer-logo">
-        <img src="rc_images/rp_sello.png" alt="RP Miracle Sello">
-        <h3>RP MIRACLE</h3>
+        <p class="rp-footer-desc">
+          Distribuidores autorizados de Royal Prestige®. Comprometidos con la excelencia culinaria, asesoría personalizada y relaciones de confianza a largo plazo.
+        </p>
+
+        <span class="rp-footer-badge">✦ Atención los 7 días de la semana</span>
       </div>
-      <p>
-        Distribuidores autorizados de Royal Prestige.<br>
-        Comprometidos con calidad, asesoría personalizada y relaciones a largo plazo.
+
+      <!-- COLUMNA 2: COLECCIONES DESTACADAS -->
+      <div>
+        <h4 class="rp-footer-heading">Colecciones</h4>
+        <ul class="rp-footer-list">
+          <li>
+            <a href="/elite-cooking-system">
+              <span>Elite Cooking System</span>
+              <span class="rp-footer-tag-new">Nuevo</span>
+            </a>
+          </li>
+          <li><a href="/linea-novel">Línea Novel</a></li>
+          <li><a href="/linea-innove">Línea Innove</a></li>
+          <li><a href="/linea-5capas">Línea 5 Capas</a></li>
+          <li><a href="/sistemas-filtracion">Filtración de Agua y Aire</a></li>
+          <li><a href="/electrodomesticos">Electrodomésticos</a></li>
+        </ul>
+      </div>
+
+      <!-- COLUMNA 3: NAVEGACIÓN -->
+      <div>
+        <h4 class="rp-footer-heading">Navegación</h4>
+        <ul class="rp-footer-list">
+          <li><a href="/">Inicio</a></li>
+          <li><a href="/productos">Catálogo Completo</a></li>
+          <li><a href="/servicios">Servicios y Garantías</a></li>
+          <li><a href="/unete">Únete al Equipo</a></li>
+          <li><a href="/distribuidor">Portal Distribuidor</a></li>
+          <li><a href="/contacto">Contacto</a></li>
+          <li><a href="/aviso-legal">Aviso Legal</a></li>
+        </ul>
+      </div>
+
+      <!-- COLUMNA 4: CONTACTO DIRECTO -->
+      <div>
+        <h4 class="rp-footer-heading">Atención Directa</h4>
+        <ul class="rp-footer-contact-list">
+
+          <li class="rp-footer-contact-item">
+            <span class="rp-footer-contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </span>
+            <div class="rp-footer-contact-meta">
+              <span class="rp-footer-contact-label">Línea Telefónica</span>
+              <span class="rp-footer-contact-value"><a href="tel:+18188140397">(818) 814-0397</a></span>
+            </div>
+          </li>
+
+          <li class="rp-footer-contact-item">
+            <span class="rp-footer-contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </span>
+            <div class="rp-footer-contact-meta">
+              <span class="rp-footer-contact-label">WhatsApp Directo</span>
+              <span class="rp-footer-contact-value">
+                <a href="https://wa.me/18183078642?text=Hola,%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20los%20productos%20de%20RP%20Miracle" target="_blank" rel="noopener noreferrer">(818) 307-8642</a>
+              </span>
+            </div>
+          </li>
+
+          <li class="rp-footer-contact-item">
+            <span class="rp-footer-contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </span>
+            <div class="rp-footer-contact-meta">
+              <span class="rp-footer-contact-label">Correo Electrónico</span>
+              <span class="rp-footer-contact-value"><a href="mailto:info@rpmiracle.com">info@rpmiracle.com</a></span>
+            </div>
+          </li>
+
+          <li class="rp-footer-contact-item">
+            <span class="rp-footer-contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </span>
+            <div class="rp-footer-contact-meta">
+              <span class="rp-footer-contact-label">Modalidad</span>
+              <span class="rp-footer-contact-value">Atención personalizada con cita previa</span>
+            </div>
+          </li>
+
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="rp-footer-divider" aria-hidden="true"></div>
+
+    <!-- FRANJA DE DERECHOS Y AUTORÍA -->
+    <div class="rp-footer-meta-bar">
+      <div class="rp-footer-copy">
+        © 2026 RP Miracle. Todos los derechos reservados.
+      </div>
+
+      <div class="rp-footer-credit">
+        Diseño &amp; Desarrollo por <strong>OlgWal Studio Vision</strong>
+        <span>Web Development • Digital Strategy</span>
+      </div>
+    </div>
+
+    <!-- AVISO LEGAL DE MARCA -->
+    <div class="rp-footer-legal-box">
+      <p class="rp-footer-legal-text">
+        Distribuidor Autorizado Independiente de Royal Prestige®. Este no es un sitio oficial de Royal Prestige® ni de Hy Cite Enterprises, LLC. Royal Prestige® es una marca registrada utilizada bajo autorización.
       </p>
     </div>
 
-    <!-- ===== COLUMNA 2 | ENLACES ===== -->
-    <div>
-      <h4>ENLACES</h4>
-      <p><a href="index.html">Inicio</a></p>
-      <a href="productos.html">Productos</a></p>
-      <p><a href="servicios.html">Servicios</a></p>
-      <p><a href="distribuidor.html">Distribuidor</a></p>
-      <p><a href="contacto.html">Contacto</a></p>
-      <p><a href="aviso-legal.html">Aviso Legal</a></p>
-    </div>
-
-    <!-- ===== COLUMNA 3 | CONTACTO ===== -->
-    <div>
-      <h4>CONTACTO</h4>
-      <p>Email: <a href="mailto:info@rpmiracle.com">info@rpmiracle.com</a></p>
-      <p>Teléfono: <a href="tel:+18188140397">(818) 814-0397</a></p>
-      <p>Atención personalizada con cita previa</p>
-    </div>
-
   </div>
-
-  <!-- ===== BLOQUE INFERIOR | COPYRIGHT + LEGAL ===== -->
-  <div class="rp-footer-bottom-wrapper">
-    <div class="rp-footer-bottom">
-      © 2026 RP Miracle. Todos los derechos reservados.<br>
-      Diseño &amp; Desarrollo por <strong>OlgWal Studio Vision</strong><br>
-      Web Development • Digital Strategy
-    </div>
-
-    <div class="rp-legal-divider"></div>
-
-    <div class="rpm-legal">
-      Distribuidor Autorizado Independiente de Royal Prestige®.
-      Este no es un sitio oficial de Royal Prestige® ni de Hy Cite Enterprises, LLC.
-      Royal Prestige® es una marca registrada utilizada bajo autorización.
-    </div>
-  </div>
-
 </footer>
-<!-- ===== FIN FOOTER MARKUP ===== -->
 
-<!-- ===== RP MIRACLE | FIN | FOOTER GLOBAL (PROTOCOLO 01) ===== -->
+<!-- ===== RP MIRACLE | FIN | FOOTER GLOBAL LUXURY (PROTOCOLO 01) ===== -->
