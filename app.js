@@ -272,4 +272,115 @@
 
   loadRoute(getCurrentPath(), false);
 
+  // =========================================================
+  // MOTOR CENTRAL DE FORMULARIOS -> info@rpmiracle.com
+  // =========================================================
+  const RP_WEB3FORMS_KEY = 'PEGA_AQUI_TU_ACCESS_KEY';
+
+  document.addEventListener('submit', async function (e) {
+    const form = e.target.closest('form[data-rp-form]');
+    if (!form) return;
+
+    e.preventDefault();
+
+    const seccion = (form.getAttribute('data-rp-form') || 'WEB').toUpperCase();
+    const statusId = form.getAttribute('data-rp-status');
+    const statusBox = statusId ? document.getElementById(statusId) : null;
+    const submitBtn = form.querySelector('button[type="submit"]');
+    const originalBtnHTML = submitBtn ? submitBtn.innerHTML : '';
+
+    // Filtro invisible anti-spam (honeypot)
+    const botCheck = form.querySelector('input[name="botcheck"]');
+    if (botCheck && botCheck.checked) {
+      form.reset();
+      return;
+    }
+
+    function showStatus(html, isError) {
+      if (!statusBox) return;
+      statusBox.innerHTML = html;
+      statusBox.style.display = 'block';
+      statusBox.style.borderColor = isError
+        ? 'rgba(248, 113, 113, 0.55)'
+        : 'rgba(212, 175, 55, 0.48)';
+      statusBox.style.background = isError
+        ? 'rgba(239, 68, 68, 0.12)'
+        : 'rgba(212, 175, 55, 0.10)';
+    }
+
+    if (!RP_WEB3FORMS_KEY || RP_WEB3FORMS_KEY === 'PEGA_AQUI_TU_ACCESS_KEY') {
+      showStatus(
+        '⚠ Falta configurar la clave de envío en app.js. Mientras tanto, puedes llamarnos al <a href="tel:+18188140397">(818) 814-0397</a>.',
+        true
+      );
+      return;
+    }
+
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.style.opacity = '0.72';
+      submitBtn.innerHTML = '<span>Enviando solicitud...</span>';
+    }
+
+    try {
+      const formData = new FormData(form);
+      const nombre = (formData.get('Nombre_Completo') || '').toString().trim();
+      const correo = (formData.get('Correo_Electronico') || '').toString().trim();
+
+      const payload = {
+        access_key: RP_WEB3FORMS_KEY,
+        from_name: 'RP Miracle Web — ' + seccion,
+        subject: '[RP MIRACLE | ' + seccion + '] ' + (nombre ? 'Solicitud de ' + nombre : 'Nueva consulta web'),
+        Seccion_Origen: seccion
+      };
+
+      if (correo && correo.includes('@')) {
+        payload.replyto = correo;
+      }
+
+      formData.forEach(function (value, key) {
+        if (key === 'botcheck') return;
+        const cleanVal = value.toString().trim();
+        if (cleanVal !== '') {
+          payload[key] = cleanVal;
+        }
+      });
+
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify(payload)
+      });
+
+      const result = await response.json();
+
+      if (response.ok && result.success) {
+        showStatus(
+          '✦ <strong>¡Mensaje enviado con éxito!</strong> Hemos recibido tu solicitud desde la sección <strong>' +
+            seccion +
+            '</strong>. Un asesor de RP Miracle se pondrá en contacto contigo a la brevedad.',
+          false
+        );
+        form.reset();
+      } else {
+        throw new Error(result.message || 'No se pudo completar el envío.');
+      }
+    } catch (error) {
+      console.error('Error enviando formulario RP Miracle:', error);
+      showStatus(
+        'No pudimos enviar tu mensaje en este momento. Por favor intenta nuevamente o llámanos directamente al <a href="tel:+18188140397">(818) 814-0397</a>.',
+        true
+      );
+    } finally {
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.style.opacity = '';
+        submitBtn.innerHTML = originalBtnHTML;
+      }
+    }
+  });
+
 })();
