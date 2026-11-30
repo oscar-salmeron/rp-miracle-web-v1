@@ -1,53 +1,116 @@
 <!DOCTYPE html>
-<html> 
+<html lang="es">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="generator" content="RocketCake">
-  <title>RP Miracle</title>
+  <title>RP Miracle | Cocina con Autoridad y Excelencia</title>
 
-  <!-- 🔥 FAVICON (AQUÍ ESTABA EL PROBLEMA) -->
+  <!-- FAVICON -->
   <link rel="icon" type="image/png" href="/favicon.png">
 
-  <!-- 🔥 OG GLOBAL (IMAGEN PRINCIPAL) -->
+  <!-- TIPOGRAFÍA EDITORIAL DE LUJO -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- OPEN GRAPH GLOBAL -->
   <meta property="og:title" content="RP Miracle - Cocina con Autoridad">
-  <meta property="og:description" content="Tecnología premium para tu cocina y tu hogar.">
+  <meta property="og:description" content="Sistemas culinarios de alta gama y bienestar para tu hogar.">
   <meta property="og:image" content="https://rpmiracle.com/og-images/og-inicio-rp-miracle.jpg">
   <meta property="og:url" content="https://rpmiracle.com/">
   <meta property="og:type" content="website">
 
-  <!-- 🔥 TWITTER -->
+  <!-- TWITTER -->
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="stylesheet" href="index_html.css?h=0af65dd8">
+
+  <!-- VARIABLES Y BASE VISUAL PREMIUM -->
+  <style>
+    :root {
+      --rp-bg-obsidian: #050814;
+      --rp-bg-navy: #090f24;
+      --rp-bg-card: #0d152e;
+      --rp-gold-bright: #f5e29c;
+      --rp-gold: #d4af37;
+      --rp-gold-deep: #aa8320;
+      --rp-ivory: #f8f6f0;
+      --rp-slate: #b6c0d4;
+      --rp-font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+      --rp-font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --rp-ticker-h: 36px;
+      --rp-header-h: 92px;
+      --rp-offset-top: 128px;
+    }
+
+    @media (max-width: 1080px) {
+      :root {
+        --rp-ticker-h: 32px;
+        --rp-header-h: 82px;
+        --rp-offset-top: 114px;
+      }
+    }
+
+    html {
+      background-color: var(--rp-bg-obsidian);
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      background-color: var(--rp-bg-obsidian);
+      color: var(--rp-ivory);
+      font-family: var(--rp-font-sans);
+      margin: 0;
+    }
+
+    .textstyle1 {
+      text-align: left;
+    }
+
+    #spa-content {
+      min-height: 65vh;
+      transition: opacity 0.2s ease;
+    }
+
+    #spa-content.rp-route-loading {
+      opacity: 0.45;
+    }
+
+    ::selection {
+      background: rgba(212, 175, 55, 0.28);
+      color: #ffffff;
+    }
+  </style>
 </head>
 
 <body>
 <div class="textstyle1">
 
-  <!-- HEADER -->
+  <!-- HEADER GLOBAL -->
   <div id="siteHeader"></div>
 
-  <!-- 🔥 CONTENEDOR SPA -->
+  <!-- CONTENEDOR SPA -->
   <main id="spa-content"></main>
 
-  <!-- FOOTER -->
+  <!-- FOOTER GLOBAL -->
   <div id="siteFooter"></div>
 
   <!-- LOADERS -->
-  <script src="load-layout.js?v=2.0"></script>
-  <script src="app.js?v=2.0"></script>
+  <script src="load-layout.js?v=3.0"></script>
+  <script src="app.js?v=3.0"></script>
 
 </div>
 
-<!-- ===== INICIO BLOQUE: POPUP CAPTACION RP MIRACLE PRO ===== -->
+<!-- ===== INICIO BLOQUE: POPUP CAPTACIÓN + BOTÓN WHATSAPP RP MIRACLE LUXURY ===== -->
 <style>
   #rp-popup-overlay {
     position: fixed;
     inset: 0;
-    background: rgba(2, 6, 23, 0.70);
-    backdrop-filter: blur(4px);
-    -webkit-backdrop-filter: blur(4px);
+    background: rgba(3, 6, 18, 0.78);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
     display: none;
     align-items: center;
     justify-content: center;
@@ -57,18 +120,17 @@
 
   #rp-popup-box {
     width: 100%;
-    max-width: 470px;
-    background:
-      linear-gradient(180deg, rgba(14, 23, 49, 0.98) 0%, rgba(7, 12, 28, 0.98) 100%);
-    border: 1px solid rgba(212, 175, 55, 0.38);
+    max-width: 480px;
+    background: linear-gradient(165deg, rgba(15, 24, 52, 0.98) 0%, rgba(6, 10, 24, 0.99) 100%);
+    border: 1px solid rgba(212, 175, 55, 0.42);
     border-radius: 22px;
     box-shadow:
-      0 24px 70px rgba(0, 0, 0, 0.45),
-      0 0 0 1px rgba(255, 255, 255, 0.03) inset;
-    padding: 32px 28px 24px 28px;
+      0 30px 80px rgba(0, 0, 0, 0.65),
+      0 0 0 1px rgba(255, 255, 255, 0.04) inset;
+    padding: 36px 32px 26px;
     text-align: center;
-    font-family: Arial, Helvetica, sans-serif;
-    animation: rpPopupFadeUp 0.40s ease;
+    font-family: var(--rp-font-sans);
+    animation: rpPopupFadeUp 0.42s cubic-bezier(0.22, 1, 0.36, 1);
     position: relative;
     overflow: hidden;
   }
@@ -77,72 +139,76 @@
     content: "";
     position: absolute;
     inset: 0;
-    background:
-      radial-gradient(circle at top center, rgba(212, 175, 55, 0.18) 0%, rgba(212, 175, 55, 0.00) 48%);
+    background: radial-gradient(circle at top center, rgba(212, 175, 55, 0.16) 0%, rgba(212, 175, 55, 0) 52%);
     pointer-events: none;
   }
 
   .rp-popup-badge {
     display: inline-flex;
     align-items: center;
-    justify-content: center;
-    min-height: 34px;
-    padding: 8px 14px;
+    gap: 6px;
+    padding: 7px 16px;
     margin: 0 0 18px 0;
     border-radius: 999px;
-    background: rgba(212, 175, 55, 0.12);
-    border: 1px solid rgba(212, 175, 55, 0.28);
-    color: #f3d67b;
-    font-size: 13px;
+    background: rgba(212, 175, 55, 0.10);
+    border: 1px solid rgba(212, 175, 55, 0.32);
+    color: var(--rp-gold-bright);
+    font-size: 11px;
     font-weight: 700;
-    letter-spacing: 0.4px;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
     position: relative;
     z-index: 1;
   }
 
   #rp-popup-box h2 {
     margin: 0 0 14px 0;
-    font-size: 33px;
+    font-family: var(--rp-font-serif);
+    font-size: 36px;
     line-height: 1.08;
-    font-weight: 800;
-    color: #ffffff;
-    letter-spacing: -0.6px;
+    font-weight: 700;
+    color: var(--rp-ivory);
+    letter-spacing: -0.2px;
     position: relative;
     z-index: 1;
   }
 
   #rp-popup-box p {
     margin: 0 0 28px 0;
-    font-size: 16px;
+    font-size: 15px;
     line-height: 1.7;
-    color: rgba(255, 255, 255, 0.83);
+    color: rgba(248, 246, 240, 0.82);
     position: relative;
     z-index: 1;
   }
 
   .rp-popup-main-btn {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     width: 100%;
     box-sizing: border-box;
-    background: linear-gradient(180deg, #e1bf59 0%, #cfa73a 100%);
-    color: #111111;
-    text-decoration: none;
-    font-size: 16px;
+    background: linear-gradient(135deg, #f2d57e 0%, #d4af37 52%, #b58d22 100%);
+    color: #070b19 !important;
+    text-decoration: none !important;
+    font-size: 13.5px;
     font-weight: 800;
+    letter-spacing: 0.7px;
+    text-transform: uppercase;
     line-height: 1.3;
-    padding: 15px 18px;
+    padding: 16px 20px;
     border-radius: 12px;
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    box-shadow: 0 10px 24px rgba(212, 175, 55, 0.22);
-    transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 12px 28px rgba(212, 175, 55, 0.24);
+    transition: transform 0.22s ease, box-shadow 0.22s ease, filter 0.22s ease;
     position: relative;
     z-index: 1;
   }
 
   .rp-popup-main-btn:hover {
-    transform: translateY(-1px);
-    box-shadow: 0 14px 28px rgba(212, 175, 55, 0.30);
-    filter: brightness(1.03);
+    transform: translateY(-2px);
+    box-shadow: 0 16px 34px rgba(212, 175, 55, 0.34);
+    filter: brightness(1.04);
   }
 
   .rp-popup-close-btn {
@@ -150,22 +216,24 @@
     border: 0;
     background: transparent;
     color: rgba(255, 255, 255, 0.54);
-    font-size: 14px;
+    font-family: var(--rp-font-sans);
+    font-size: 13px;
+    font-weight: 500;
     cursor: pointer;
-    padding: 8px 10px;
-    transition: color 0.18s ease, opacity 0.18s ease;
+    padding: 8px 12px;
+    transition: color 0.2s ease;
     position: relative;
     z-index: 1;
   }
 
   .rp-popup-close-btn:hover {
-    color: rgba(255, 255, 255, 0.82);
+    color: rgba(255, 255, 255, 0.90);
   }
 
   @keyframes rpPopupFadeUp {
     from {
       opacity: 0;
-      transform: translateY(24px) scale(0.98);
+      transform: translateY(22px) scale(0.98);
     }
     to {
       opacity: 1;
@@ -173,26 +241,28 @@
     }
   }
 
-  /* ===== BOTON FLOTANTE PRO ===== */
+  /* ===== BOTÓN FLOTANTE WHATSAPP LUXURY ===== */
   #rp-wa-floating {
     position: fixed;
-    right: 22px;
-    bottom: 22px;
-    z-index: 99990;
+    right: 20px;
+    bottom: 20px;
+    z-index: 9990;
     display: inline-flex;
     align-items: center;
-    gap: 12px;
-    padding: 13px 18px 13px 14px;
+    gap: 11px;
+    padding: 10px 18px 10px 10px;
     border-radius: 999px;
-    text-decoration: none;
-    background: linear-gradient(180deg, rgba(14, 23, 49, 0.98) 0%, rgba(7, 12, 28, 0.98) 100%);
-    border: 1px solid rgba(212, 175, 55, 0.40);
+    text-decoration: none !important;
+    background: linear-gradient(165deg, rgba(13, 21, 46, 0.94) 0%, rgba(5, 9, 22, 0.97) 100%);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(212, 175, 55, 0.42);
     box-shadow:
-      0 12px 28px rgba(0, 0, 0, 0.34),
-      0 0 0 1px rgba(255,255,255,0.03) inset;
-    color: #ffffff;
-    font-family: Arial, Helvetica, sans-serif;
-    transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+      0 14px 32px rgba(0, 0, 0, 0.50),
+      0 0 0 1px rgba(255, 255, 255, 0.04) inset;
+    color: #ffffff !important;
+    font-family: var(--rp-font-sans);
+    transition: transform 0.24s ease, box-shadow 0.24s ease, border-color 0.24s ease;
     overflow: hidden;
   }
 
@@ -200,115 +270,84 @@
     content: "";
     position: absolute;
     inset: 0;
-    background: radial-gradient(circle at top right, rgba(212, 175, 55, 0.16) 0%, rgba(212, 175, 55, 0) 45%);
+    background: radial-gradient(circle at top right, rgba(212, 175, 55, 0.16) 0%, rgba(212, 175, 55, 0) 50%);
     pointer-events: none;
   }
 
   #rp-wa-floating:hover {
-    transform: translateY(-2px);
+    transform: translateY(-3px);
     box-shadow:
-      0 16px 34px rgba(0, 0, 0, 0.42),
-      0 0 0 1px rgba(255,255,255,0.04) inset;
-    border-color: rgba(212, 175, 55, 0.58);
+      0 18px 38px rgba(0, 0, 0, 0.58),
+      0 0 22px rgba(212, 175, 55, 0.16);
+    border-color: rgba(245, 226, 156, 0.68);
   }
 
   .rp-wa-icon-wrap {
-    width: 42px;
-    height: 42px;
-    min-width: 42px;
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradient(180deg, #e1bf59 0%, #cfa73a 100%);
-    box-shadow: 0 8px 18px rgba(212, 175, 55, 0.20);
+    background: linear-gradient(135deg, #f2d57e 0%, #cfa534 100%);
+    box-shadow: 0 6px 16px rgba(212, 175, 55, 0.25);
     position: relative;
     z-index: 1;
   }
 
   .rp-wa-icon {
-    width: 22px;
-    height: 22px;
+    width: 20px;
+    height: 20px;
     display: block;
-    fill: #111111;
+    fill: #080c1a;
   }
 
   .rp-wa-texts {
     display: flex;
     flex-direction: column;
-    line-height: 1.15;
+    line-height: 1.18;
     position: relative;
     z-index: 1;
   }
 
   .rp-wa-label-top {
-    font-size: 11px;
+    font-size: 9.5px;
     font-weight: 700;
-    letter-spacing: 0.4px;
-    color: #f0d37a;
+    letter-spacing: 1.2px;
+    color: var(--rp-gold-bright);
     text-transform: uppercase;
     margin-bottom: 2px;
   }
 
   .rp-wa-label-main {
-    font-size: 15px;
-    font-weight: 800;
+    font-size: 13.5px;
+    font-weight: 700;
     color: #ffffff;
     white-space: nowrap;
   }
 
   @media (max-width: 640px) {
     #rp-popup-box {
-      max-width: 100%;
-      padding: 28px 20px 22px 20px;
+      padding: 28px 22px 22px;
       border-radius: 18px;
     }
 
-    .rp-popup-badge {
-      font-size: 12px;
-      margin-bottom: 16px;
-    }
-
     #rp-popup-box h2 {
-      font-size: 27px;
-    }
-
-    #rp-popup-box p {
-      font-size: 15px;
-      line-height: 1.65;
-    }
-
-    .rp-popup-main-btn {
-      font-size: 15px;
-      padding: 14px 16px;
+      font-size: 30px;
     }
 
     #rp-wa-floating {
       right: 14px;
       bottom: 14px;
-      padding: 12px 14px 12px 12px;
-      gap: 10px;
+      padding: 8px 14px 8px 8px;
+      gap: 9px;
     }
 
     .rp-wa-icon-wrap {
-      width: 40px;
-      height: 40px;
-      min-width: 40px;
-    }
-
-    .rp-wa-label-top {
-      font-size: 10px;
-    }
-
-    .rp-wa-label-main {
-      font-size: 13px;
-    }
-  }
-
-  @media (max-width: 480px) {
-    #rp-wa-floating {
-      border-radius: 999px;
-      padding: 10px 12px 10px 10px;
+      width: 36px;
+      height: 36px;
+      min-width: 36px;
     }
 
     .rp-wa-label-top {
@@ -316,19 +355,19 @@
     }
 
     .rp-wa-label-main {
-      font-size: 12px;
+      font-size: 12.5px;
     }
   }
 </style>
 
 <div id="rp-popup-overlay" aria-hidden="true">
   <div id="rp-popup-box" role="dialog" aria-modal="true" aria-labelledby="rp-popup-title">
-    <div class="rp-popup-badge">INVITACIÓN ESPECIAL RP MIRACLE</div>
+    <div class="rp-popup-badge">✦ Invitación Especial RP Miracle</div>
 
     <h2 id="rp-popup-title">Participa en una encuesta y recibe un regalo</h2>
 
     <p>
-      Estamos realizando un estudio de opinión sobre productos de cocina.
+      Estamos realizando un estudio de opinión sobre productos de cocina para el hogar.
       Escríbenos para más detalles y conoce cómo participar.
     </p>
 
@@ -379,9 +418,20 @@
   }
 
   window.addEventListener('load', function () {
+    var overlay = document.getElementById('rp-popup-overlay');
+
+    if (overlay) {
+      overlay.addEventListener('click', function (e) {
+        if (e.target === overlay) cerrarPopupRPMiracle();
+      });
+    }
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') cerrarPopupRPMiracle();
+    });
+
     if (!sessionStorage.getItem('rp_popup_seen')) {
       setTimeout(function () {
-        var overlay = document.getElementById('rp-popup-overlay');
         if (overlay) {
           overlay.style.display = 'flex';
           overlay.setAttribute('aria-hidden', 'false');
@@ -390,9 +440,7 @@
     }
   });
 </script>
-<!-- ===== FIN BLOQUE: POPUP CAPTACION RP MIRACLE PRO ===== -->
-
-<!-- ===== FIN BLOQUE: BOTON FLOTANTE WHATSAPP RP MIRACLE PRO ===== -->
+<!-- ===== FIN BLOQUE: POPUP CAPTACIÓN + BOTÓN WHATSAPP RP MIRACLE LUXURY ===== -->
 
 </body>
 </html>
