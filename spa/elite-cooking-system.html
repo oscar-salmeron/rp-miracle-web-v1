@@ -1,10 +1,10 @@
-<div data-spa-title style="display:none;">Elite Cooking System | RP Miracle</div>
+<div data-spa-title style="display:none;">Elite Cooking System™ | RP Miracle</div>
 
 <section id="spaEliteLineContent">
 
   <style>
     /* =========================================================
-       ELITE COOKING SYSTEM — PÁGINA MADRE LUXURY (SCOPED)
+       ELITE COOKING SYSTEM™ — PÁGINA MADRE LUXURY (ENRIQUECIDA)
        ========================================================= */
     #spaEliteLineContent {
       width: 100%;
@@ -20,7 +20,6 @@
       box-sizing: border-box;
     }
 
-    /* Utilidades editoriales */
     #spaEliteLineContent .rp-wrap {
       width: 100%;
       max-width: 1240px;
@@ -80,7 +79,7 @@
 
     #spaEliteLineContent .rp-section-sub {
       margin: 0 auto;
-      max-width: 580px;
+      max-width: 600px;
       font-size: 16px;
       line-height: 1.72;
       color: rgba(248, 246, 240, 0.74);
@@ -119,7 +118,7 @@
       align-items: center;
       justify-content: center;
       gap: 10px;
-      padding: 15px 28px;
+      padding: 15px 26px;
       border-radius: 999px;
       background: rgba(255, 255, 255, 0.035);
       backdrop-filter: blur(8px);
@@ -143,7 +142,7 @@
     }
 
     /* =========================================================
-       1. HERO DE COLECCIÓN (AMPLIO Y RESPIRADO)
+       1. HERO DE COLECCIÓN
        ========================================================= */
     #spaEliteLineContent .rp-elite-hero {
       position: relative;
@@ -170,11 +169,6 @@
     #spaEliteLineContent .rp-breadcrumbs a {
       color: #d4af37 !important;
       text-decoration: none !important;
-      transition: color 0.2s ease;
-    }
-
-    #spaEliteLineContent .rp-breadcrumbs a:hover {
-      color: #f5e29c !important;
     }
 
     #spaEliteLineContent .rp-breadcrumbs .rp-bc-current {
@@ -183,15 +177,15 @@
 
     #spaEliteLineContent .rp-hero-grid {
       display: grid;
-      grid-template-columns: 1.05fr 0.95fr;
+      grid-template-columns: 1.06fr 0.94fr;
       gap: 52px;
       align-items: center;
     }
 
     #spaEliteLineContent .rp-hero-copy h1 {
-      margin: 0 0 20px;
+      margin: 0 0 14px;
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: clamp(48px, 5.6vw, 78px);
+      font-size: clamp(46px, 5.4vw, 76px);
       font-weight: 700;
       line-height: 0.98;
       letter-spacing: -0.5px;
@@ -209,19 +203,55 @@
       padding-right: 4px;
     }
 
+    #spaEliteLineContent .rp-hero-tagline {
+      margin: 0 0 14px;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 24px;
+      font-weight: 600;
+      color: #f5e29c;
+      line-height: 1.28;
+    }
+
     #spaEliteLineContent .rp-hero-lead {
-      margin: 0 0 34px;
-      max-width: 540px;
-      font-size: clamp(16px, 1.3vw, 18.5px);
+      margin: 0 0 30px;
+      max-width: 560px;
+      font-size: 16px;
       line-height: 1.75;
-      color: rgba(248, 246, 240, 0.80);
+      color: rgba(248, 246, 240, 0.82);
     }
 
     #spaEliteLineContent .rp-hero-actions {
       display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 12px;
       flex-wrap: wrap;
+      margin-bottom: 34px;
+    }
+
+    #spaEliteLineContent .rp-hero-pillars {
+      padding-top: 22px;
+      border-top: 1px solid rgba(212, 175, 55, 0.20);
+      display: grid;
+      grid-template-columns: repeat(3, auto);
+      gap: 28px;
+      justify-content: start;
+    }
+
+    #spaEliteLineContent .rp-pillar-val {
+      display: block;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: #f5e29c;
+      line-height: 1.1;
+      margin-bottom: 3px;
+    }
+
+    #spaEliteLineContent .rp-pillar-lbl {
+      display: block;
+      font-size: 12px;
+      color: rgba(248, 246, 240, 0.68);
     }
 
     #spaEliteLineContent .rp-hero-stage {
@@ -245,7 +275,62 @@
     }
 
     /* =========================================================
-       2. GALERÍA DE PIEZAS Y COMPONENTES (SIN SATURACIÓN)
+       2. ADN TECNOLÓGICO DE LA COLECCIÓN (4 PILARES LIMPIOS)
+       ========================================================= */
+    #spaEliteLineContent .rp-elite-dna {
+      padding: 92px 24px 96px;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.06) 0%, transparent 48%),
+        linear-gradient(180deg, #050814 0%, #080f23 100%);
+    }
+
+    #spaEliteLineContent .rp-dna-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    #spaEliteLineContent .rp-dna-card {
+      padding: 30px 26px 28px;
+      border-radius: 20px;
+      background: linear-gradient(168deg, rgba(16, 26, 56, 0.76) 0%, rgba(7, 12, 27, 0.96) 100%);
+      border: 1px solid rgba(212, 175, 55, 0.20);
+      transition: transform 0.28s ease, border-color 0.28s ease;
+    }
+
+    #spaEliteLineContent .rp-dna-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(245, 226, 156, 0.48);
+    }
+
+    #spaEliteLineContent .rp-dna-kicker {
+      display: block;
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      color: #d4af37;
+      margin-bottom: 10px;
+    }
+
+    #spaEliteLineContent .rp-dna-card h3 {
+      margin: 0 0 10px;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 25px;
+      font-weight: 700;
+      line-height: 1.15;
+      color: #f8f6f0;
+    }
+
+    #spaEliteLineContent .rp-dna-card p {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.66;
+      color: rgba(248, 246, 240, 0.74);
+    }
+
+    /* =========================================================
+       3. MODELOS, ACCESORIOS Y REFACCIONES
        ========================================================= */
     #spaEliteLineContent .rp-elite-models {
       padding: 100px 24px 104px;
@@ -454,7 +539,7 @@
     }
 
     /* =========================================================
-       3. TEATRO MULTIMEDIA INTERACTIVO (3 VIDEOS EN 1 ESPACIO)
+       4. TEATRO MULTIMEDIA INTERACTIVO
        ========================================================= */
     #spaEliteLineContent .rp-elite-cinema {
       padding: 100px 24px 104px;
@@ -539,7 +624,7 @@
     }
 
     /* =========================================================
-       4. TABLA COMPARATIVA DE LA LÍNEA
+       5. TABLA COMPARATIVA DE LA LÍNEA
        ========================================================= */
     #spaEliteLineContent .rp-elite-compare {
       padding: 96px 24px 88px;
@@ -637,8 +722,16 @@
       color: #060a18 !important;
     }
 
+    #spaEliteLineContent .rp-legal-note {
+      max-width: 1120px;
+      margin: 18px auto 0;
+      text-align: center;
+      font-size: 12px;
+      color: rgba(248, 246, 240, 0.50);
+    }
+
     /* =========================================================
-       5. PABELLÓN DE CIERRE ÚNICO
+       6. PABELLÓN DE CIERRE ÚNICO
        ========================================================= */
     #spaEliteLineContent .rp-elite-final {
       padding: 20px 24px 112px;
@@ -712,10 +805,14 @@
     /* =========================================================
        RESPONSIVE
        ========================================================= */
-    @media (max-width: 1040px) {
+    @media (max-width: 1080px) {
       #spaEliteLineContent .rp-hero-grid {
         grid-template-columns: 1fr;
         gap: 36px;
+      }
+
+      #spaEliteLineContent .rp-dna-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
 
       #spaEliteLineContent #rpEliteGrid {
@@ -769,15 +866,18 @@
         padding: 32px 16px 60px;
       }
 
+      #spaEliteLineContent .rp-elite-dna,
       #spaEliteLineContent .rp-elite-models,
       #spaEliteLineContent .rp-elite-cinema,
       #spaEliteLineContent .rp-elite-compare {
         padding: 70px 16px 76px;
       }
 
-      #spaEliteLineContent #rpEliteGrid {
+      #spaEliteLineContent .rp-dna-grid,
+      #spaEliteLineContent #rpEliteGrid,
+      #spaEliteLineContent .rp-hero-pillars {
         grid-template-columns: 1fr;
-        gap: 22px;
+        gap: 18px;
       }
 
       #spaEliteLineContent .rp-hero-actions,
@@ -799,7 +899,7 @@
   </style>
 
   <!-- ===== 1. HERO DE COLECCIÓN ===== -->
-  <section class="rp-elite-hero" aria-label="Presentación Elite Cooking System">
+  <section class="rp-elite-hero" aria-label="Presentación Royal Prestige Elite Cooking System">
     <div class="rp-wrap">
 
       <nav class="rp-breadcrumbs" aria-label="Ruta de navegación">
@@ -813,9 +913,12 @@
       <div class="rp-hero-grid">
         <div class="rp-hero-copy">
           <div class="rp-eyebrow">✦ Nuevo Lanzamiento • Colección Insignia</div>
-          <h1>Elite <em>Cooking System</em></h1>
+          <h1>Elite <em>Cooking System™</em></h1>
+          <p class="rp-hero-tagline">
+            Brilla como el oro con utensilios resistentes de calidad superior.
+          </p>
           <p class="rp-hero-lead">
-            Una nueva generación en diseño culinario: set principal, piezas individuales, accesorios y refacciones oficiales pensados para elevar tu cocina diaria con distinción.
+            Fabricado en acero inoxidable grado quirúrgico con infusión molecular de titanio <strong>Royal Prestige® Guard</strong>, su acabado dorado resistente a rayones mantiene su elegancia y durabilidad en cada receta.
           </p>
 
           <div class="rp-hero-actions">
@@ -840,10 +943,25 @@
               <span aria-hidden="true">↗</span>
             </a>
           </div>
+
+          <div class="rp-hero-pillars">
+            <div>
+              <span class="rp-pillar-val">400 % Más Fuerte</span>
+              <span class="rp-pillar-lbl">Tecnología patentada de titanio</span>
+            </div>
+            <div>
+              <span class="rp-pillar-val">Hasta 500 °F</span>
+              <span class="rp-pillar-lbl">Toda estufa y apto para horno</span>
+            </div>
+            <div>
+              <span class="rp-pillar-val">Hasta 50 Años*</span>
+              <span class="rp-pillar-lbl">Garantía limitada oficial</span>
+            </div>
+          </div>
         </div>
 
         <div class="rp-hero-stage">
-          <img src="rc_images/elite_cooking_system_categoria_16x9.webp" alt="Colección Elite Cooking System RP Miracle">
+          <img src="rc_images/elite_cooking_system_categoria_16x9.webp" alt="Colección Royal Prestige Elite Cooking System RP Miracle">
         </div>
       </div>
 
@@ -852,7 +970,50 @@
 
   <div class="rp-lux-divider" aria-hidden="true"></div>
 
-  <!-- ===== 2. MODELOS, ACCESORIOS Y REFACCIONES ===== -->
+  <!-- ===== 2. ADN TECNOLÓGICO DE LA COLECCIÓN ===== -->
+  <section class="rp-elite-dna" aria-label="Ingeniería de Elite Cooking System">
+    <div class="rp-wrap">
+
+      <div class="rp-section-head">
+        <div class="rp-eyebrow">✦ Ingeniería Patentada</div>
+        <h2 class="rp-section-title">El nuevo estándar en <em>alta cocina</em></h2>
+        <p class="rp-section-sub">
+          Complementa tus Sistemas de Cocina de Royal Prestige® con una superficie libre de toxinas, cocción saludable y presencia inigualable.
+        </p>
+      </div>
+
+      <div class="rp-dna-grid">
+        <article class="rp-dna-card">
+          <span class="rp-dna-kicker">01 • Superficie</span>
+          <h3>Royal Prestige® Guard</h3>
+          <p>Tecnología patentada de titanio 400 % más resistente que el acero inoxidable y apta para utensilios metálicos de bordes redondeados.</p>
+        </article>
+
+        <article class="rp-dna-card">
+          <span class="rp-dna-kicker">02 • Salud</span>
+          <h3>Sin Aceite ni Agua</h3>
+          <p>Cocina la mayoría de carnes y aves sin grasa añadida y vegetales con mínima agua para preservar nutrientes y sabor.</p>
+        </article>
+
+        <article class="rp-dna-card">
+          <span class="rp-dna-kicker">03 • Precisión</span>
+          <h3>Redi-Temp™ y Silicromático</h3>
+          <p>La válvula te indica el momento exacto del siguiente paso mientras el aro de silicona concentra el calor con eficiencia.</p>
+        </article>
+
+        <article class="rp-dna-card">
+          <span class="rp-dna-kicker">04 • Versatilidad</span>
+          <h3>Toda Cocina y Horno</h3>
+          <p>Compatible con inducción, gas y eléctrica; resiste horno hasta 500 °F / 260 °C sin tapa y 400 °F / 204 °C con tapa.</p>
+        </article>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="rp-lux-divider" aria-hidden="true"></div>
+
+  <!-- ===== 3. MODELOS, ACCESORIOS Y REFACCIONES ===== -->
   <section class="rp-elite-models" id="modelos" aria-label="Modelos de Elite Cooking System">
     <div class="rp-wrap">
 
@@ -860,11 +1021,10 @@
         <div class="rp-eyebrow">✦ Ecosistema Completo</div>
         <h2 class="rp-section-title">Piezas y <em>Componentes</em></h2>
         <p class="rp-section-sub">
-          Explora el set principal, los complementos diseñados para expandir su versatilidad y las refacciones oficiales de la línea.
+          Explora el set principal de 5 piezas, el sartén individual, los accesorios de cuidado y las refacciones originales de la línea.
         </p>
       </div>
 
-      <!-- Filtros limpios -->
       <div class="rp-filter-bar" role="tablist" aria-label="Filtrar piezas Elite">
         <button
           type="button"
@@ -908,7 +1068,7 @@
             <span class="rp-card-sku">SKU • ECS-5P</span>
             <h3>Juego de Cocina – 5 piezas</h3>
             <p class="rp-card-desc">
-              Núcleo de la colección: Saute Pan 3.5 QT con tapa, Dutch Oven 4 QT con tapa y sartén de 10 pulgadas.
+              Incluye Sartén de 3.5 cuartos (26 cm) con tapa, Olla de 4 cuartos (22 cm) con tapa y Sartén de 10 pulgadas.
             </p>
             <a class="rp-card-cta" href="/elite-5piezas">
               <span>Ver detalles</span>
@@ -928,7 +1088,7 @@
             <span class="rp-card-sku">SKU • ECS-8S</span>
             <h3>Sartén – 8 pulgadas</h3>
             <p class="rp-card-desc">
-              Formato compacto y ágil, ideal para desayunos, porciones individuales y preparaciones rápidas.
+              Acero quirúrgico con infusión de titanio en formato compacto, ideal para desayunos y porciones individuales.
             </p>
             <a class="rp-card-cta" href="/elite-sarten-8">
               <span>Ver detalles</span>
@@ -948,7 +1108,7 @@
             <span class="rp-card-sku">SKU • ECS-BM</span>
             <h3>Base Magnética</h3>
             <p class="rp-card-desc">
-              Complemento oficial diseñado para ampliar la practicidad y versatilidad de tu sistema Elite.
+              Complemento oficial diseñado para ampliar la practicidad y versatilidad de tu colección Elite.
             </p>
             <a class="rp-card-cta" href="/elite-base-magnetica">
               <span>Ver detalles</span>
@@ -968,7 +1128,7 @@
             <span class="rp-card-sku">SKU • ECS-PP3</span>
             <h3>Protectores – 3 piezas</h3>
             <p class="rp-card-desc">
-              Separadores pensados para resguardar el acabado de tus utensilios al apilarlos o guardarlos.
+              Separadores diseñados para cuidar el distinguido acabado dorado al apilar o almacenar tus piezas.
             </p>
             <a class="rp-card-cta" href="/elite-protectores">
               <span>Ver detalles</span>
@@ -986,9 +1146,9 @@
           </div>
           <div class="rp-card-body">
             <span class="rp-card-sku">SKU • ECS-VRT</span>
-            <h3>Válvula Redi-Temp</h3>
+            <h3>Válvula Redi-Temp™</h3>
             <p class="rp-card-desc">
-              Componente original de reemplazo para conservar la operación precisa de tus tapas Elite.
+              Refacción original que te avisa cuándo dar el siguiente paso en tu receta o reducir la temperatura.
             </p>
             <a class="rp-card-cta" href="/elite-valvula-reditemp">
               <span>Ver detalles</span>
@@ -1008,7 +1168,7 @@
             <span class="rp-card-sku">SKU • ECS-ASH</span>
             <h3>Aros Silicromáticos</h3>
             <p class="rp-card-desc">
-              Refacción original de ajuste exacto que respalda el sellado y la durabilidad del sistema.
+              Reemplazo original que contribuye a concentrar y distribuir el calor de forma eficiente en cada cocción.
             </p>
             <a class="rp-card-cta" href="/elite-aros-silicromaticos">
               <span>Ver detalles</span>
@@ -1024,7 +1184,7 @@
 
   <div class="rp-lux-divider" aria-hidden="true"></div>
 
-  <!-- ===== 3. TEATRO MULTIMEDIA INTERACTIVO ===== -->
+  <!-- ===== 4. TEATRO MULTIMEDIA INTERACTIVO ===== -->
   <section class="rp-elite-cinema" aria-label="Videos oficiales de Elite Cooking System">
     <div class="rp-theater-shell">
 
@@ -1076,7 +1236,7 @@
 
   <div class="rp-lux-divider" aria-hidden="true"></div>
 
-  <!-- ===== 4. TABLA COMPARATIVA ===== -->
+  <!-- ===== 5. TABLA COMPARATIVA ===== -->
   <section class="rp-elite-compare" aria-label="Comparativa Elite Cooking System">
     <div class="rp-wrap">
 
@@ -1084,7 +1244,7 @@
         <div class="rp-eyebrow">✦ Resumen Rápido</div>
         <h2 class="rp-section-title">Guía de la <em>Colección</em></h2>
         <p class="rp-section-sub">
-          Identifica de un vistazo el rol de cada pieza dentro del ecosistema Elite Cooking System.
+          Identifica de un vistazo el rol de cada pieza dentro del ecosistema Elite Cooking System™.
         </p>
       </div>
 
@@ -1107,13 +1267,13 @@
                 </div>
               </td>
               <td>Set Base</td>
-              <td>Cocina diaria de alto desempeño</td>
+              <td>Sartén 3.5 QT + tapa, Olla 4 QT + tapa y Sartén 10"</td>
               <td><a class="rp-table-btn" href="/elite-5piezas">Ver set →</a></td>
             </tr>
             <tr>
               <td><div class="rp-row-name"><span>Sartén – 8 pulgadas</span></div></td>
               <td>Pieza Individual</td>
-              <td>Porciones pequeñas y desayunos</td>
+              <td>Desayunos y porciones personales (sin tapa)</td>
               <td><a class="rp-table-btn" href="/elite-sarten-8">Ver pieza →</a></td>
             </tr>
             <tr>
@@ -1125,29 +1285,33 @@
             <tr>
               <td><div class="rp-row-name"><span>Protectores – 3 piezas</span></div></td>
               <td>Accesorio</td>
-              <td>Resguardo y almacenamiento seguro</td>
+              <td>Protección del acabado al almacenar</td>
               <td><a class="rp-table-btn" href="/elite-protectores">Ver accesorio →</a></td>
             </tr>
             <tr>
-              <td><div class="rp-row-name"><span>Válvula Redi-Temp</span></div></td>
+              <td><div class="rp-row-name"><span>Válvula Redi-Temp™</span></div></td>
               <td>Refacción Oficial</td>
-              <td>Control térmico y mantenimiento</td>
+              <td>Aviso acústico de temperatura</td>
               <td><a class="rp-table-btn" href="/elite-valvula-reditemp">Ver refacción →</a></td>
             </tr>
             <tr>
               <td><div class="rp-row-name"><span>Aros Silicromáticos</span></div></td>
               <td>Refacción Oficial</td>
-              <td>Sellado exacto y durabilidad</td>
+              <td>Concentración y distribución del calor</td>
               <td><a class="rp-table-btn" href="/elite-aros-silicromaticos">Ver refacción →</a></td>
             </tr>
           </tbody>
         </table>
       </div>
 
+      <p class="rp-legal-note">
+        *Hasta 50 años de garantía limitada para las ollas y sartenes, y 1 año para el aro de silicona de la tapa.
+      </p>
+
     </div>
   </section>
 
-  <!-- ===== 5. PABELLÓN DE CIERRE ===== -->
+  <!-- ===== 6. PABELLÓN DE CIERRE ===== -->
   <section class="rp-elite-final" aria-label="Asesoría Elite Cooking System">
     <div class="rp-pavilion">
       <div class="rp-pavilion-seal">
@@ -1156,15 +1320,15 @@
 
       <div class="rp-eyebrow">✦ Atención Personalizada</div>
 
-      <h2>Descubre tu <em>Elite Cooking System</em></h2>
+      <h2>Descubre tu <em>Elite Cooking System™</em></h2>
 
       <p>
-        Agenda una demostración personalizada o descarga el brochure completo para conocer de cerca cada detalle de esta nueva colección.
+        Agenda una demostración sin compromiso para conocer en vivo su tecnología de titanio, cocción saludable y opciones de financiamiento disponibles.
       </p>
 
       <div class="rp-pavilion-actions">
         <a class="rp-btn-lux-gold" href="/contacto">
-          <span>Solicitar Información</span>
+          <span>Solicitar Demostración</span>
           <span aria-hidden="true">→</span>
         </a>
         <a
