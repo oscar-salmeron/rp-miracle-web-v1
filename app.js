@@ -275,7 +275,7 @@
   // =========================================================
   // MOTOR CENTRAL DE FORMULARIOS -> info@rpmiracle.com
   // =========================================================
-  const RP_WEB3FORMS_KEY = 'PEGA_AQUI_TU_ACCESS_KEY';
+  const RP_WEB3FORMS_KEY = '3d39d62a-b893-441a-804c-ea60cbd7e3de';
 
   document.addEventListener('submit', async function (e) {
     const form = e.target.closest('form[data-rp-form]');
