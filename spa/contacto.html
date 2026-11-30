@@ -611,36 +611,34 @@
           Completa los detalles de tu solicitud y te daremos seguimiento de forma clara y personalizada.
         </p>
 
-        <form
-          class="rp-form"
-          onsubmit="event.preventDefault();var f=this,nl=String.fromCharCode(10);var nom=(f.querySelector('#rpContactoNombre').value||'').trim(),tel=(f.querySelector('#rpContactoTelefono').value||'').trim(),cor=(f.querySelector('#rpContactoCorreo').value||'').trim(),ciu=(f.querySelector('#rpContactoCiudad').value||'').trim(),tip=(f.querySelector('#rpContactoTipo').value||'').trim(),pro=(f.querySelector('#rpContactoProducto').value||'').trim(),msj=(f.querySelector('#rpContactoMensaje').value||'').trim();var txt='Hola RP Miracle, me comunico desde la web:'+nl+'• Nombre: '+nom+(tel?nl+'• Teléfono: '+tel:'')+(cor?nl+'• Correo: '+cor:'')+(ciu?nl+'• Ciudad: '+ciu:'')+(tip?nl+'• Tipo de consulta: '+tip:'')+(pro?nl+'• Producto: '+pro:'')+(msj?nl+'• Mensaje: '+msj:'');var wa='https://wa.me/18183078642?text='+encodeURIComponent(txt);var ml='mailto:info@rpmiracle.com?subject='+encodeURIComponent('Consulta RP Miracle - '+(tip||'General')+(nom?' ('+nom+')':''))+'&body='+encodeURIComponent(txt);var fb=document.getElementById('rpContactoConfirm'),mb=document.getElementById('rpContactoMailFallback');if(mb)mb.setAttribute('href',ml);if(fb)fb.style.display='block';window.open(wa,'_blank','noopener');">
-          <input type="hidden" name="origen" value="contacto">
+        <form class="rp-form" data-rp-form="CONTACTO" data-rp-status="rpContactoConfirm">
+          <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" autocomplete="off">
 
           <div class="rp-form-grid">
             <div class="rp-field">
               <label for="rpContactoNombre">Nombre completo</label>
-              <input id="rpContactoNombre" name="nombre" type="text" placeholder="Escribe tu nombre completo" required>
+              <input id="rpContactoNombre" name="Nombre_Completo" type="text" placeholder="Escribe tu nombre completo" required>
             </div>
 
             <div class="rp-field">
               <label for="rpContactoTelefono">Teléfono</label>
-              <input id="rpContactoTelefono" name="telefono" type="tel" placeholder="Escribe tu número" required>
+              <input id="rpContactoTelefono" name="Telefono" type="tel" placeholder="Escribe tu número" required>
             </div>
 
             <div class="rp-field">
               <label for="rpContactoCorreo">Correo electrónico</label>
-              <input id="rpContactoCorreo" name="correo" type="email" placeholder="Escribe tu correo">
+              <input id="rpContactoCorreo" name="Correo_Electronico" type="email" placeholder="Escribe tu correo">
             </div>
 
             <div class="rp-field">
               <label for="rpContactoCiudad">Ciudad</label>
-              <input id="rpContactoCiudad" name="ciudad" type="text" placeholder="Escribe tu ciudad">
+              <input id="rpContactoCiudad" name="Ciudad" type="text" placeholder="Escribe tu ciudad">
             </div>
           </div>
 
           <div class="rp-field">
             <label for="rpContactoTipo">Tipo de consulta</label>
-            <select id="rpContactoTipo" name="tipo_consulta" required>
+            <select id="rpContactoTipo" name="Tipo_de_Consulta" required>
               <option value="">Seleccione una opción</option>
               <option>Información sobre productos</option>
               <option>Demostración de producto</option>
@@ -651,7 +649,7 @@
 
           <div class="rp-field">
             <label for="rpContactoProducto">Producto relacionado</label>
-            <select id="rpContactoProducto" name="producto">
+            <select id="rpContactoProducto" name="Producto_Relacionado">
               <option value="">Seleccione si aplica</option>
               <option>Elite Cooking System</option>
               <option>Línea Novel</option>
@@ -669,7 +667,7 @@
 
           <div class="rp-field">
             <label for="rpContactoMensaje">Mensaje</label>
-            <textarea id="rpContactoMensaje" name="mensaje" placeholder="Explique brevemente su consulta"></textarea>
+            <textarea id="rpContactoMensaje" name="Mensaje" placeholder="Explique brevemente su consulta"></textarea>
           </div>
 
           <div class="rp-form-footer">
@@ -683,9 +681,7 @@
             Atención confidencial y sin compromiso para consultas de productos, demostraciones, garantías o carrera comercial.
           </p>
 
-          <div id="rpContactoConfirm" role="status">
-            ✦ Tu mensaje está preparado en WhatsApp para atención inmediata. Si prefieres enviarlo por correo electrónico, haz clic aquí: <a id="rpContactoMailFallback" href="mailto:info@rpmiracle.com">Enviar a info@rpmiracle.com</a>.
-          </div>
+          <div id="rpContactoConfirm" role="status" aria-live="polite"></div>
         </form>
       </div>
 
