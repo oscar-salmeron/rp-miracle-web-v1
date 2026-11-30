@@ -1019,33 +1019,32 @@
         <h3>Envíanos tu solicitud</h3>
         <p class="rp-form-intro">Completa el formulario para abrir tu reporte de atención personalizada.</p>
 
-        <form
-          class="rp-form"
-          onsubmit="event.preventDefault();var f=this,nl=String.fromCharCode(10);var nom=(f.querySelector('#rpServicioNombre').value||'').trim(),tel=(f.querySelector('#rpServicioTelefono').value||'').trim(),cor=(f.querySelector('#rpServicioCorreo').value||'').trim(),ciu=(f.querySelector('#rpServicioCiudad').value||'').trim(),tip=(f.querySelector('#rpServicioTipo').value||'').trim(),pro=(f.querySelector('#rpServicioProducto').value||'').trim(),msj=(f.querySelector('#rpServicioMensaje').value||'').trim();var txt='Hola RP Miracle, solicito atención de servicio:'+nl+'• Nombre: '+nom+nl+'• Teléfono: '+tel+(cor?nl+'• Correo: '+cor:'')+nl+'• Ciudad: '+ciu+nl+'• Tipo de consulta: '+tip+(pro?nl+'• Producto: '+pro:'')+(msj?nl+'• Mensaje: '+msj:'');var wa='https://wa.me/18183078642?text='+encodeURIComponent(txt);var ml='mailto:info@rpmiracle.com?subject='+encodeURIComponent('Solicitud de Servicio - '+tip+' ('+nom+')')+'&body='+encodeURIComponent(txt);var fb=document.getElementById('rpServicioConfirm'),mb=document.getElementById('rpServicioMailFallback');if(mb)mb.setAttribute('href',ml);if(fb)fb.style.display='block';window.open(wa,'_blank','noopener');">
+        <form class="rp-form" data-rp-form="SERVICIOS" data-rp-status="rpServicioConfirm">
+          <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" autocomplete="off">
 
           <div class="rp-field">
             <label for="rpServicioNombre">Nombre completo</label>
-            <input class="rp-input" id="rpServicioNombre" type="text" placeholder="Escribe tu nombre completo" required>
+            <input class="rp-input" id="rpServicioNombre" name="Nombre_Completo" type="text" placeholder="Escribe tu nombre completo" required>
           </div>
 
           <div class="rp-field">
             <label for="rpServicioTelefono">Teléfono</label>
-            <input class="rp-input" id="rpServicioTelefono" type="tel" placeholder="Escribe tu número" required>
+            <input class="rp-input" id="rpServicioTelefono" name="Telefono" type="tel" placeholder="Escribe tu número" required>
           </div>
 
           <div class="rp-field">
             <label for="rpServicioCorreo">Correo electrónico</label>
-            <input class="rp-input" id="rpServicioCorreo" type="email" placeholder="Escribe tu correo (opcional)">
+            <input class="rp-input" id="rpServicioCorreo" name="Correo_Electronico" type="email" placeholder="Escribe tu correo (opcional)">
           </div>
 
           <div class="rp-field">
             <label for="rpServicioCiudad">Ciudad</label>
-            <input class="rp-input" id="rpServicioCiudad" type="text" placeholder="Escribe tu ciudad" required>
+            <input class="rp-input" id="rpServicioCiudad" name="Ciudad" type="text" placeholder="Escribe tu ciudad" required>
           </div>
 
           <div class="rp-field">
             <label for="rpServicioTipo">Tipo de consulta</label>
-            <select class="rp-select" id="rpServicioTipo" required>
+            <select class="rp-select" id="rpServicioTipo" name="Tipo_de_Consulta" required>
               <option value="">Seleccione una opción</option>
               <option>Garantía de producto</option>
               <option>Reemplazo de pieza</option>
@@ -1059,7 +1058,7 @@
 
           <div class="rp-field">
             <label for="rpServicioProducto">Producto relacionado</label>
-            <select class="rp-select" id="rpServicioProducto">
+            <select class="rp-select" id="rpServicioProducto" name="Producto_Relacionado">
               <option value="">Seleccione si aplica</option>
               <option>Elite Cooking System</option>
               <option>Línea de ollas (Novel / Innove / 5 Capas)</option>
@@ -1076,7 +1075,7 @@
 
           <div class="rp-field rp-field-full">
             <label for="rpServicioMensaje">Detalles de tu solicitud</label>
-            <textarea class="rp-textarea" id="rpServicioMensaje" placeholder="Explícanos brevemente qué necesita tu producto"></textarea>
+            <textarea class="rp-textarea" id="rpServicioMensaje" name="Mensaje" placeholder="Explícanos brevemente qué necesita tu producto"></textarea>
           </div>
 
           <div class="rp-form-actions">
@@ -1086,9 +1085,7 @@
             </button>
           </div>
 
-          <div id="rpServicioConfirm" role="status">
-            ✦ Tu reporte está listo en WhatsApp para atención inmediata. Si prefieres enviarlo por correo tradicional, haz clic aquí: <a id="rpServicioMailFallback" href="mailto:info@rpmiracle.com">Enviar por correo electrónico</a>.
-          </div>
+          <div id="rpServicioConfirm" role="status" aria-live="polite"></div>
 
         </form>
       </div>
