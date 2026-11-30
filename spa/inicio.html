@@ -941,11 +941,438 @@
 
     </div>
 
-    <div class="rp-products-footer">
-      <a class="rp-catalog-link" href="/productos">
-        <span>Ver las 10 líneas y categorías completas</span>
-        <span aria-hidden="true">→</span>
-      </a>
+    </section>
+
+  <div class="rp-lux-divider" aria-hidden="true"></div>
+
+  <!-- ===== 2B. CARRUSEL EDITORIAL DE LAS 10 COLECCIONES ===== -->
+  <section id="rp-collections-showcase" aria-label="Colecciones RP Miracle">
+    <style>
+      #spaInicioContent #rp-collections-showcase {
+        position: relative;
+        padding: 92px 24px 98px;
+        background:
+          radial-gradient(circle at 85% 20%, rgba(212, 175, 55, 0.08) 0%, transparent 45%),
+          linear-gradient(180deg, #050916 0%, #081024 55%, #050814 100%);
+        overflow: hidden;
+      }
+
+      #spaInicioContent .rp-col-wrap {
+        max-width: 1240px;
+        margin: 0 auto;
+      }
+
+      #spaInicioContent .rp-col-topbar {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 24px;
+        margin-bottom: 42px;
+        flex-wrap: wrap;
+      }
+
+      #spaInicioContent .rp-col-titles {
+        max-width: 660px;
+      }
+
+      #spaInicioContent .rp-col-titles .rp-section-title {
+        text-align: left;
+        margin-bottom: 12px;
+      }
+
+      #spaInicioContent .rp-col-titles .rp-section-sub {
+        text-align: left;
+        margin: 0;
+        max-width: 580px;
+      }
+
+      #spaInicioContent .rp-col-controls {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      #spaInicioContent .rp-col-arrow {
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        border: 1px solid rgba(212, 175, 55, 0.42);
+        background: rgba(12, 19, 42, 0.85);
+        color: #f5e29c;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: transform 0.22s ease, background 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+      }
+
+      #spaInicioContent .rp-col-arrow:hover {
+        transform: translateY(-2px);
+        background: linear-gradient(135deg, #f3dc8b 0%, #d4af37 100%);
+        border-color: transparent;
+        color: #060a18;
+        box-shadow: 0 10px 24px rgba(212, 175, 55, 0.28);
+      }
+
+      #spaInicioContent .rp-col-arrow svg {
+        width: 20px;
+        height: 20px;
+        stroke: currentColor;
+        stroke-width: 2.1;
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      #spaInicioContent .rp-col-track {
+        display: grid;
+        grid-auto-flow: column;
+        grid-auto-columns: calc((100% - 48px) / 3);
+        gap: 24px;
+        overflow-x: auto;
+        overscroll-behavior-x: contain;
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+        padding: 8px 4px 20px;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+      }
+
+      #spaInicioContent .rp-col-track::-webkit-scrollbar {
+        display: none;
+      }
+
+      #spaInicioContent .rp-col-card {
+        scroll-snap-align: start;
+        position: relative;
+        background: linear-gradient(168deg, rgba(16, 26, 56, 0.86) 0%, rgba(7, 12, 27, 0.96) 100%);
+        border: 1px solid rgba(212, 175, 55, 0.22);
+        border-radius: 20px;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        text-decoration: none !important;
+        color: #f8f6f0 !important;
+        box-shadow: 0 18px 42px rgba(0, 0, 0, 0.44);
+        transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.32s ease, box-shadow 0.32s ease;
+      }
+
+      #spaInicioContent .rp-col-card:hover {
+        transform: translateY(-6px);
+        border-color: rgba(245, 226, 156, 0.56);
+        box-shadow:
+          0 26px 56px rgba(0, 0, 0, 0.62),
+          0 0 26px rgba(212, 175, 55, 0.12);
+      }
+
+      #spaInicioContent .rp-col-card--featured {
+        border-color: rgba(212, 175, 55, 0.45);
+        background: linear-gradient(168deg, rgba(24, 36, 74, 0.92) 0%, rgba(8, 13, 30, 0.98) 100%);
+      }
+
+      #spaInicioContent .rp-col-stage {
+        position: relative;
+        aspect-ratio: 16 / 10;
+        padding: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: radial-gradient(
+          circle at 50% 52%,
+          rgba(212, 175, 55, 0.14) 0%,
+          rgba(15, 25, 54, 0.55) 56%,
+          rgba(6, 10, 24, 0.85) 100%
+        );
+        border-bottom: 1px solid rgba(212, 175, 55, 0.14);
+        overflow: hidden;
+      }
+
+      #spaInicioContent .rp-col-stage img {
+        max-width: 100%;
+        max-height: 100%;
+        width: auto;
+        height: auto;
+        object-fit: contain;
+        border-radius: 10px;
+        filter: drop-shadow(0 14px 24px rgba(0, 0, 0, 0.48));
+        transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+
+      #spaInicioContent .rp-col-card:hover .rp-col-stage img {
+        transform: scale(1.05);
+      }
+
+      #spaInicioContent .rp-col-pill {
+        position: absolute;
+        top: 14px;
+        left: 14px;
+        padding: 4px 11px;
+        border-radius: 999px;
+        background: rgba(6, 10, 24, 0.82);
+        backdrop-filter: blur(6px);
+        -webkit-backdrop-filter: blur(6px);
+        border: 1px solid rgba(212, 175, 55, 0.38);
+        color: #f5e29c;
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 1.2px;
+        text-transform: uppercase;
+        z-index: 2;
+      }
+
+      #spaInicioContent .rp-col-pill--gold {
+        background: linear-gradient(135deg, #f3dc8b 0%, #d4af37 100%);
+        color: #060a18;
+        border-color: transparent;
+        font-weight: 800;
+      }
+
+      #spaInicioContent .rp-col-info {
+        padding: 22px 24px 24px;
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+      }
+
+      #spaInicioContent .rp-col-info h3 {
+        margin: 0 0 8px;
+        font-family: 'Cormorant Garamond', Georgia, serif;
+        font-size: 26px;
+        font-weight: 700;
+        line-height: 1.15;
+        color: #f8f6f0;
+      }
+
+      #spaInicioContent .rp-col-info p {
+        margin: 0 0 18px;
+        font-size: 14px;
+        line-height: 1.62;
+        color: rgba(248, 246, 240, 0.74);
+        flex: 1;
+      }
+
+      #spaInicioContent .rp-col-cta {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 1.2px;
+        text-transform: uppercase;
+        color: #f5e29c;
+        transition: gap 0.22s ease;
+      }
+
+      #spaInicioContent .rp-col-card:hover .rp-col-cta {
+        gap: 13px;
+      }
+
+      #spaInicioContent .rp-col-bottom {
+        margin-top: 28px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        flex-wrap: wrap;
+      }
+
+      #spaInicioContent .rp-col-hint {
+        font-size: 12.5px;
+        color: rgba(248, 246, 240, 0.56);
+        letter-spacing: 0.4px;
+      }
+
+      @media (max-width: 1024px) {
+        #spaInicioContent .rp-col-track {
+          grid-auto-columns: calc((100% - 20px) / 2);
+          gap: 20px;
+        }
+      }
+
+      @media (max-width: 640px) {
+        #spaInicioContent #rp-collections-showcase {
+          padding: 72px 16px 76px;
+        }
+
+        #spaInicioContent .rp-col-track {
+          grid-auto-columns: 86%;
+          gap: 16px;
+        }
+
+        #spaInicioContent .rp-col-bottom {
+          flex-direction: column;
+          align-items: stretch;
+          text-align: center;
+        }
+
+        #spaInicioContent .rp-col-bottom .rp-catalog-link {
+          justify-content: center;
+        }
+      }
+    </style>
+
+    <div class="rp-col-wrap">
+
+      <div class="rp-col-topbar">
+        <div class="rp-col-titles">
+          <div class="rp-eyebrow">✦ Universo Culinario</div>
+          <h2 class="rp-section-title">Explora nuestras <em>10 Colecciones</em></h2>
+          <p class="rp-section-sub">
+            Recorre cada línea especializada de cocción, cuchillería, purificación y accesorios diseñados para elevar tu hogar.
+          </p>
+        </div>
+
+        <div class="rp-col-controls" aria-label="Controles del carrusel de colecciones">
+          <button
+            type="button"
+            class="rp-col-arrow"
+            aria-label="Colecciones anteriores"
+            onclick="(function(){var t=document.getElementById('rpLuxCarouselTrack');if(!t)return;if(t.scrollLeft<=12){t.scrollTo({left:t.scrollWidth,behavior:'smooth'});}else{t.scrollBy({left:-Math.max(300,Math.round(t.clientWidth*0.76)),behavior:'smooth'});}})()">
+            <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+
+          <button
+            type="button"
+            class="rp-col-arrow"
+            aria-label="Siguientes colecciones"
+            onclick="(function(){var t=document.getElementById('rpLuxCarouselTrack');if(!t)return;if(t.scrollLeft+t.clientWidth>=t.scrollWidth-12){t.scrollTo({left:0,behavior:'smooth'});}else{t.scrollBy({left:Math.max(300,Math.round(t.clientWidth*0.76)),behavior:'smooth'});}})()">
+            <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="rp-col-track" id="rpLuxCarouselTrack">
+
+        <a class="rp-col-card rp-col-card--featured" href="/elite-cooking-system">
+          <div class="rp-col-stage">
+            <span class="rp-col-pill rp-col-pill--gold">Nuevo Lanzamiento</span>
+            <img src="rc_images/elite_cooking_system_categoria_16x9.webp" alt="Elite Cooking System">
+          </div>
+          <div class="rp-col-info">
+            <h3>Elite Cooking System</h3>
+            <p>La nueva cúspide en ingeniería culinaria, presencia moderna y versatilidad diaria.</p>
+            <span class="rp-col-cta">Descubrir colección <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+
+        <a class="rp-col-card" href="/linea-novel">
+          <div class="rp-col-stage">
+            <span class="rp-col-pill">Acero Quirúrgico</span>
+            <img src="rc_images/cat_linea_novel.png" alt="Línea Novel">
+          </div>
+          <div class="rp-col-info">
+            <h3>Línea Novel</h3>
+            <p>Sistemas completos de cocción saludable y rendimiento profesional para toda la familia.</p>
+            <span class="rp-col-cta">Ver modelos <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+
+        <a class="rp-col-card" href="/linea-innove">
+          <div class="rp-col-stage">
+            <span class="rp-col-pill">Diseño Moderno</span>
+            <img src="rc_images/cat_linea_innove.png" alt="Línea Innove">
+          </div>
+          <div class="rp-col-info">
+            <h3>Línea Innove</h3>
+            <p>Estética contemporánea y tecnología avanzada para cocinar con máxima eficiencia.</p>
+            <span class="rp-col-cta">Ver modelos <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+
+        <a class="rp-col-card" href="/linea-5capas">
+          <div class="rp-col-stage">
+            <span class="rp-col-pill">Calor Uniforme</span>
+            <img src="rc_images/cat_linea_5_capas.png" alt="Línea 5 Capas">
+          </div>
+          <div class="rp-col-info">
+            <h3>Línea 5 Capas</h3>
+            <p>Construcción multicapa robusta para una retención térmica superior y duradera.</p>
+            <span class="rp-col-cta">Ver modelos <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+
+        <a class="rp-col-card" href="/linea_easy_release">
+          <div class="rp-col-stage">
+            <span class="rp-col-pill">Fácil Liberación</span>
+            <img src="rc_images/cat_easy_release.png" alt="Línea Easy Release">
+          </div>
+          <div class="rp-col-info">
+            <h3>Línea Easy Release</h3>
+            <p>Superficie especializada para cocinar con menos grasa y limpiar sin esfuerzo.</p>
+            <span class="rp-col-cta">Ver línea <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+
+        <a class="rp-col-card" href="/electrodomesticos">
+          <div class="rp-col-stage">
+            <span class="rp-col-pill">Potencia Pura</span>
+            <img src="rc_images/cat_electrodomesticos.png" alt="Electrodomésticos">
+          </div>
+          <div class="rp-col-info">
+            <h3>Electrodomésticos</h3>
+            <p>Licuadoras de alta potencia, extractores e inducción para una cocina inteligente.</p>
+            <span class="rp-col-cta">Ver equipos <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+
+        <a class="rp-col-card" href="/cuchillos-serie-precision-3">
+          <div class="rp-col-stage">
+            <span class="rp-col-pill">Corte Maestro</span>
+            <img src="rc_images/cat_cuchilleria.png" alt="Cuchillería Precision 3">
+          </div>
+          <div class="rp-col-info">
+            <h3>Cuchillería Precision 3</h3>
+            <p>Ergonomía perfecta, balance y filo de precisión profesional en cada preparación.</p>
+            <span class="rp-col-cta">Ver cuchillería <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+
+        <a class="rp-col-card" href="/sistemas-filtracion">
+          <div class="rp-col-stage">
+            <span class="rp-col-pill">Bienestar Hogar</span>
+            <img src="rc_images/cat_filtracion.png" alt="Sistemas de Filtración">
+          </div>
+          <div class="rp-col-info">
+            <h3>Filtración de Agua y Aire</h3>
+            <p>Tecnología avanzada de purificación para cuidar la salud integral de tu familia.</p>
+            <span class="rp-col-cta">Ver sistemas <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+
+        <a class="rp-col-card" href="/cafe_te_chocolate">
+          <div class="rp-col-stage">
+            <span class="rp-col-pill">Arte Barista</span>
+            <img src="rc_images/cat_cafe_te_chocolate.png" alt="Café, Té y Chocolate">
+          </div>
+          <div class="rp-col-info">
+            <h3>Café, Té y Chocolate</h3>
+            <p>Piezas especializadas para preparar y compartir bebidas de autor en casa.</p>
+            <span class="rp-col-cta">Ver selección <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+
+        <a class="rp-col-card" href="/accesorios">
+          <div class="rp-col-stage">
+            <span class="rp-col-pill">Complementos</span>
+            <img src="rc_images/cat_accesorios.png" alt="Accesorios">
+          </div>
+          <div class="rp-col-info">
+            <h3>Accesorios</h3>
+            <p>Utensilios y complementos funcionales que amplían las posibilidades de tu cocina.</p>
+            <span class="rp-col-cta">Ver accesorios <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+
+      </div>
+
+      <div class="rp-col-bottom">
+        <span class="rp-col-hint">✦ Desliza o usa las flechas para recorrer las 10 colecciones</span>
+        <a class="rp-catalog-link" href="/productos">
+          <span>Ir a la vista general del catálogo</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+
     </div>
   </section>
 
