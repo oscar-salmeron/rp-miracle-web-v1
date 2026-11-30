@@ -1151,33 +1151,32 @@
         <h3>Registro de Interés</h3>
         <p class="rp-apply-intro">Completa tus datos para coordinar tu orientación personalizada con nuestro equipo.</p>
 
-        <form
-          class="rp-form"
-          onsubmit="event.preventDefault();var f=this,nl=String.fromCharCode(10);var nom=(f.querySelector('#rpUneteNombre').value||'').trim(),tel=(f.querySelector('#rpUneteTelefono').value||'').trim(),cor=(f.querySelector('#rpUneteCorreo').value||'').trim(),ciu=(f.querySelector('#rpUneteCiudad').value||'').trim(),mod=(f.querySelector('#rpUneteModalidad').value||'').trim(),exp=(f.querySelector('#rpUneteExperiencia').value||'').trim(),msj=(f.querySelector('#rpUneteMensaje').value||'').trim();var txt='Hola RP Miracle, deseo información para unirme como Distribuidor:'+nl+'• Nombre: '+nom+nl+'• Teléfono: '+tel+(cor?nl+'• Correo: '+cor:'')+nl+'• Ciudad: '+ciu+(mod?nl+'• Disponibilidad: '+mod:'')+(exp?nl+'• Experiencia previa: '+exp:'')+(msj?nl+'• Comentarios: '+msj:'');var wa='https://wa.me/18183078642?text='+encodeURIComponent(txt);var ml='mailto:info@rpmiracle.com?subject='+encodeURIComponent('Postulación Distribuidor RP Miracle - '+nom)+'&body='+encodeURIComponent(txt);var fb=document.getElementById('rpUneteConfirm'),mb=document.getElementById('rpUneteMailFallback');if(mb)mb.setAttribute('href',ml);if(fb)fb.style.display='block';window.open(wa,'_blank','noopener');">
+        <form class="rp-form" data-rp-form="ÚNETE" data-rp-status="rpUneteConfirm">
+          <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" autocomplete="off">
 
           <div class="rp-field">
             <label for="rpUneteNombre">Nombre completo</label>
-            <input class="rp-input" id="rpUneteNombre" type="text" placeholder="Escribe tu nombre completo" required>
+            <input class="rp-input" id="rpUneteNombre" name="Nombre_Completo" type="text" placeholder="Escribe tu nombre completo" required>
           </div>
 
           <div class="rp-field">
             <label for="rpUneteTelefono">Teléfono</label>
-            <input class="rp-input" id="rpUneteTelefono" type="tel" placeholder="Escribe tu número" required>
+            <input class="rp-input" id="rpUneteTelefono" name="Telefono" type="tel" placeholder="Escribe tu número" required>
           </div>
 
           <div class="rp-field">
             <label for="rpUneteCorreo">Correo electrónico</label>
-            <input class="rp-input" id="rpUneteCorreo" type="email" placeholder="Escribe tu correo (opcional)">
+            <input class="rp-input" id="rpUneteCorreo" name="Correo_Electronico" type="email" placeholder="Escribe tu correo (opcional)">
           </div>
 
           <div class="rp-field">
             <label for="rpUneteCiudad">Ciudad / Estado</label>
-            <input class="rp-input" id="rpUneteCiudad" type="text" placeholder="Ej. Los Ángeles, CA" required>
+            <input class="rp-input" id="rpUneteCiudad" name="Ciudad_Estado" type="text" placeholder="Ej. Los Ángeles, CA" required>
           </div>
 
           <div class="rp-field">
             <label for="rpUneteModalidad">Disponibilidad de interés</label>
-            <select class="rp-select" id="rpUneteModalidad" required>
+            <select class="rp-select" id="rpUneteModalidad" name="Disponibilidad" required>
               <option value="">Seleccione una opción</option>
               <option>Tiempo completo</option>
               <option>Medio tiempo / Ingreso adicional</option>
@@ -1188,7 +1187,7 @@
 
           <div class="rp-field">
             <label for="rpUneteExperiencia">Experiencia en ventas</label>
-            <select class="rp-select" id="rpUneteExperiencia">
+            <select class="rp-select" id="rpUneteExperiencia" name="Experiencia_Previa">
               <option value="">Seleccione una opción</option>
               <option>Sin experiencia previa (listo para aprender)</option>
               <option>Atención al cliente o trato con personas</option>
@@ -1199,7 +1198,7 @@
 
           <div class="rp-field rp-field-full">
             <label for="rpUneteMensaje">Cuéntanos brevemente tus metas (opcional)</label>
-            <textarea class="rp-textarea" id="rpUneteMensaje" placeholder="¿Qué te gustaría lograr al desarrollar tu negocio con RP Miracle?"></textarea>
+            <textarea class="rp-textarea" id="rpUneteMensaje" name="Metas_y_Comentarios" placeholder="¿Qué te gustaría lograr al desarrollar tu negocio con RP Miracle?"></textarea>
           </div>
 
           <div class="rp-form-actions">
@@ -1209,9 +1208,7 @@
             </button>
           </div>
 
-          <div id="rpUneteConfirm" role="status">
-            ✦ Tu solicitud está lista en WhatsApp para atención inmediata. Si prefieres enviarla por correo electrónico, haz clic aquí: <a id="rpUneteMailFallback" href="mailto:info@rpmiracle.com">Enviar por correo</a>.
-          </div>
+          <div id="rpUneteConfirm" role="status" aria-live="polite"></div>
 
         </form>
       </div>
