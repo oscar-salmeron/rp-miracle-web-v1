@@ -1127,26 +1127,57 @@
 
   <div class="rp-lux-divider" aria-hidden="true"></div>
 
-  <!-- ===== 4. VIDEO DE PRESENTACIÓN OFICIAL ===== -->
-  <section class="rp-novel-cinema" aria-label="Video oficial Línea Novel">
+  <!-- ===== 4. TEATRO MULTIMEDIA INTERACTIVO (PRESENTACIÓN + USO Y CUIDADOS) ===== -->
+  <section class="rp-novel-cinema" aria-label="Videos oficiales Línea Novel">
+    <style>
+      #spaNovelLineContent .rp-novel-theater { max-width: 980px; margin: 0 auto; }
+      #spaNovelLineContent .rp-ntabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 22px; }
+      #spaNovelLineContent .rp-ntab { appearance: none; text-align: left; padding: 16px 20px; border-radius: 16px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(212, 175, 55, 0.20); color: rgba(248, 246, 240, 0.78); font-family: 'Plus Jakarta Sans', sans-serif; cursor: pointer; transition: all 0.22s ease; }
+      #spaNovelLineContent .rp-ntab:hover { border-color: rgba(245, 226, 156, 0.48); background: rgba(212, 175, 55, 0.07); }
+      #spaNovelLineContent .rp-ntab.is-active { background: linear-gradient(165deg, rgba(212, 175, 55, 0.16) 0%, rgba(212, 175, 55, 0.05) 100%); border-color: rgba(245, 226, 156, 0.62); color: #f8f6f0; box-shadow: 0 12px 28px rgba(0, 0, 0, 0.36); }
+      #spaNovelLineContent .rp-ntab-num { display: block; font-size: 10.5px; font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; color: #d4af37; margin-bottom: 4px; }
+      #spaNovelLineContent .rp-ntab-title { display: block; font-size: 14.5px; font-weight: 700; line-height: 1.3; }
+      @media (max-width: 680px) { #spaNovelLineContent .rp-ntabs { grid-template-columns: 1fr; } }
+    </style>
+
     <div class="rp-wrap">
 
       <div class="rp-section-head">
-        <div class="rp-eyebrow">✦ Presentación Audiovisual</div>
+        <div class="rp-eyebrow">✦ Experiencia Audiovisual</div>
         <h2 class="rp-section-title">Conoce la Línea <em>Novel™</em> en acción</h2>
         <p class="rp-section-sub">
-          Descubre cómo sus piezas italianas en acero quirúrgico cocinan en sus propios jugos preservando nutrientes y sabor.
+          Alterna entre la presentación culinaria de la colección y la guía práctica de uso y cuidados para conservar tus piezas impecables.
         </p>
       </div>
 
-      <div class="rp-cinema-frame">
-        <div class="rp-cinema-stage">
-          <iframe
-            src="https://www.youtube.com/embed/c_SLpnLRcUE"
-            title="Sistema de Cocina Línea Novel Royal Prestige"
-            loading="lazy"
-            allowfullscreen>
-          </iframe>
+      <div class="rp-novel-theater">
+        <div class="rp-ntabs" role="tablist" aria-label="Seleccionar video Línea Novel">
+          <button
+            type="button"
+            class="rp-ntab is-active"
+            onclick="(function(b,vid,ttl){if(b.classList.contains('is-active'))return;var s=b.closest('.rp-novel-theater');if(!s)return;s.querySelectorAll('.rp-ntab').forEach(function(x){x.classList.toggle('is-active',x===b);});var stg=s.querySelector('.rp-cinema-stage');if(!stg)return;var f=document.createElement('iframe');f.src='https://www.youtube.com/embed/'+vid;f.title=ttl;f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;stg.innerHTML='';stg.appendChild(f);})(this,'c_SLpnLRcUE','Sistema de Cocina Línea Novel Royal Prestige')">
+            <span class="rp-ntab-num">Video 01 • Presentación</span>
+            <span class="rp-ntab-title">Sistema de Cocina Línea Novel™</span>
+          </button>
+
+          <button
+            type="button"
+            class="rp-ntab"
+            onclick="(function(b,vid,ttl){if(b.classList.contains('is-active'))return;var s=b.closest('.rp-novel-theater');if(!s)return;s.querySelectorAll('.rp-ntab').forEach(function(x){x.classList.toggle('is-active',x===b);});var stg=s.querySelector('.rp-cinema-stage');if(!stg)return;var f=document.createElement('iframe');f.src='https://www.youtube.com/embed/'+vid;f.title=ttl;f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;stg.innerHTML='';stg.appendChild(f);})(this,'4zKG8m3jhkA','Guía de Uso y Cuidados Línea Novel Royal Prestige')">
+            <span class="rp-ntab-num">Video 02 • Guía Práctica</span>
+            <span class="rp-ntab-title">Uso y Cuidados Línea Novel™</span>
+          </button>
+        </div>
+
+        <div class="rp-cinema-frame">
+          <div class="rp-cinema-stage">
+            <iframe
+              src="https://www.youtube.com/embed/c_SLpnLRcUE"
+              title="Sistema de Cocina Línea Novel Royal Prestige"
+              loading="lazy"
+              allowfullscreen>
+            </iframe>
+          </div>
         </div>
       </div>
 
