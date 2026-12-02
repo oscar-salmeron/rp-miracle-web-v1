@@ -5,13 +5,14 @@
     position: relative;
     width: 100%;
     margin: 0;
-    padding: 84px 24px 38px;
+    padding: 84px 24px 48px;
     background:
       radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.08) 0%, rgba(212, 175, 55, 0) 52%),
       linear-gradient(180deg, #060a18 0%, #030611 100%);
     border-top: 1px solid rgba(212, 175, 55, 0.34);
     color: #f8f6f0;
     font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+    text-align: left;
     overflow-x: hidden;
     box-sizing: border-box;
   }
@@ -45,12 +46,17 @@
     margin: 0 auto;
   }
 
-  /* ===== GRILLA SUPERIOR DE 4 COLUMNAS ===== */
+  /* ===== GRILLA SUPERIOR DE 4 COLUMNAS (ESCRITORIO + IPAD) ===== */
   .rp-footer-grid {
     display: grid;
     grid-template-columns: 1.35fr 1fr 0.85fr 1.15fr;
     gap: 44px;
     padding-bottom: 56px;
+    align-items: start;
+  }
+
+  .rp-footer-grid > * {
+    min-width: 0;
   }
 
   /* Columna 1: Sello + Identidad */
@@ -129,6 +135,7 @@
     letter-spacing: 2px;
     text-transform: uppercase;
     color: #dfc068;
+    white-space: nowrap;
   }
 
   .rp-footer-desc {
@@ -188,6 +195,7 @@
   .rp-footer-list a {
     display: inline-flex;
     align-items: center;
+    flex-wrap: wrap;
     gap: 8px;
     color: rgba(248, 246, 240, 0.76) !important;
     text-decoration: none !important;
@@ -258,6 +266,7 @@
     display: flex;
     flex-direction: column;
     gap: 2px;
+    min-width: 0;
   }
 
   .rp-footer-contact-label {
@@ -301,7 +310,7 @@
     align-items: center;
     justify-content: space-between;
     gap: 18px;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
   }
 
   .rp-footer-copy {
@@ -362,17 +371,115 @@
     margin-bottom: 2px;
   }
 
-  /* ===== RESPONSIVE ===== */
-  @media (max-width: 1080px) {
+  /* ===== AJUSTE PROPORCIONAL EN IPAD / TABLETAS (MANTIENE LAS 4 COLUMNAS DE ESCRITORIO) ===== */
+  @media (min-width: 700px) and (max-width: 1120px) {
+    .rp-footer {
+      padding: 64px 20px 72px;
+    }
+
     .rp-footer-grid {
-      grid-template-columns: 1fr 1fr;
-      gap: 38px 32px;
+      grid-template-columns: 1.25fr 1fr 0.82fr 1.1fr;
+      gap: clamp(16px, 2.3vw, 30px);
+      padding-bottom: 44px;
+    }
+
+    .rp-footer-logo {
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .rp-footer-seal {
+      width: clamp(42px, 5vw, 54px);
+      height: clamp(42px, 5vw, 54px);
+    }
+
+    .rp-footer-brand-name {
+      font-size: clamp(18.5px, 2.2vw, 24px);
+      letter-spacing: 1.4px;
+    }
+
+    .rp-footer-brand-motto {
+      font-size: 8px;
+      letter-spacing: 1.3px;
+    }
+
+    .rp-footer-desc {
+      font-size: clamp(12.5px, 1.4vw, 13.8px);
+      line-height: 1.62;
+      margin-bottom: 16px;
+    }
+
+    .rp-footer-badge {
+      padding: 6px 11px;
+      font-size: 10px;
+      letter-spacing: 0.4px;
+    }
+
+    .rp-footer-heading {
+      margin: 4px 0 16px;
+      font-size: 10.5px;
+      letter-spacing: 1.6px;
+      padding-bottom: 10px;
+    }
+
+    .rp-footer-list {
+      gap: 9px;
+    }
+
+    .rp-footer-list a {
+      font-size: clamp(12.5px, 1.4vw, 13.5px);
+      gap: 6px;
+    }
+
+    .rp-footer-tag-new {
+      font-size: 8.5px;
+      padding: 2px 6px;
+    }
+
+    .rp-footer-contact-list {
+      gap: 12px;
+    }
+
+    .rp-footer-contact-item {
+      gap: 10px;
+    }
+
+    .rp-footer-contact-icon {
+      width: 30px;
+      height: 30px;
+      min-width: 30px;
+      border-radius: 8px;
+    }
+
+    .rp-footer-contact-icon svg {
+      width: 14px;
+      height: 14px;
+    }
+
+    .rp-footer-contact-label {
+      font-size: 10px;
+      letter-spacing: 0.6px;
+    }
+
+    .rp-footer-contact-value,
+    .rp-footer-contact-value a {
+      font-size: clamp(12.5px, 1.4vw, 13.5px);
+    }
+
+    .rp-footer-meta-bar {
+      padding: 22px 0;
+    }
+
+    .rp-footer-copy,
+    .rp-footer-credit {
+      font-size: 12.5px;
     }
   }
 
-  @media (max-width: 640px) {
+  /* ===== TELÉFONOS MÓVILES ===== */
+  @media (max-width: 699px) {
     .rp-footer {
-      padding: 64px 18px 30px;
+      padding: 60px 18px 82px;
     }
 
     .rp-footer-grid {
