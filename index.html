@@ -97,8 +97,8 @@
   <div id="siteFooter"></div>
 
   <!-- LOADERS -->
-  <script src="load-layout.js?v=3.0"></script>
-  <script src="app.js?v=3.0"></script>
+  <script src="load-layout.js?v=4.0"></script>
+  <script src="app.js?v=4.0"></script>
 
 </div>
 
@@ -361,11 +361,22 @@
 
 <div id="rp-popup-overlay" aria-hidden="true">
   <div id="rp-popup-box" role="dialog" aria-modal="true" aria-labelledby="rp-popup-title">
-    <div class="rp-popup-badge">✦ Invitación Especial RP Miracle</div>
+    <div
+      class="rp-popup-badge"
+      data-es="✦ Invitación Especial RP Miracle"
+      data-en="✦ RP Miracle Special Invitation"
+    >✦ Invitación Especial RP Miracle</div>
 
-    <h2 id="rp-popup-title">Participa en una encuesta y recibe un regalo</h2>
+    <h2
+      id="rp-popup-title"
+      data-es="Participa en una encuesta y recibe un regalo"
+      data-en="Take a short survey and receive a gift"
+    >Participa en una encuesta y recibe un regalo</h2>
 
-    <p>
+    <p
+      data-es="Estamos realizando un estudio de opinión sobre productos de cocina para el hogar. Escríbenos para más detalles y conoce cómo participar."
+      data-en="We are conducting a home cookware opinion study. Message us for full details and find out how to participate."
+    >
       Estamos realizando un estudio de opinión sobre productos de cocina para el hogar.
       Escríbenos para más detalles y conoce cómo participar.
     </p>
@@ -373,6 +384,10 @@
     <a
       class="rp-popup-main-btn"
       href="https://wa.me/18183078642?text=Hola,%20quiero%20participar%20en%20la%20encuesta%20de%20RP%20Miracle"
+      data-href-es="https://wa.me/18183078642?text=Hola,%20quiero%20participar%20en%20la%20encuesta%20de%20RP%20Miracle"
+      data-href-en="https://wa.me/18183078642?text=Hello,%20I%20would%20like%20to%20participate%20in%20the%20RP%20Miracle%20survey"
+      data-es="Escríbenos por WhatsApp para más detalles"
+      data-en="Message us on WhatsApp for details"
       target="_blank"
       rel="noopener noreferrer"
       onclick="cerrarPopupRPMiracle()"
@@ -380,7 +395,13 @@
       Escríbenos por WhatsApp para más detalles
     </a>
 
-    <button type="button" class="rp-popup-close-btn" onclick="cerrarPopupRPMiracle()">
+    <button
+      type="button"
+      class="rp-popup-close-btn"
+      data-es="No, gracias"
+      data-en="No, thank you"
+      onclick="cerrarPopupRPMiracle()"
+    >
       No, gracias
     </button>
   </div>
@@ -389,9 +410,13 @@
 <a
   id="rp-wa-floating"
   href="https://wa.me/18183078642?text=Hola,%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20los%20productos%20de%20RP%20Miracle"
+  data-href-es="https://wa.me/18183078642?text=Hola,%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20los%20productos%20de%20RP%20Miracle"
+  data-href-en="https://wa.me/18183078642?text=Hello,%20I%20would%20like%20more%20information%20about%20RP%20Miracle%20products"
   target="_blank"
   rel="noopener noreferrer"
   aria-label="Escríbenos por WhatsApp"
+  data-aria-es="Escríbenos por WhatsApp"
+  data-aria-en="Message us on WhatsApp"
 >
   <span class="rp-wa-icon-wrap" aria-hidden="true">
     <svg class="rp-wa-icon" viewBox="0 0 32 32">
@@ -401,12 +426,47 @@
   </span>
 
   <span class="rp-wa-texts">
-    <span class="rp-wa-label-top">Atención inmediata</span>
-    <span class="rp-wa-label-main">Escríbenos por WhatsApp</span>
+    <span class="rp-wa-label-top" data-es="Atención inmediata" data-en="Immediate assistance">Atención inmediata</span>
+    <span class="rp-wa-label-main" data-es="Escríbenos por WhatsApp" data-en="Chat on WhatsApp">Escríbenos por WhatsApp</span>
   </span>
 </a>
 
 <script>
+  function cerrarPopupRPMiracle() {
+    var overlay = document.getElementById('rp-popup-overlay');
+    if (overlay) {
+      overlay.style.display = 'none';
+      overlay.setAttribute('aria-hidden', 'true');
+    }
+    sessionStorage.setItem('rp_popup_seen', 'true');
+  }
+
+  window.addEventListener('load', function () {
+    var overlay = document.getElementById('rp-popup-overlay');
+
+    if (overlay) {
+      overlay.addEventListener('click', function (e) {
+        if (e.target === overlay) cerrarPopupRPMiracle();
+      });
+    }
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') cerrarPopupRPMiracle();
+    });
+
+    if (!sessionStorage.getItem('rp_popup_seen')) {
+      setTimeout(function () {
+        if (overlay) {
+          if (typeof window.applySiteTranslations === 'function') {
+            window.applySiteTranslations(overlay);
+          }
+          overlay.style.display = 'flex';
+          overlay.setAttribute('aria-hidden', 'false');
+        }
+      }, 6000);
+    }
+  });
+</script>
   function cerrarPopupRPMiracle() {
     var overlay = document.getElementById('rp-popup-overlay');
     if (overlay) {
