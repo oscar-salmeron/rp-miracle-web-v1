@@ -79,14 +79,20 @@
     '/frescapure-shower': 'frescapure-shower.html',
     '/filtracion-aire': 'filtracion-aire.html',
 
-    '/juegos_servir': 'juegos_servir.html',
+    '/juegos_servir': 'accesorios.html',
     '/cafe_te_chocolate': 'cafe_te_chocolate.html',
-    '/miscelaneo': 'miscelaneo.html',
-    '/almacenamiento': 'almacenamiento.html'
+    '/miscelaneo': 'accesorios.html',
+    '/almacenamiento': 'accesorios.html'
+  };
+
+  const accessorySubViewMap = {
+    '/almacenamiento': 'almacenamiento',
+    '/juegos_servir': 'servir',
+    '/miscelaneo': 'miscelaneo'
   };
 
   const realPages = {};
-  let isNavigating = false;
+  let routeRenderToken = 0;
 
   function normalizePath(p) {
     if (!p) return '/';
@@ -121,12 +127,19 @@
     const file = routes[cleanPath];
 
     if (!file) {
-      container.innerHTML = '<div style="padding:110px 20px; text-align:center; color:#f8f6f0;"><h2>Página no encontrada</h2><p style="color:#b6c0d4;">La ruta solicitada no está disponible.</p><a href="/" style="color:#d4af37; font-weight:700;">Volver al inicio</a></div>';
+      container.innerHTML =
+        '<div style="padding:110px 20px; text-align:center; color:#f8f6f0;">' +
+        '<h2 data-es="Página no encontrada" data-en="Page Not Found">Página no encontrada</h2>' +
+        '<p style="color:#b6c0d4;" data-es="La ruta solicitada no está disponible." data-en="The requested page is not available.">La ruta solicitada no está disponible.</p>' +
+        '<a href="/" style="color:#d4af37; font-weight:700;" data-es="Volver al inicio" data-en="Back to Home">Volver al inicio</a>' +
+        '</div>';
+      if (typeof window.applySiteTranslations === 'function') {
+        window.applySiteTranslations(container);
+      }
       return;
     }
 
-    if (isNavigating) return;
-    isNavigating = true;
+    const myToken = ++routeRenderToken;
     container.classList.add('rp-route-loading');
 
     try {
@@ -150,6 +163,9 @@
           throw new Error('Archivo no encontrado ni en spa/ ni en raíz.');
         }
       }
+
+      // Evita condiciones de carrera si el usuario cambió de ruta rápidamente (Regla 3)
+      if (myToken !== routeRenderToken) return;
 
       // === REVIVIDOR DE IMÁGENES ===
       html = html.replace(/(src="[^"]+\.(?:png|jpe?g|webp|gif|svg))"/gi, `$1?t=${timestamp}"`);
@@ -176,17 +192,45 @@
         s.remove();
       });
 
+      // Extrae scripts locales de la vista para ejecutarlos limpiamente tras inyectar HTML
+      const viewScripts = Array.from(temp.querySelectorAll('script'));
+      viewScripts.forEach(function (s) {
+        s.remove();
+      });
+
+      // Limpia cualquier listener de idioma de la vista anterior (Regla 2)
+      if (typeof window.__vistaActivaLangListener === 'function') {
+        window.removeEventListener('rpmiracle:langchange', window.__vistaActivaLangListener);
+        window.__vistaActivaLangListener = null;
+      }
+
       container.innerHTML = temp.innerHTML;
 
-      // === ACTUALIZACIÓN DINÁMICA DEL TÍTULO DE PESTAÑA ===
-      const titleNode = container.querySelector('[data-spa-title]');
-      const h1Node = container.querySelector('h1');
-      if (titleNode && titleNode.textContent.trim()) {
-        document.title = titleNode.textContent.trim();
-      } else if (h1Node && h1Node.textContent.trim()) {
-        document.title = h1Node.textContent.trim() + ' | RP Miracle';
-      } else {
-        document.title = 'RP Miracle | Cocina con Autoridad y Excelencia';
+      // Ejecuta los scripts internos de la vista cargada
+      viewScripts.forEach(function (oldScript) {
+        const newScript = document.createElement('script');
+        Array.from(oldScript.attributes).forEach(function (attr) {
+          newScript.setAttribute(attr.name, attr.value);
+        });
+        if (!oldScript.src) {
+          newScript.textContent = oldScript.textContent;
+        }
+        container.appendChild(newScript);
+      });
+
+      // Si entró por una ruta heredada de accesorios, abre su pestaña interna
+      const subTab = accessorySubViewMap[cleanPath];
+      if (subTab) {
+        const subBtn = container.querySelector('.rp-accnav-btn[data-go-view="' + subTab + '"]');
+        if (subBtn) subBtn.click();
+      }
+
+      // Aplica traducciones declarativas y título dinámico según idioma activo
+      if (typeof window.applySiteTranslations === 'function') {
+        window.applySiteTranslations(container);
+      }
+      if (typeof window.syncSpaDocumentTitle === 'function') {
+        window.syncSpaDocumentTitle(container);
       }
 
       if (pushState) {
@@ -201,13 +245,21 @@
         detail: { path: cleanPath }
       }));
     } catch (error) {
+      if (myToken !== routeRenderToken) return;
       console.error('Error cargando ruta SPA:', cleanPath, error);
-      container.innerHTML = '<div style="padding:110px 20px; text-align:center; color:#f8f6f0;"><h2>Página no encontrada</h2><p style="color:#b6c0d4;">Intenta recargar el sitio web.</p><a href="/" style="color:#d4af37; font-weight:700;">Volver al inicio</a></div>';
+      container.innerHTML =
+        '<div style="padding:110px 20px; text-align:center; color:#f8f6f0;">' +
+        '<h2 data-es="Página no encontrada" data-en="Page Not Found">Página no encontrada</h2>' +
+        '<p style="color:#b6c0d4;" data-es="Intenta recargar el sitio web." data-en="Please try reloading the website.">Intenta recargar el sitio web.</p>' +
+        '<a href="/" style="color:#d4af37; font-weight:700;" data-es="Volver al inicio" data-en="Back to Home">Volver al inicio</a>' +
+        '</div>';
+      if (typeof window.applySiteTranslations === 'function') {
+        window.applySiteTranslations(container);
+      }
     } finally {
-      container.classList.remove('rp-route-loading');
-      setTimeout(() => {
-        isNavigating = false;
-      }, 60);
+      if (myToken === routeRenderToken) {
+        container.classList.remove('rp-route-loading');
+      }
     }
   }
 
@@ -308,9 +360,13 @@
         : 'rgba(212, 175, 55, 0.10)';
     }
 
+    const isEn = typeof window.getSiteLang === 'function' && window.getSiteLang() === 'en';
+
     if (!RP_WEB3FORMS_KEY || RP_WEB3FORMS_KEY === 'PEGA_AQUI_TU_ACCESS_KEY') {
       showStatus(
-        '⚠ Falta configurar la clave de envío en app.js. Mientras tanto, puedes llamarnos al <a href="tel:+18188140397">(818) 814-0397</a>.',
+        isEn
+          ? '⚠ Delivery key is not configured in app.js. Meanwhile, you can call us at <a href="tel:+18188140397">(818) 814-0397</a>.'
+          : '⚠ Falta configurar la clave de envío en app.js. Mientras tanto, puedes llamarnos al <a href="tel:+18188140397">(818) 814-0397</a>.',
         true
       );
       return;
@@ -319,7 +375,7 @@
     if (submitBtn) {
       submitBtn.disabled = true;
       submitBtn.style.opacity = '0.72';
-      submitBtn.innerHTML = '<span>Enviando solicitud...</span>';
+      submitBtn.innerHTML = isEn ? '<span>Sending request...</span>' : '<span>Enviando solicitud...</span>';
     }
 
     try {
@@ -331,6 +387,7 @@
         access_key: RP_WEB3FORMS_KEY,
         from_name: 'RP Miracle Web — ' + seccion,
         subject: '[RP MIRACLE | ' + seccion + '] ' + (nombre ? 'Solicitud de ' + nombre : 'Nueva consulta web'),
+        Idioma_Cliente: isEn ? 'English (EN)' : 'Español (ES)',
         Seccion_Origen: seccion
       };
 
@@ -358,10 +415,15 @@
       const result = await response.json();
 
       if (response.ok && result.success) {
+        const nowEn = typeof window.getSiteLang === 'function' && window.getSiteLang() === 'en';
         showStatus(
-          '✦ <strong>¡Mensaje enviado con éxito!</strong> Hemos recibido tu solicitud desde la sección <strong>' +
-            seccion +
-            '</strong>. Un asesor de RP Miracle se pondrá en contacto contigo a la brevedad.',
+          nowEn
+            ? '✦ <strong>Message sent successfully!</strong> We have received your request from the <strong>' +
+              seccion +
+              '</strong> section. An RP Miracle advisor will contact you shortly.'
+            : '✦ <strong>¡Mensaje enviado con éxito!</strong> Hemos recibido tu solicitud desde la sección <strong>' +
+              seccion +
+              '</strong>. Un asesor de RP Miracle se pondrá en contacto contigo a la brevedad.',
           false
         );
         form.reset();
@@ -370,8 +432,11 @@
       }
     } catch (error) {
       console.error('Error enviando formulario RP Miracle:', error);
+      const nowEn = typeof window.getSiteLang === 'function' && window.getSiteLang() === 'en';
       showStatus(
-        'No pudimos enviar tu mensaje en este momento. Por favor intenta nuevamente o llámanos directamente al <a href="tel:+18188140397">(818) 814-0397</a>.',
+        nowEn
+          ? 'We could not send your message right now. Please try again or call us directly at <a href="tel:+18188140397">(818) 814-0397</a>.'
+          : 'No pudimos enviar tu mensaje en este momento. Por favor intenta nuevamente o llámanos directamente al <a href="tel:+18188140397">(818) 814-0397</a>.',
         true
       );
     } finally {
@@ -379,6 +444,9 @@
         submitBtn.disabled = false;
         submitBtn.style.opacity = '';
         submitBtn.innerHTML = originalBtnHTML;
+        if (typeof window.applySiteTranslations === 'function') {
+          window.applySiteTranslations(submitBtn);
+        }
       }
     }
   });
