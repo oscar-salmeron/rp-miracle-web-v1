@@ -1,4 +1,9 @@
-<div data-spa-title style="display:none;">Catálogo de Productos | RP Miracle</div>
+<div
+  data-spa-title
+  style="display:none;"
+  data-es="Catálogo de Productos | RP Miracle"
+  data-en="Product Catalog | RP Miracle"
+>Catálogo de Productos | RP Miracle</div>
 
 <section id="spaProductosContent">
 
@@ -681,36 +686,62 @@
   </style>
 
   <!-- ===== 1. HERO CATÁLOGO ===== -->
-  <section id="rpm-prod-hero" aria-label="Presentación del Catálogo RP Miracle">
+  <section
+    id="rpm-prod-hero"
+    aria-label="Presentación del Catálogo RP Miracle"
+    data-aria-es="Presentación del Catálogo RP Miracle"
+    data-aria-en="RP Miracle Catalog Showcase"
+  >
     <div class="rp-prod-hero-wrap">
 
-      <nav class="rp-breadcrumbs" aria-label="Ruta de navegación">
-        <a href="/">Inicio</a>
+      <nav
+        class="rp-breadcrumbs"
+        aria-label="Ruta de navegación"
+        data-aria-es="Ruta de navegación"
+        data-aria-en="Breadcrumb"
+      >
+        <a href="/" data-es="Inicio" data-en="Home">Inicio</a>
         <span aria-hidden="true">/</span>
-        <span class="rp-bc-current">Productos</span>
+        <span class="rp-bc-current" data-es="Productos" data-en="Products">Productos</span>
       </nav>
 
       <div class="rp-prod-hero-grid">
         <div class="rp-prod-hero-copy">
-          <div class="rp-eyebrow">✦ Catálogo Oficial • Royal Prestige®</div>
-          <h1>Colecciones <em>RP Miracle</em></h1>
-          <p class="rp-prod-hero-lead">
+          <div
+            class="rp-eyebrow"
+            data-es="✦ Catálogo Oficial • Royal Prestige®"
+            data-en="✦ Official Catalog • Royal Prestige®"
+          >✦ Catálogo Oficial • Royal Prestige®</div>
+          <h1
+            data-html-es="Colecciones <em>RP Miracle</em>"
+            data-html-en="<em>RP Miracle</em> Collections"
+          >Colecciones <em>RP Miracle</em></h1>
+          <p
+            class="rp-prod-hero-lead"
+            data-es="Explora nuestras 10 líneas especializadas en sistemas de cocción saludable, cuchillería de precisión y purificación avanzada. Te guiamos paso a paso para elegir la opción ideal según tu hogar y presupuesto."
+            data-en="Explore our 10 specialized lines in healthy cooking systems, precision cutlery, and advanced filtration. We guide you step by step to choose the ideal option for your home and budget."
+          >
             Explora nuestras 10 líneas especializadas en sistemas de cocción saludable, cuchillería de precisión y purificación avanzada. Te guiamos paso a paso para elegir la opción ideal según tu hogar y presupuesto.
           </p>
 
           <div class="rp-prod-hero-actions">
             <a class="rp-btn-lux-gold" href="#categorias">
-              <span>Explorar Colecciones</span>
+              <span data-es="Explorar Colecciones" data-en="Explore Collections">Explorar Colecciones</span>
               <span aria-hidden="true">↓</span>
             </a>
             <a class="rp-btn-lux-outline" href="/contacto">
-              <span>Solicitar Asesoría</span>
+              <span data-es="Solicitar Asesoría" data-en="Request Consultation">Solicitar Asesoría</span>
             </a>
           </div>
         </div>
 
         <div class="rp-prod-hero-visual">
-          <img src="rc_images/hero_productos.png" alt="Colecciones de productos RP Miracle">
+          <img
+            src="rc_images/hero_productos.png"
+            alt="Colecciones de productos RP Miracle"
+            data-alt-es="Colecciones de productos RP Miracle"
+            data-alt-en="RP Miracle product collections"
+          >
         </div>
       </div>
 
@@ -720,20 +751,39 @@
   <div class="rp-lux-divider" aria-hidden="true"></div>
 
   <!-- ===== 2. GALERÍA INTERACTIVA DE LAS 10 CATEGORÍAS ===== -->
-  <section id="categorias" aria-label="Categorías de productos RP Miracle">
+  <section
+    id="categorias"
+    aria-label="Categorías de productos RP Miracle"
+    data-aria-es="Categorías de productos RP Miracle"
+    data-aria-en="RP Miracle product categories"
+  >
     <div class="rp-cat-wrap">
 
       <div class="rp-cat-head">
-        <div class="rp-eyebrow">✦ Selección Completa</div>
-        <h2>Nuestras <em>10 Líneas</em> y Categorías</h2>
-        <p>Filtra por especialidad o recorre todo nuestro portafolio de soluciones premium para la cocina y el hogar.</p>
+        <div class="rp-eyebrow" data-es="✦ Selección Completa" data-en="✦ Complete Selection">✦ Selección Completa</div>
+        <h2
+          data-html-es="Nuestras <em>10 Líneas</em> y Categorías"
+          data-html-en="Our <em>10 Lines</em> &amp; Categories"
+        >Nuestras <em>10 Líneas</em> y Categorías</h2>
+        <p
+          data-es="Filtra por especialidad o recorre todo nuestro portafolio de soluciones premium para la cocina y el hogar."
+          data-en="Filter by specialty or browse our complete portfolio of premium kitchen and home solutions."
+        >Filtra por especialidad o recorre todo nuestro portafolio de soluciones premium para la cocina y el hogar.</p>
       </div>
 
       <!-- Barra de filtros interactivos -->
-      <div class="rp-filter-bar" role="tablist" aria-label="Filtrar categorías">
+      <div
+        class="rp-filter-bar"
+        role="tablist"
+        aria-label="Filtrar categorías"
+        data-aria-es="Filtrar categorías"
+        data-aria-en="Filter categories"
+      >
         <button
           type="button"
           class="rp-filter-btn is-active"
+          data-es="Todas (10)"
+          data-en="All (10)"
           onclick="(function(btn,cat){var root=document.getElementById('spaProductosContent');if(!root)return;root.querySelectorAll('.rp-filter-btn').forEach(function(b){b.classList.toggle('is-active',b===btn);});var grid=document.getElementById('rpGrid');if(grid){grid.setAttribute('data-active',cat);}root.querySelectorAll('#rpGrid .rp-cat-card').forEach(function(c){c.style.display=(cat==='all'||c.getAttribute('data-cat')===cat)?'':'none';});})(this,'all')">
           Todas (10)
         </button>
@@ -741,6 +791,8 @@
         <button
           type="button"
           class="rp-filter-btn"
+          data-es="Sistemas de Cocina (5)"
+          data-en="Cooking Systems (5)"
           onclick="(function(btn,cat){var root=document.getElementById('spaProductosContent');if(!root)return;root.querySelectorAll('.rp-filter-btn').forEach(function(b){b.classList.toggle('is-active',b===btn);});var grid=document.getElementById('rpGrid');if(grid){grid.setAttribute('data-active',cat);}root.querySelectorAll('#rpGrid .rp-cat-card').forEach(function(c){c.style.display=(cat==='all'||c.getAttribute('data-cat')===cat)?'':'none';});})(this,'cocina')">
           Sistemas de Cocina (5)
         </button>
@@ -748,6 +800,8 @@
         <button
           type="button"
           class="rp-filter-btn"
+          data-es="Potencia y Purificación (2)"
+          data-en="Power &amp; Filtration (2)"
           onclick="(function(btn,cat){var root=document.getElementById('spaProductosContent');if(!root)return;root.querySelectorAll('.rp-filter-btn').forEach(function(b){b.classList.toggle('is-active',b===btn);});var grid=document.getElementById('rpGrid');if(grid){grid.setAttribute('data-active',cat);}root.querySelectorAll('#rpGrid .rp-cat-card').forEach(function(c){c.style.display=(cat==='all'||c.getAttribute('data-cat')===cat)?'':'none';});})(this,'tecnologia')">
           Potencia y Purificación (2)
         </button>
@@ -755,6 +809,8 @@
         <button
           type="button"
           class="rp-filter-btn"
+          data-es="Cuchillería, Café y Accesorios (3)"
+          data-en="Cutlery, Coffee &amp; Accessories (3)"
           onclick="(function(btn,cat){var root=document.getElementById('spaProductosContent');if(!root)return;root.querySelectorAll('.rp-filter-btn').forEach(function(b){b.classList.toggle('is-active',b===btn);});var grid=document.getElementById('rpGrid');if(grid){grid.setAttribute('data-active',cat);}root.querySelectorAll('#rpGrid .rp-cat-card').forEach(function(c){c.style.display=(cat==='all'||c.getAttribute('data-cat')===cat)?'':'none';});})(this,'especialidades')">
           Cuchillería, Café y Accesorios (3)
         </button>
@@ -765,22 +821,37 @@
 
         <!-- 1. ELITE COOKING SYSTEM (COLECCIÓN INSIGNIA) -->
         <article class="rp-cat-card rp-cat-card--flagship" data-cat="cocina" data-name="Elite Cooking System">
-          <a class="rp-cat-hit" href="/elite-cooking-system" aria-label="Ver Elite Cooking System"></a>
+          <a
+            class="rp-cat-hit"
+            href="/elite-cooking-system"
+            aria-label="Ver Elite Cooking System"
+            data-aria-es="Ver Elite Cooking System"
+            data-aria-en="View Elite Cooking System"
+          ></a>
           <div class="rp-cat-stage">
-            <span class="rp-cat-pill rp-cat-pill--gold">Nuevo Lanzamiento</span>
+            <span class="rp-cat-pill rp-cat-pill--gold" data-es="Nuevo Lanzamiento" data-en="New Release">Nuevo Lanzamiento</span>
             <img src="rc_images/elite_cooking_system_categoria_16x9.webp" alt="Elite Cooking System RP Miracle">
           </div>
           <div class="rp-cat-body">
-            <span class="rp-cat-kicker">Colección Insignia</span>
+            <span class="rp-cat-kicker" data-es="Colección Insignia" data-en="Flagship Collection">Colección Insignia</span>
             <h3>Elite Cooking System</h3>
             <ul class="rp-cat-bullets">
-              <li>La nueva generación de cocción de alto desempeño y estética distinguida</li>
-              <li>Set principal, base magnética, sartenes y accesorios especializados</li>
-              <li>Diseñado para ofrecer una experiencia culinaria superior todos los días</li>
+              <li
+                data-es="La nueva generación de cocción de alto desempeño y estética distinguida"
+                data-en="The next generation of high-performance cookware and distinguished aesthetics"
+              >La nueva generación de cocción de alto desempeño y estética distinguida</li>
+              <li
+                data-es="Set principal, base magnética, sartenes y accesorios especializados"
+                data-en="Main set, magnetic trivet, skillets, and specialized accessories"
+              >Set principal, base magnética, sartenes y accesorios especializados</li>
+              <li
+                data-es="Diseñado para ofrecer una experiencia culinaria superior todos los días"
+                data-en="Engineered to deliver a superior culinary experience every day"
+              >Diseñado para ofrecer una experiencia culinaria superior todos los días</li>
             </ul>
             <div class="rp-cat-actions">
               <a class="rp-cat-btn" href="/elite-cooking-system">
-                <span>Descubrir colección Elite</span>
+                <span data-es="Descubrir colección Elite" data-en="Discover Elite collection">Descubrir colección Elite</span>
                 <span aria-hidden="true">→</span>
               </a>
             </div>
@@ -789,22 +860,42 @@
 
         <!-- 2. LÍNEA NOVEL -->
         <article class="rp-cat-card" data-cat="cocina" data-name="Línea Novel">
-          <a class="rp-cat-hit" href="/linea-novel" aria-label="Ver Línea Novel"></a>
+          <a
+            class="rp-cat-hit"
+            href="/linea-novel"
+            aria-label="Ver Línea Novel"
+            data-aria-es="Ver Línea Novel"
+            data-aria-en="View Novel Line"
+          ></a>
           <div class="rp-cat-stage">
-            <span class="rp-cat-pill">Acero Quirúrgico</span>
-            <img src="rc_images/cat_linea_novel.png" alt="Línea Novel Royal Prestige">
+            <span class="rp-cat-pill" data-es="Acero Quirúrgico" data-en="Surgical Steel">Acero Quirúrgico</span>
+            <img
+              src="rc_images/cat_linea_novel.png"
+              alt="Línea Novel Royal Prestige"
+              data-alt-es="Línea Novel Royal Prestige"
+              data-alt-en="Royal Prestige Novel Line"
+            >
           </div>
           <div class="rp-cat-body">
-            <span class="rp-cat-kicker">Sistemas de Cocina</span>
-            <h3>Línea Novel</h3>
+            <span class="rp-cat-kicker" data-es="Sistemas de Cocina" data-en="Cooking Systems">Sistemas de Cocina</span>
+            <h3 data-es="Línea Novel" data-en="Novel Line">Línea Novel</h3>
             <ul class="rp-cat-bullets">
-              <li>Sistema avanzado de cocción saludable y máxima pureza</li>
-              <li>Sets familiares completos, ollas grandes y piezas individuales</li>
-              <li>Versatilidad y rendimiento profesional para toda la vida</li>
+              <li
+                data-es="Sistema avanzado de cocción saludable y máxima pureza"
+                data-en="Advanced system for healthy cooking and maximum purity"
+              >Sistema avanzado de cocción saludable y máxima pureza</li>
+              <li
+                data-es="Sets familiares completos, ollas grandes y piezas individuales"
+                data-en="Complete family sets, large stockpots, and individual pieces"
+              >Sets familiares completos, ollas grandes y piezas individuales</li>
+              <li
+                data-es="Versatilidad y rendimiento profesional para toda la vida"
+                data-en="Versatility and professional performance built for life"
+              >Versatilidad y rendimiento profesional para toda la vida</li>
             </ul>
             <div class="rp-cat-actions">
               <a class="rp-cat-btn" href="/linea-novel">
-                <span>Ver línea Novel</span>
+                <span data-es="Ver línea Novel" data-en="View Novel line">Ver línea Novel</span>
                 <span aria-hidden="true">→</span>
               </a>
             </div>
@@ -813,22 +904,42 @@
 
         <!-- 3. LÍNEA INNOVE -->
         <article class="rp-cat-card" data-cat="cocina" data-name="Línea Innove">
-          <a class="rp-cat-hit" href="/linea-innove" aria-label="Ver Línea Innove"></a>
+          <a
+            class="rp-cat-hit"
+            href="/linea-innove"
+            aria-label="Ver Línea Innove"
+            data-aria-es="Ver Línea Innove"
+            data-aria-en="View Innove Line"
+          ></a>
           <div class="rp-cat-stage">
-            <span class="rp-cat-pill">Diseño Moderno</span>
-            <img src="rc_images/cat_linea_innove.png" alt="Línea Innove Royal Prestige">
+            <span class="rp-cat-pill" data-es="Diseño Moderno" data-en="Modern Design">Diseño Moderno</span>
+            <img
+              src="rc_images/cat_linea_innove.png"
+              alt="Línea Innove Royal Prestige"
+              data-alt-es="Línea Innove Royal Prestige"
+              data-alt-en="Royal Prestige Innove Line"
+            >
           </div>
           <div class="rp-cat-body">
-            <span class="rp-cat-kicker">Sistemas de Cocina</span>
-            <h3>Línea Innove</h3>
+            <span class="rp-cat-kicker" data-es="Sistemas de Cocina" data-en="Cooking Systems">Sistemas de Cocina</span>
+            <h3 data-es="Línea Innove" data-en="Innove Line">Línea Innove</h3>
             <ul class="rp-cat-bullets">
-              <li>Sistema culinario de líneas contemporáneas y gran elegancia</li>
-              <li>Tecnología avanzada para cocinar conservando sabor y nutrientes</li>
-              <li>Configuraciones versátiles y alto desempeño diario</li>
+              <li
+                data-es="Sistema culinario de líneas contemporáneas y gran elegancia"
+                data-en="Culinary system featuring contemporary lines and refined elegance"
+              >Sistema culinario de líneas contemporáneas y gran elegancia</li>
+              <li
+                data-es="Tecnología avanzada para cocinar conservando sabor y nutrientes"
+                data-en="Advanced technology to cook while preserving flavor and nutrients"
+              >Tecnología avanzada para cocinar conservando sabor y nutrientes</li>
+              <li
+                data-es="Configuraciones versátiles y alto desempeño diario"
+                data-en="Versatile configurations and high everyday performance"
+              >Configuraciones versátiles y alto desempeño diario</li>
             </ul>
             <div class="rp-cat-actions">
               <a class="rp-cat-btn" href="/linea-innove">
-                <span>Ver línea Innove</span>
+                <span data-es="Ver línea Innove" data-en="View Innove line">Ver línea Innove</span>
                 <span aria-hidden="true">→</span>
               </a>
             </div>
@@ -837,22 +948,42 @@
 
         <!-- 4. LÍNEA 5 CAPAS -->
         <article class="rp-cat-card" data-cat="cocina" data-name="Línea 5 Capas">
-          <a class="rp-cat-hit" href="/linea-5capas" aria-label="Ver Línea 5 Capas"></a>
+          <a
+            class="rp-cat-hit"
+            href="/linea-5capas"
+            aria-label="Ver Línea 5 Capas"
+            data-aria-es="Ver Línea 5 Capas"
+            data-aria-en="View 5-Ply Line"
+          ></a>
           <div class="rp-cat-stage">
-            <span class="rp-cat-pill">Calor Uniforme</span>
-            <img src="rc_images/cat_linea_5_capas.png" alt="Línea 5 Capas Royal Prestige">
+            <span class="rp-cat-pill" data-es="Calor Uniforme" data-en="Even Heat">Calor Uniforme</span>
+            <img
+              src="rc_images/cat_linea_5_capas.png"
+              alt="Línea 5 Capas Royal Prestige"
+              data-alt-es="Línea 5 Capas Royal Prestige"
+              data-alt-en="Royal Prestige 5-Ply Line"
+            >
           </div>
           <div class="rp-cat-body">
-            <span class="rp-cat-kicker">Sistemas de Cocina</span>
-            <h3>Línea 5 Capas</h3>
+            <span class="rp-cat-kicker" data-es="Sistemas de Cocina" data-en="Cooking Systems">Sistemas de Cocina</span>
+            <h3 data-es="Línea 5 Capas" data-en="5-Ply Line">Línea 5 Capas</h3>
             <ul class="rp-cat-bullets">
-              <li>Ingeniería multicapa para una distribución térmica impecable</li>
-              <li>Construcción robusta y duradera de estándar internacional</li>
-              <li>Ideal para familias que buscan máxima retención de calor</li>
+              <li
+                data-es="Ingeniería multicapa para una distribución térmica impecable"
+                data-en="Multi-ply engineering for flawless heat distribution"
+              >Ingeniería multicapa para una distribución térmica impecable</li>
+              <li
+                data-es="Construcción robusta y duradera de estándar internacional"
+                data-en="Robust, durable construction built to international standards"
+              >Construcción robusta y duradera de estándar internacional</li>
+              <li
+                data-es="Ideal para familias que buscan máxima retención de calor"
+                data-en="Ideal for families seeking maximum heat retention"
+              >Ideal para familias que buscan máxima retención de calor</li>
             </ul>
             <div class="rp-cat-actions">
               <a class="rp-cat-btn" href="/linea-5capas">
-                <span>Ver línea 5 Capas</span>
+                <span data-es="Ver línea 5 Capas" data-en="View 5-Ply line">Ver línea 5 Capas</span>
                 <span aria-hidden="true">→</span>
               </a>
             </div>
@@ -861,22 +992,42 @@
 
         <!-- 5. LÍNEA EASY RELEASE -->
         <article class="rp-cat-card" data-cat="cocina" data-name="Línea Easy Release">
-          <a class="rp-cat-hit" href="/linea_easy_release" aria-label="Ver Línea Easy Release"></a>
+          <a
+            class="rp-cat-hit"
+            href="/linea_easy_release"
+            aria-label="Ver Línea Easy Release"
+            data-aria-es="Ver Línea Easy Release"
+            data-aria-en="View Easy Release Line"
+          ></a>
           <div class="rp-cat-stage">
-            <span class="rp-cat-pill">Fácil Liberación</span>
-            <img src="rc_images/cat_easy_release.png" alt="Línea Easy Release Royal Prestige">
+            <span class="rp-cat-pill" data-es="Fácil Liberación" data-en="Easy Release">Fácil Liberación</span>
+            <img
+              src="rc_images/cat_easy_release.png"
+              alt="Línea Easy Release Royal Prestige"
+              data-alt-es="Línea Easy Release Royal Prestige"
+              data-alt-en="Royal Prestige Easy Release Line"
+            >
           </div>
           <div class="rp-cat-body">
-            <span class="rp-cat-kicker">Cocción Práctica</span>
-            <h3>Línea Easy Release</h3>
+            <span class="rp-cat-kicker" data-es="Cocción Práctica" data-en="Practical Cooking">Cocción Práctica</span>
+            <h3 data-es="Línea Easy Release" data-en="Easy Release Line">Línea Easy Release</h3>
             <ul class="rp-cat-bullets">
-              <li>Superficie especializada para deslizamiento y liberación sin esfuerzo</li>
-              <li>Ideal para preparar recetas saludables con mínima o nula grasa</li>
-              <li>Limpieza rápida y practicidad superior para el uso cotidiano</li>
+              <li
+                data-es="Superficie especializada para deslizamiento y liberación sin esfuerzo"
+                data-en="Specialized surface for smooth gliding and effortless food release"
+              >Superficie especializada para deslizamiento y liberación sin esfuerzo</li>
+              <li
+                data-es="Ideal para preparar recetas saludables con mínima o nula grasa"
+                data-en="Ideal for preparing healthy recipes with little to no oil"
+              >Ideal para preparar recetas saludables con mínima o nula grasa</li>
+              <li
+                data-es="Limpieza rápida y practicidad superior para el uso cotidiano"
+                data-en="Quick cleanup and superior convenience for everyday cooking"
+              >Limpieza rápida y practicidad superior para el uso cotidiano</li>
             </ul>
             <div class="rp-cat-actions">
               <a class="rp-cat-btn" href="/linea_easy_release">
-                <span>Ver línea Easy Release</span>
+                <span data-es="Ver línea Easy Release" data-en="View Easy Release line">Ver línea Easy Release</span>
                 <span aria-hidden="true">→</span>
               </a>
             </div>
@@ -885,22 +1036,42 @@
 
         <!-- 6. ELECTRODOMÉSTICOS -->
         <article class="rp-cat-card" data-cat="tecnologia" data-name="Electrodomésticos">
-          <a class="rp-cat-hit" href="/electrodomesticos" aria-label="Ver Electrodomésticos"></a>
+          <a
+            class="rp-cat-hit"
+            href="/electrodomesticos"
+            aria-label="Ver Electrodomésticos"
+            data-aria-es="Ver Electrodomésticos"
+            data-aria-en="View Appliances"
+          ></a>
           <div class="rp-cat-stage">
-            <span class="rp-cat-pill">Potencia Pura</span>
-            <img src="rc_images/cat_electrodomesticos.png" alt="Electrodomésticos Royal Prestige">
+            <span class="rp-cat-pill" data-es="Potencia Pura" data-en="Pure Power">Potencia Pura</span>
+            <img
+              src="rc_images/cat_electrodomesticos.png"
+              alt="Electrodomésticos Royal Prestige"
+              data-alt-es="Electrodomésticos Royal Prestige"
+              data-alt-en="Royal Prestige Appliances"
+            >
           </div>
           <div class="rp-cat-body">
-            <span class="rp-cat-kicker">Tecnología Culinaria</span>
-            <h3>Electrodomésticos</h3>
+            <span class="rp-cat-kicker" data-es="Tecnología Culinaria" data-en="Culinary Technology">Tecnología Culinaria</span>
+            <h3 data-es="Electrodomésticos" data-en="Appliances">Electrodomésticos</h3>
             <ul class="rp-cat-bullets">
-              <li>Licuadoras de alto rendimiento, extractores y parrillas de inducción</li>
-              <li>Soluciones ágiles, potentes y precisas para la cocina moderna</li>
-              <li>El complemento perfecto para multiplicar tus preparaciones</li>
+              <li
+                data-es="Licuadoras de alto rendimiento, extractores y parrillas de inducción"
+                data-en="High-performance blenders, juicers, and induction cooktops"
+              >Licuadoras de alto rendimiento, extractores y parrillas de inducción</li>
+              <li
+                data-es="Soluciones ágiles, potentes y precisas para la cocina moderna"
+                data-en="Fast, powerful, and precise solutions for the modern kitchen"
+              >Soluciones ágiles, potentes y precisas para la cocina moderna</li>
+              <li
+                data-es="El complemento perfecto para multiplicar tus preparaciones"
+                data-en="The ideal companion to multiply your culinary creations"
+              >El complemento perfecto para multiplicar tus preparaciones</li>
             </ul>
             <div class="rp-cat-actions">
               <a class="rp-cat-btn" href="/electrodomesticos">
-                <span>Ver electrodomésticos</span>
+                <span data-es="Ver electrodomésticos" data-en="View appliances">Ver electrodomésticos</span>
                 <span aria-hidden="true">→</span>
               </a>
             </div>
@@ -909,22 +1080,42 @@
 
         <!-- 7. CUCHILLERÍA -->
         <article class="rp-cat-card" data-cat="especialidades" data-name="Cuchillería">
-          <a class="rp-cat-hit" href="/cuchillos-serie-precision-3" aria-label="Ver Cuchillería Precision 3"></a>
+          <a
+            class="rp-cat-hit"
+            href="/cuchillos-serie-precision-3"
+            aria-label="Ver Cuchillería Precision 3"
+            data-aria-es="Ver Cuchillería Precision 3"
+            data-aria-en="View Precision 3 Cutlery"
+          ></a>
           <div class="rp-cat-stage">
-            <span class="rp-cat-pill">Corte Maestro</span>
-            <img src="rc_images/cat_cuchilleria.png" alt="Cuchillería Royal Prestige">
+            <span class="rp-cat-pill" data-es="Corte Maestro" data-en="Master Cut">Corte Maestro</span>
+            <img
+              src="rc_images/cat_cuchilleria.png"
+              alt="Cuchillería Royal Prestige"
+              data-alt-es="Cuchillería Royal Prestige"
+              data-alt-en="Royal Prestige Cutlery"
+            >
           </div>
           <div class="rp-cat-body">
-            <span class="rp-cat-kicker">Serie Precision 3</span>
-            <h3>Cuchillería</h3>
+            <span class="rp-cat-kicker" data-es="Serie Precision 3" data-en="Precision 3 Series">Serie Precision 3</span>
+            <h3 data-es="Cuchillería" data-en="Cutlery">Cuchillería</h3>
             <ul class="rp-cat-bullets">
-              <li>Cuchillos forjados de alto rendimiento y filo duradero</li>
-              <li>Diseño ergonómico balanceado para cortes de máxima exactitud</li>
-              <li>Juegos completos, bloques y accesorios esenciales de preparación</li>
+              <li
+                data-es="Cuchillos forjados de alto rendimiento y filo duradero"
+                data-en="High-performance forged knives with long-lasting sharpness"
+              >Cuchillos forjados de alto rendimiento y filo duradero</li>
+              <li
+                data-es="Diseño ergonómico balanceado para cortes de máxima exactitud"
+                data-en="Balanced ergonomic design for cuts of maximum accuracy"
+              >Diseño ergonómico balanceado para cortes de máxima exactitud</li>
+              <li
+                data-es="Juegos completos, bloques y accesorios esenciales de preparación"
+                data-en="Complete sets, blocks, and essential prep accessories"
+              >Juegos completos, bloques y accesorios esenciales de preparación</li>
             </ul>
             <div class="rp-cat-actions">
               <a class="rp-cat-btn" href="/cuchillos-serie-precision-3">
-                <span>Ver cuchillería</span>
+                <span data-es="Ver cuchillería" data-en="View cutlery">Ver cuchillería</span>
                 <span aria-hidden="true">→</span>
               </a>
             </div>
@@ -933,22 +1124,42 @@
 
         <!-- 8. FILTRACIÓN DE AGUA Y AIRE -->
         <article class="rp-cat-card" data-cat="tecnologia" data-name="Filtración de agua y aire">
-          <a class="rp-cat-hit" href="/sistemas-filtracion" aria-label="Ver Sistemas de Filtración"></a>
+          <a
+            class="rp-cat-hit"
+            href="/sistemas-filtracion"
+            aria-label="Ver Sistemas de Filtración"
+            data-aria-es="Ver Sistemas de Filtración"
+            data-aria-en="View Filtration Systems"
+          ></a>
           <div class="rp-cat-stage">
-            <span class="rp-cat-pill">Bienestar Hogar</span>
-            <img src="rc_images/cat_filtracion.png" alt="Sistemas de filtración de agua y aire">
+            <span class="rp-cat-pill" data-es="Bienestar Hogar" data-en="Home Wellness">Bienestar Hogar</span>
+            <img
+              src="rc_images/cat_filtracion.png"
+              alt="Sistemas de filtración de agua y aire"
+              data-alt-es="Sistemas de filtración de agua y aire"
+              data-alt-en="Water and air filtration systems"
+            >
           </div>
           <div class="rp-cat-body">
-            <span class="rp-cat-kicker">Purificación Avanzada</span>
-            <h3>Filtración de Agua y Aire</h3>
+            <span class="rp-cat-kicker" data-es="Purificación Avanzada" data-en="Advanced Purification">Purificación Avanzada</span>
+            <h3 data-es="Filtración de Agua y Aire" data-en="Water &amp; Air Filtration">Filtración de Agua y Aire</h3>
             <ul class="rp-cat-bullets">
-              <li>Sistemas FrescaPure® y soluciones integrales para el hogar</li>
-              <li>Eleva la pureza del agua que bebes y del aire que respiras</li>
-              <li>Tranquilidad, salud y respaldo continuo para toda la familia</li>
+              <li
+                data-es="Sistemas FrescaPure® y soluciones integrales para el hogar"
+                data-en="FrescaPure® systems and comprehensive home wellness solutions"
+              >Sistemas FrescaPure® y soluciones integrales para el hogar</li>
+              <li
+                data-es="Eleva la pureza del agua que bebes y del aire que respiras"
+                data-en="Elevate the purity of the water you drink and the air you breathe"
+              >Eleva la pureza del agua que bebes y del aire que respiras</li>
+              <li
+                data-es="Tranquilidad, salud y respaldo continuo para toda la familia"
+                data-en="Peace of mind, health, and ongoing support for the whole family"
+              >Tranquilidad, salud y respaldo continuo para toda la familia</li>
             </ul>
             <div class="rp-cat-actions">
               <a class="rp-cat-btn" href="/sistemas-filtracion">
-                <span>Ver sistemas de filtración</span>
+                <span data-es="Ver sistemas de filtración" data-en="View filtration systems">Ver sistemas de filtración</span>
                 <span aria-hidden="true">→</span>
               </a>
             </div>
@@ -957,22 +1168,42 @@
 
         <!-- 9. CAFÉ, TÉ Y CHOCOLATE -->
         <article class="rp-cat-card" data-cat="especialidades" data-name="Café, té y chocolate">
-          <a class="rp-cat-hit" href="/cafe_te_chocolate" aria-label="Ver Café, té y chocolate"></a>
+          <a
+            class="rp-cat-hit"
+            href="/cafe_te_chocolate"
+            aria-label="Ver Café, té y chocolate"
+            data-aria-es="Ver Café, té y chocolate"
+            data-aria-en="View Coffee, Tea &amp; Chocolate"
+          ></a>
           <div class="rp-cat-stage">
-            <span class="rp-cat-pill">Arte Barista</span>
-            <img src="rc_images/cat_cafe_te_chocolate.png" alt="Café, té y chocolate Royal Prestige">
+            <span class="rp-cat-pill" data-es="Arte Barista" data-en="Barista Craft">Arte Barista</span>
+            <img
+              src="rc_images/cat_cafe_te_chocolate.png"
+              alt="Café, té y chocolate Royal Prestige"
+              data-alt-es="Café, té y chocolate Royal Prestige"
+              data-alt-en="Royal Prestige Coffee, Tea &amp; Chocolate"
+            >
           </div>
           <div class="rp-cat-body">
-            <span class="rp-cat-kicker">Sobremesa de Autor</span>
-            <h3>Café, Té y Chocolate</h3>
+            <span class="rp-cat-kicker" data-es="Sobremesa de Autor" data-en="Signature Beverages">Sobremesa de Autor</span>
+            <h3 data-es="Café, Té y Chocolate" data-en="Coffee, Tea &amp; Chocolate">Café, Té y Chocolate</h3>
             <ul class="rp-cat-bullets">
-              <li>Piezas especializadas para infusiones, espresso y chocolatería en casa</li>
-              <li>Diseño refinado que realza el aroma y la textura de cada bebida</li>
-              <li>Ideal para compartir momentos memorables con tu familia e invitados</li>
+              <li
+                data-es="Piezas especializadas para infusiones, espresso y chocolatería en casa"
+                data-en="Specialized pieces for tea infusions, espresso, and hot chocolate at home"
+              >Piezas especializadas para infusiones, espresso y chocolatería en casa</li>
+              <li
+                data-es="Diseño refinado que realza el aroma y la textura de cada bebida"
+                data-en="Refined design that enhances the aroma and texture of every beverage"
+              >Diseño refinado que realza el aroma y la textura de cada bebida</li>
+              <li
+                data-es="Ideal para compartir momentos memorables con tu familia e invitados"
+                data-en="Ideal for sharing memorable moments with family and guests"
+              >Ideal para compartir momentos memorables con tu familia e invitados</li>
             </ul>
             <div class="rp-cat-actions">
               <a class="rp-cat-btn" href="/cafe_te_chocolate">
-                <span>Ver selección</span>
+                <span data-es="Ver selección" data-en="View selection">Ver selección</span>
                 <span aria-hidden="true">→</span>
               </a>
             </div>
@@ -981,22 +1212,42 @@
 
         <!-- 10. ACCESORIOS -->
         <article class="rp-cat-card" data-cat="especialidades" data-name="Accesorios">
-          <a class="rp-cat-hit" href="/accesorios" aria-label="Ver Accesorios"></a>
+          <a
+            class="rp-cat-hit"
+            href="/accesorios"
+            aria-label="Ver Accesorios"
+            data-aria-es="Ver Accesorios"
+            data-aria-en="View Accessories"
+          ></a>
           <div class="rp-cat-stage">
-            <span class="rp-cat-pill">Complementos</span>
-            <img src="rc_images/cat_accesorios.png" alt="Accesorios Royal Prestige">
+            <span class="rp-cat-pill" data-es="Complementos" data-en="Essentials">Complementos</span>
+            <img
+              src="rc_images/cat_accesorios.png"
+              alt="Accesorios Royal Prestige"
+              data-alt-es="Accesorios Royal Prestige"
+              data-alt-en="Royal Prestige Accessories"
+            >
           </div>
           <div class="rp-cat-body">
-            <span class="rp-cat-kicker">Servicio y Almacenamiento</span>
-            <h3>Accesorios</h3>
+            <span class="rp-cat-kicker" data-es="Servicio y Almacenamiento" data-en="Serving &amp; Storage">Servicio y Almacenamiento</span>
+            <h3 data-es="Accesorios" data-en="Accessories">Accesorios</h3>
             <ul class="rp-cat-bullets">
-              <li>Juegos de servir, utensilios de precisión y almacenamiento hermético</li>
-              <li>Diseñados para brindar mayor comodidad, orden y elegancia</li>
-              <li>Amplía las capacidades de tu sistema culinario Royal Prestige®</li>
+              <li
+                data-es="Juegos de servir, utensilios de precisión y almacenamiento hermético"
+                data-en="Serving sets, precision utensils, and airtight food storage"
+              >Juegos de servir, utensilios de precisión y almacenamiento hermético</li>
+              <li
+                data-es="Diseñados para brindar mayor comodidad, orden y elegancia"
+                data-en="Designed to bring greater convenience, organization, and elegance"
+              >Diseñados para brindar mayor comodidad, orden y elegancia</li>
+              <li
+                data-es="Amplía las capacidades de tu sistema culinario Royal Prestige®"
+                data-en="Expand the capabilities of your Royal Prestige® cooking system"
+              >Amplía las capacidades de tu sistema culinario Royal Prestige®</li>
             </ul>
             <div class="rp-cat-actions">
               <a class="rp-cat-btn" href="/accesorios">
-                <span>Ver accesorios</span>
+                <span data-es="Ver accesorios" data-en="View accessories">Ver accesorios</span>
                 <span aria-hidden="true">→</span>
               </a>
             </div>
@@ -1007,6 +1258,57 @@
 
     </div>
   </section>
+
+  <!-- ===== 3. CONCIERGE DE ASESORÍA PERSONALIZADA ===== -->
+  <section
+    class="rp-prod-concierge"
+    aria-label="Asesoría para elegir tu sistema"
+    data-aria-es="Asesoría para elegir tu sistema"
+    data-aria-en="Guidance to choose your system"
+  >
+    <div class="rp-concierge-box">
+      <div class="rp-concierge-seal">
+        <img
+          src="rc_images/rp_sello.png"
+          alt="Sello Oficial RP Miracle"
+          data-alt-es="Sello Oficial RP Miracle"
+          data-alt-en="RP Miracle Official Seal"
+        >
+      </div>
+
+      <div class="rp-eyebrow" data-es="✦ Asesoría sin Compromiso" data-en="✦ No-Obligation Consultation">✦ Asesoría sin Compromiso</div>
+
+      <h2
+        data-html-es="¿No estás seguro de qué <em>colección</em> elegir?"
+        data-html-en="Not sure which <em>collection</em> to choose?"
+      >¿No estás seguro de qué <em>colección</em> elegir?</h2>
+
+      <p
+        data-es="Cada familia cocina distinto. Agenda una demostración personalizada con nuestros especialistas para conocer las piezas en acción y encontrar el plan ideal para tu hogar."
+        data-en="Every family cooks differently. Schedule a personalized demonstration with our specialists to see the pieces in action and find the ideal plan for your home."
+      >
+        Cada familia cocina distinto. Agenda una demostración personalizada con nuestros especialistas para conocer las piezas en acción y encontrar el plan ideal para tu hogar.
+      </p>
+
+      <div class="rp-concierge-actions">
+        <a class="rp-btn-lux-gold" href="/contacto">
+          <span data-es="Solicitar Demostración" data-en="Request Demonstration">Solicitar Demostración</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <a
+          class="rp-btn-lux-outline"
+          href="https://wa.me/18183078642?text=Hola,%20quiero%20asesor%C3%ADa%20para%20elegir%20el%20sistema%20ideal%20de%20RP%20Miracle"
+          data-href-es="https://wa.me/18183078642?text=Hola,%20quiero%20asesor%C3%ADa%20para%20elegir%20el%20sistema%20ideal%20de%20RP%20Miracle"
+          data-href-en="https://wa.me/18183078642?text=Hello,%20I%20would%20like%20guidance%20to%20choose%20the%20ideal%20RP%20Miracle%20system"
+          target="_blank"
+          rel="noopener noreferrer">
+          <span data-es="Consultar por WhatsApp" data-en="Ask on WhatsApp">Consultar por WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</section>
 
   <!-- ===== 3. CONCIERGE DE ASESORÍA PERSONALIZADA ===== -->
   <section class="rp-prod-concierge" aria-label="Asesoría para elegir tu sistema">
