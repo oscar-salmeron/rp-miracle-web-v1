@@ -467,38 +467,6 @@
     }
   });
 </script>
-  function cerrarPopupRPMiracle() {
-    var overlay = document.getElementById('rp-popup-overlay');
-    if (overlay) {
-      overlay.style.display = 'none';
-      overlay.setAttribute('aria-hidden', 'true');
-    }
-    sessionStorage.setItem('rp_popup_seen', 'true');
-  }
-
-  window.addEventListener('load', function () {
-    var overlay = document.getElementById('rp-popup-overlay');
-
-    if (overlay) {
-      overlay.addEventListener('click', function (e) {
-        if (e.target === overlay) cerrarPopupRPMiracle();
-      });
-    }
-
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape') cerrarPopupRPMiracle();
-    });
-
-    if (!sessionStorage.getItem('rp_popup_seen')) {
-      setTimeout(function () {
-        if (overlay) {
-          overlay.style.display = 'flex';
-          overlay.setAttribute('aria-hidden', 'false');
-        }
-      }, 6000);
-    }
-  });
-</script>
 <!-- ===== FIN BLOQUE: POPUP CAPTACIÓN + BOTÓN WHATSAPP RP MIRACLE LUXURY ===== -->
 
 </body>
