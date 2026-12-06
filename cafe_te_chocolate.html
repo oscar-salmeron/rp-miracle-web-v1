@@ -1,9 +1,13 @@
-<div data-spa-title style="display:none;">Café, Té y Chocolate | Bebidas Calientes | RP Miracle</div>
+<div
+  data-spa-title
+  style="display:none;"
+  data-es="Café, Té y Chocolate | Bebidas Calientes | RP Miracle"
+  data-en="Coffee, Tea &amp; Hot Chocolate | Hot Beverages | RP Miracle"
+>Café, Té y Chocolate | Bebidas Calientes | RP Miracle</div>
 
 <section
   id="spaCafeTeChocolateContent"
-  onclick="(function(e,root){var el=e.target&&e.target.nodeType===1?e.target:(e.target?e.target.parentElement:null);if(!el)return;var vBtn=el.closest('[data-go-view]');if(vBtn&&root.contains(vBtn)){e.preventDefault();var target=vBtn.getAttribute('data-go-view');var ttl=vBtn.getAttribute('data-go-title')||'';root.querySelectorAll('.rp-cafe-view.is-active iframe').forEach(function(f){var s=f.getAttribute('src');if(s)f.setAttribute('src',s);});root.querySelectorAll('.rp-cafenav-btn').forEach(function(b){var act=b.getAttribute('data-go-view')===target;b.classList.toggle('is-active',act);b.setAttribute('aria-selected',act?'true':'false');});root.querySelectorAll('.rp-cafe-view').forEach(function(sec){sec.classList.toggle('is-active',sec.getAttribute('data-view')===target);});var bcRoot=root.querySelector('#rpCafeBcRoot');var bcSep=root.querySelector('#rpCafeBcSubSep');var bcSub=root.querySelector('#rpCafeBcSubName');if(bcRoot&&bcSep&&bcSub){if(target==='coleccion'){bcRoot.classList.add('is-current');bcSep.style.display='none';bcSub.style.display='none';}else{bcRoot.classList.remove('is-current');bcSep.style.display='inline';bcSub.style.display='inline';bcSub.textContent=ttl;}}root.scrollIntoView({behavior:'smooth',block:'start'});return;}var fBtn=el.closest('[data-filter-cat]');if(fBtn&&root.contains(fBtn)){var cat=fBtn.getAttribute('data-filter-cat');root.querySelectorAll('[data-filter-cat]').forEach(function(b){b.classList.toggle('is-active',b===fBtn);});root.querySelectorAll('#rpCafeMainGrid .rp-card').forEach(function(k){k.style.display=(cat==='all'||k.getAttribute('data-cat')===cat)?'':'none';});return;}var yBtn=el.closest('[data-yt-id]');if(yBtn&&root.contains(yBtn)){if(yBtn.classList.contains('is-active'))return;var th=yBtn.closest('.rp-ct-theater');if(!th)return;th.querySelectorAll('[data-yt-id]').forEach(function(x){x.classList.toggle('is-active',x===yBtn);});var stg=th.querySelector('.rp-cinema-stage');if(!stg)return;var ifr=document.createElement('iframe');ifr.src='https://www.youtube.com/embed/'+yBtn.getAttribute('data-yt-id');ifr.title=yBtn.getAttribute('data-yt-title')||'Video Royal Prestige';ifr.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';ifr.allowFullscreen=true;stg.innerHTML='';stg.appendChild(ifr);}})(event,this)">
-
+  onclick="(function(e,root){var el=e.target&&e.target.nodeType===1?e.target:(e.target?e.target.parentElement:null);if(!el)return;var isEn=window.getSiteLang&&window.getSiteLang()==='en';var vBtn=el.closest('[data-go-view]');if(vBtn&&root.contains(vBtn)){e.preventDefault();var target=vBtn.getAttribute('data-go-view');var ttlEs=vBtn.getAttribute('data-go-title-es')||vBtn.getAttribute('data-go-title')||'';var ttlEn=vBtn.getAttribute('data-go-title-en')||ttlEs;root.querySelectorAll('.rp-cafe-view.is-active iframe').forEach(function(f){var s=f.getAttribute('src');if(s)f.setAttribute('src',s);});root.querySelectorAll('.rp-cafenav-btn').forEach(function(b){var act=b.getAttribute('data-go-view')===target;b.classList.toggle('is-active',act);b.setAttribute('aria-selected',act?'true':'false');});root.querySelectorAll('.rp-cafe-view').forEach(function(sec){sec.classList.toggle('is-active',sec.getAttribute('data-view')===target);});var bcRoot=root.querySelector('#rpCafeBcRoot');var bcSep=root.querySelector('#rpCafeBcSubSep');var bcSub=root.querySelector('#rpCafeBcSubName');if(bcRoot&&bcSep&&bcSub){if(target==='coleccion'){bcRoot.classList.add('is-current');bcSep.style.display='none';bcSub.style.display='none';}else{bcRoot.classList.remove('is-current');bcSep.style.display='inline';bcSub.style.display='inline';bcSub.setAttribute('data-es',ttlEs);bcSub.setAttribute('data-en',ttlEn);bcSub.textContent=isEn?ttlEn:ttlEs;}}root.scrollIntoView({behavior:'smooth',block:'start'});return;}var fBtn=el.closest('[data-filter-cat]');if(fBtn&&root.contains(fBtn)){var cat=fBtn.getAttribute('data-filter-cat');root.querySelectorAll('[data-filter-cat]').forEach(function(b){b.classList.toggle('is-active',b===fBtn);});root.querySelectorAll('#rpCafeMainGrid .rp-card').forEach(function(k){k.style.display=(cat==='all'||k.getAttribute('data-cat')===cat)?'':'none';});return;}var yBtn=el.closest('[data-yt-id]');if(yBtn&&root.contains(yBtn)){if(yBtn.classList.contains('is-active'))return;var th=yBtn.closest('.rp-ct-theater');if(!th)return;th.querySelectorAll('[data-yt-id]').forEach(function(x){x.classList.toggle('is-active',x===yBtn);});var stg=th.querySelector('.rp-cinema-stage');if(!stg)return;var ytEs=yBtn.getAttribute('data-yt-title-es')||yBtn.getAttribute('data-yt-title')||'Video Royal Prestige';var ytEn=yBtn.getAttribute('data-yt-title-en')||ytEs;var ifr=document.createElement('iframe');ifr.src='https://www.youtube.com/embed/'+yBtn.getAttribute('data-yt-id');ifr.title=isEn?ytEn:ytEs;ifr.setAttribute('data-title-es',ytEs);ifr.setAttribute('data-title-en',ytEn);ifr.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';ifr.allowFullscreen=true;stg.innerHTML='';stg.appendChild(ifr);}})(event,this)">
   <style>
     /* =========================================================
        CAFÉ, TÉ Y CHOCOLATE — BOUTIQUE INTERACTIVA (SCOPED)
@@ -1413,14 +1417,26 @@
   <!-- ===== RUTA DE NAVEGACIÓN SUPERIOR ===== -->
   <div class="rp-top-portal">
     <div class="rp-wrap">
-      <nav class="rp-breadcrumbs" aria-label="Ruta de navegación">
-        <a href="/">Inicio</a>
+      <nav
+        class="rp-breadcrumbs"
+        aria-label="Ruta de navegación"
+        data-aria-es="Ruta de navegación"
+        data-aria-en="Breadcrumb"
+      >
+        <a href="/" data-es="Inicio" data-en="Home">Inicio</a>
         <span aria-hidden="true">/</span>
-        <a href="/productos">Productos</a>
+        <a href="/productos" data-es="Productos" data-en="Products">Productos</a>
         <span aria-hidden="true">/</span>
-        <a href="/accesorios">Accesorios</a>
+        <a href="/accesorios" data-es="Accesorios" data-en="Accessories">Accesorios</a>
         <span aria-hidden="true">/</span>
-        <button type="button" id="rpCafeBcRoot" class="rp-bc-btn is-current" data-go-view="coleccion">Café, Té y Chocolate</button>
+        <button
+          type="button"
+          id="rpCafeBcRoot"
+          class="rp-bc-btn is-current"
+          data-go-view="coleccion"
+          data-es="Café, Té y Chocolate"
+          data-en="Coffee, Tea &amp; Hot Chocolate"
+        >Café, Té y Chocolate</button>
         <span id="rpCafeBcSubSep" aria-hidden="true" style="display:none;">/</span>
         <span id="rpCafeBcSubName" class="rp-bc-sub" style="display:none;"></span>
       </nav>
@@ -1429,8 +1445,22 @@
 
   <!-- ===== BARRA DE MENÚ INTERNO MULTIPÁGINA ===== -->
   <div class="rp-cafenav-shell">
-    <div class="rp-cafenav-bar" role="tablist" aria-label="Menú de la colección Café, Té y Chocolate">
-      <button type="button" role="tab" aria-selected="true" class="rp-cafenav-btn is-active" data-go-view="coleccion">
+    <div
+      class="rp-cafenav-bar"
+      role="tablist"
+      aria-label="Menú de la colección Café, Té y Chocolate"
+      data-aria-es="Menú de la colección Café, Té y Chocolate"
+      data-aria-en="Coffee, Tea &amp; Hot Chocolate collection menu"
+    >
+      <button
+        type="button"
+        role="tab"
+        aria-selected="true"
+        class="rp-cafenav-btn is-active"
+        data-go-view="coleccion"
+        data-es="✦ Colección Completa (5)"
+        data-en="✦ Full Collection (5)"
+      >
         ✦ Colección Completa (5)
       </button>
       <button type="button" role="tab" aria-selected="false" class="rp-cafenav-btn" data-go-view="barista" data-go-title="Royal Prestige® Barista">
@@ -1456,46 +1486,67 @@
        ========================================================= -->
   <div class="rp-cafe-view is-active" data-view="coleccion">
 
-    <section class="rp-ct-hero" aria-label="Presentación Café, Té y Chocolate Royal Prestige">
+    <section
+      class="rp-ct-hero"
+      aria-label="Presentación Café, Té y Chocolate Royal Prestige"
+      data-aria-es="Presentación Café, Té y Chocolate Royal Prestige"
+      data-aria-en="Royal Prestige Coffee, Tea &amp; Hot Chocolate Showcase"
+    >
       <div class="rp-wrap">
         <div class="rp-hero-grid">
           <div class="rp-hero-copy">
-            <div class="rp-eyebrow">✦ Bebidas de Autor • 5 Presentaciones</div>
-            <h1>Café, Té y <em>Chocolate</em></h1>
-            <p class="rp-hero-tagline">
+            <div
+              class="rp-eyebrow"
+              data-es="✦ Bebidas de Autor • 5 Presentaciones"
+              data-en="✦ Signature Beverages • 5 Presentations"
+            >✦ Bebidas de Autor • 5 Presentaciones</div>
+            <h1
+              data-html-es="Café, Té y <em>Chocolate</em>"
+              data-html-en="Coffee, Tea &amp; <em>Hot Chocolate</em>"
+            >Café, Té y <em>Chocolate</em></h1>
+            <p
+              class="rp-hero-tagline"
+              data-es="El arte de preparar, decorar y compartir bebidas calientes con distinción en casa."
+              data-en="The art of brewing, garnishing, and sharing hot beverages with distinction at home."
+            >
               El arte de preparar, decorar y compartir bebidas calientes con distinción en casa.
             </p>
-            <p class="rp-hero-lead">
+            <p
+              class="rp-hero-lead"
+              data-html-es="Descubre cinco creaciones de <strong>Royal Prestige®</strong> diseñadas para extraer los aceites aromáticos del café, preparar auténtico espresso italiano, espumar chocolate caliente y disfrutar infusiones perfectas con elegancia."
+              data-html-en="Discover five <strong>Royal Prestige®</strong> creations engineered to extract aromatic coffee oils, brew authentic Italian-style espresso, froth rich hot chocolate, and steep flawless infusions with elegance."
+            >
               Descubre cinco creaciones de <strong>Royal Prestige®</strong> diseñadas para extraer los aceites aromáticos del café, preparar auténtico espresso italiano, espumar chocolate caliente y disfrutar infusiones perfectas con elegancia.
             </p>
 
             <div class="rp-hero-actions">
               <a class="rp-btn-lux-gold" href="/contacto">
-                <span>Agendar Demostración</span>
+                <span data-es="Agendar Demostración" data-en="Schedule Demonstration">Agendar Demostración</span>
                 <span aria-hidden="true">→</span>
               </a>
               <a
                 class="rp-btn-lux-outline"
                 href="https://online.flippingbook.com/view/583852121/"
                 target="_blank"
-                rel="noopener noreferrer">
-                <span>Ver Catálogo Nobel</span>
+                rel="noopener noreferrer"
+              >
+                <span data-es="Ver Catálogo Nobel" data-en="View Novel Catalog">Ver Catálogo Nobel</span>
                 <span aria-hidden="true">↗</span>
               </a>
             </div>
 
             <div class="rp-hero-pillars">
               <div>
-                <span class="rp-pillar-val">Prensa &amp; Arte</span>
-                <span class="rp-pillar-lbl">Barista y BaristArt Kit</span>
+                <span class="rp-pillar-val" data-es="Prensa &amp; Arte" data-en="Press &amp; Art">Prensa &amp; Arte</span>
+                <span class="rp-pillar-lbl" data-es="Barista y BaristArt Kit" data-en="Barista &amp; BaristArt Kit">Barista y BaristArt Kit</span>
               </div>
               <div>
-                <span class="rp-pillar-val">Aroma de Italia</span>
-                <span class="rp-pillar-lbl">Royal Espresso 6 y 10 tazas</span>
+                <span class="rp-pillar-val" data-es="Aroma de Italia" data-en="Taste of Italy">Aroma de Italia</span>
+                <span class="rp-pillar-lbl" data-es="Royal Espresso 6 y 10 tazas" data-en="6 &amp; 10-cup Royal Espresso">Royal Espresso 6 y 10 tazas</span>
               </div>
               <div>
-                <span class="rp-pillar-val">Té &amp; Cacao</span>
-                <span class="rp-pillar-lbl">ExperTea y Chocolatera</span>
+                <span class="rp-pillar-val" data-es="Té &amp; Cacao" data-en="Tea &amp; Cocoa">Té &amp; Cacao</span>
+                <span class="rp-pillar-lbl" data-es="ExperTea y Chocolatera" data-en="ExperTea &amp; Chocolatera">ExperTea y Chocolatera</span>
               </div>
             </div>
           </div>
@@ -1504,7 +1555,10 @@
             <img
               src="rc_images/cafe_te_chocolate.png"
               onerror="if(!this.dataset.try1){this.dataset.try1='1';this.src='rc_images/cafe_te_chocolate.jpg';}else if(!this.dataset.try2){this.dataset.try2='1';this.src='rc_images/cafe_te_chocolate.jpeg';}"
-              alt="Colección Café, Té y Chocolate Royal Prestige RP Miracle">
+              alt="Colección Café, Té y Chocolate Royal Prestige RP Miracle"
+              data-alt-es="Colección Café, Té y Chocolate Royal Prestige RP Miracle"
+              data-alt-en="Royal Prestige Coffee, Tea &amp; Hot Chocolate Collection RP Miracle"
+            >
           </div>
         </div>
       </div>
@@ -1513,39 +1567,64 @@
     <div class="rp-lux-divider" aria-hidden="true"></div>
 
     <!-- ADN DE LA COLECCIÓN -->
-    <section class="rp-ct-dna" aria-label="Especialidades de Café, Té y Chocolate">
+    <section
+      class="rp-ct-dna"
+      aria-label="Especialidades de Café, Té y Chocolate"
+      data-aria-es="Especialidades de Café, Té y Chocolate"
+      data-aria-en="Coffee, Tea &amp; Hot Chocolate Specialties"
+    >
       <div class="rp-wrap">
         <div class="rp-section-head">
-          <div class="rp-eyebrow">✦ Cinco Experiencias</div>
-          <h2 class="rp-section-title">Rituales que <em>inspiran tus sentidos</em></h2>
-          <p class="rp-section-sub">
+          <div class="rp-eyebrow" data-es="✦ Cinco Experiencias" data-en="✦ Five Experiences">✦ Cinco Experiencias</div>
+          <h2
+            class="rp-section-title"
+            data-html-es="Rituales que <em>inspiran tus sentidos</em>"
+            data-html-en="Rituals that <em>inspire your senses</em>"
+          >Rituales que <em>inspiran tus sentidos</em></h2>
+          <p
+            class="rp-section-sub"
+            data-es="Piezas fabricadas con materiales de alta durabilidad, compatibilidad con cocinas modernas y acabados de colección."
+            data-en="Pieces crafted with high-durability materials, modern stovetop compatibility, and collector-grade finishes."
+          >
             Piezas fabricadas con materiales de alta durabilidad, compatibilidad con cocinas modernas y acabados de colección.
           </p>
         </div>
 
         <div class="rp-dna-grid">
           <article class="rp-dna-card">
-            <span class="rp-dna-kicker">01 • Extracción Pura</span>
-            <h3>Prensa Térmica</h3>
-            <p>Émbolo con malla reutilizable en acero inoxidable y jarra de doble pared que conserva el café caliente cerca de 2 horas.</p>
+            <span class="rp-dna-kicker" data-es="01 • Extracción Pura" data-en="01 • Pure Extraction">01 • Extracción Pura</span>
+            <h3 data-es="Prensa Térmica" data-en="Thermal French Press">Prensa Térmica</h3>
+            <p
+              data-es="Émbolo con malla reutilizable en acero inoxidable y jarra de doble pared que conserva el café caliente cerca de 2 horas."
+              data-en="Plunger with a reusable stainless steel mesh filter and a double-wall carafe that keeps coffee hot for nearly 2 hours."
+            >Émbolo con malla reutilizable en acero inoxidable y jarra de doble pared que conserva el café caliente cerca de 2 horas.</p>
           </article>
 
           <article class="rp-dna-card">
-            <span class="rp-dna-kicker">02 • Creatividad</span>
-            <h3>Arte Latte en Casa</h3>
-            <p>Molinillo, espumador eléctrico, plantillas decorativas y recetario para personalizar cada bebida como barista profesional.</p>
+            <span class="rp-dna-kicker" data-es="02 • Creatividad" data-en="02 • Creativity">02 • Creatividad</span>
+            <h3 data-es="Arte Latte en Casa" data-en="Latte Art at Home">Arte Latte en Casa</h3>
+            <p
+              data-es="Molinillo, espumador eléctrico, plantillas decorativas y recetario para personalizar cada bebida como barista profesional."
+              data-en="Coffee grinder, electric frother, decorative stencils, and recipe book to customize every drink like a professional barista."
+            >Molinillo, espumador eléctrico, plantillas decorativas y recetario para personalizar cada bebida como barista profesional.</p>
           </article>
 
           <article class="rp-dna-card">
-            <span class="rp-dna-kicker">03 • Tradición</span>
-            <h3>Chocolate &amp; Espresso</h3>
-            <p>Desde chocolate caliente espumoso para reuniones familiares hasta el carácter intenso del espresso preparado en estufa.</p>
+            <span class="rp-dna-kicker" data-es="03 • Tradición" data-en="03 • Tradition">03 • Tradición</span>
+            <h3 data-es="Chocolate &amp; Espresso" data-en="Hot Chocolate &amp; Espresso">Chocolate &amp; Espresso</h3>
+            <p
+              data-es="Desde chocolate caliente espumoso para reuniones familiares hasta el carácter intenso del espresso preparado en estufa."
+              data-en="From frothy hot chocolate for family gatherings to the bold character of stovetop espresso."
+            >Desde chocolate caliente espumoso para reuniones familiares hasta el carácter intenso del espresso preparado en estufa.</p>
           </article>
 
           <article class="rp-dna-card">
-            <span class="rp-dna-kicker">04 • Armonía</span>
-            <h3>Infusiones Perfectas</h3>
-            <p>Tetera de acero inoxidable con pico vertedor protegido, mango ergonómico multiposición y sistema interno para té.</p>
+            <span class="rp-dna-kicker" data-es="04 • Armonía" data-en="04 • Harmony">04 • Armonía</span>
+            <h3 data-es="Infusiones Perfectas" data-en="Flawless Infusions">Infusiones Perfectas</h3>
+            <p
+              data-es="Tetera de acero inoxidable con pico vertedor protegido, mango ergonómico multiposición y sistema interno para té."
+              data-en="Stainless steel teapot featuring a protected pouring spout, multi-position ergonomic handle, and built-in tea infuser system."
+            >Tetera de acero inoxidable con pico vertedor protegido, mango ergonómico multiposición y sistema interno para té.</p>
           </article>
         </div>
       </div>
@@ -1554,49 +1633,107 @@
     <div class="rp-lux-divider" aria-hidden="true"></div>
 
     <!-- LAS 5 PRESENTACIONES (CLIC ABRE FICHA INDIVIDUAL) -->
-    <section class="rp-ct-models" aria-label="Productos de Café, Té y Chocolate">
+    <section
+      class="rp-ct-models"
+      aria-label="Productos de Café, Té y Chocolate"
+      data-aria-es="Productos de Café, Té y Chocolate"
+      data-aria-en="Coffee, Tea &amp; Hot Chocolate Products"
+    >
       <div class="rp-wrap">
 
         <div class="rp-section-head">
-          <div class="rp-eyebrow">✦ Catálogo Interactivo</div>
-          <h2 class="rp-section-title">Explora las <em>5 Presentaciones</em></h2>
-          <p class="rp-section-sub">
+          <div class="rp-eyebrow" data-es="✦ Catálogo Interactivo" data-en="✦ Interactive Catalog">✦ Catálogo Interactivo</div>
+          <h2
+            class="rp-section-title"
+            data-html-es="Explora las <em>5 Presentaciones</em>"
+            data-html-en="Explore the <em>5 Presentations</em>"
+          >Explora las <em>5 Presentaciones</em></h2>
+          <p
+            class="rp-section-sub"
+            data-es="Selecciona cualquier producto para abrir su ficha completa con especificaciones, catálogos y demostraciones en video."
+            data-en="Select any product to open its complete spec sheet with catalogs and video demonstrations."
+          >
             Selecciona cualquier producto para abrir su ficha completa con especificaciones, catálogos y demostraciones en video.
           </p>
         </div>
 
-        <div class="rp-filter-bar" role="tablist" aria-label="Filtrar bebidas calientes">
-          <button type="button" class="rp-filter-btn is-active" data-filter-cat="all">Todos (5)</button>
-          <button type="button" class="rp-filter-btn" data-filter-cat="cafe">Café y Arte Barista (3)</button>
-          <button type="button" class="rp-filter-btn" data-filter-cat="te-choco">Té y Chocolate (2)</button>
+        <div
+          class="rp-filter-bar"
+          role="tablist"
+          aria-label="Filtrar bebidas calientes"
+          data-aria-es="Filtrar bebidas calientes"
+          data-aria-en="Filter hot beverages"
+        >
+          <button
+            type="button"
+            class="rp-filter-btn is-active"
+            data-filter-cat="all"
+            data-es="Todos (5)"
+            data-en="All (5)"
+          >Todos (5)</button>
+          <button
+            type="button"
+            class="rp-filter-btn"
+            data-filter-cat="cafe"
+            data-es="Café y Arte Barista (3)"
+            data-en="Coffee &amp; Barista Art (3)"
+          >Café y Arte Barista (3)</button>
+          <button
+            type="button"
+            class="rp-filter-btn"
+            data-filter-cat="te-choco"
+            data-es="Té y Chocolate (2)"
+            data-en="Tea &amp; Hot Chocolate (2)"
+          >Té y Chocolate (2)</button>
         </div>
 
         <div id="rpCafeMainGrid">
 
           <!-- 1. BARISTA -->
           <article class="rp-card" data-cat="cafe">
-            <button type="button" class="rp-card-hit-btn" data-go-view="barista" data-go-title="Royal Prestige® Barista" aria-label="Abrir ficha Royal Prestige Barista"></button>
+            <button
+              type="button"
+              class="rp-card-hit-btn"
+              data-go-view="barista"
+              data-go-title="Royal Prestige® Barista"
+              aria-label="Abrir ficha Royal Prestige Barista"
+              data-aria-es="Abrir ficha Royal Prestige Barista"
+              data-aria-en="Open Royal Prestige Barista details"
+            ></button>
             <div class="rp-card-media">
-              <span class="rp-card-pill rp-card-pill--gold">French Press • Doble Pared</span>
+              <span
+                class="rp-card-pill rp-card-pill--gold"
+                data-es="French Press • Doble Pared"
+                data-en="French Press • Double Wall"
+              >French Press • Doble Pared</span>
               <img
                 src="rc_images/cafetera_barista.png"
                 onerror="if(!this.dataset.try1){this.dataset.try1='1';this.src='rc_images/cafetera_barista.jpg';}else if(!this.dataset.try2){this.dataset.try2='1';this.src='rc_images/cafetera_barista.jpeg';}"
                 alt="Royal Prestige Barista"
-                loading="lazy">
+                loading="lazy"
+              >
             </div>
             <div class="rp-card-body">
-              <span class="rp-card-sku">PRODUCTO 01 • CAFÉ DE ESPECIALIDAD</span>
+              <span
+                class="rp-card-sku"
+                data-es="PRODUCTO 01 • CAFÉ DE ESPECIALIDAD"
+                data-en="PRODUCT 01 • SPECIALTY COFFEE"
+              >PRODUCTO 01 • CAFÉ DE ESPECIALIDAD</span>
               <h3>Royal Prestige® Barista</h3>
-              <p class="rp-card-desc">
+              <p
+                class="rp-card-desc"
+                data-es="Sistema tipo prensa francesa con émbolo y malla reutilizable de acero inoxidable, base sólida triple capa apta para inducción y jarra de doble pared."
+                data-en="French press system featuring a stainless steel plunger and reusable mesh filter, solid 3-ply induction-ready base, and double-wall thermal carafe."
+              >
                 Sistema tipo prensa francesa con émbolo y malla reutilizable de acero inoxidable, base sólida triple capa apta para inducción y jarra de doble pared.
               </p>
               <div class="rp-card-specs-mini">
-                <span class="rp-mini-tag">✦ Caliente ~2 horas</span>
-                <span class="rp-mini-tag">✦ Filtro acero inox</span>
-                <span class="rp-mini-tag">✦ Apta inducción</span>
+                <span class="rp-mini-tag" data-es="✦ Caliente ~2 horas" data-en="✦ Hot ~2 hours">✦ Caliente ~2 horas</span>
+                <span class="rp-mini-tag" data-es="✦ Filtro acero inox" data-en="✦ Stainless filter">✦ Filtro acero inox</span>
+                <span class="rp-mini-tag" data-es="✦ Apta inducción" data-en="✦ Induction-ready">✦ Apta inducción</span>
               </div>
               <button type="button" class="rp-card-cta-btn" data-go-view="barista" data-go-title="Royal Prestige® Barista">
-                <span>Abrir ficha de Barista</span>
+                <span data-es="Abrir ficha de Barista" data-en="Open Barista details">Abrir ficha de Barista</span>
                 <span aria-hidden="true">→</span>
               </button>
             </div>
@@ -1604,28 +1741,49 @@
 
           <!-- 2. BARISTART KIT -->
           <article class="rp-card" data-cat="cafe">
-            <button type="button" class="rp-card-hit-btn" data-go-view="kit" data-go-title="Royal Prestige® BaristArt Kit" aria-label="Abrir ficha Royal Prestige BaristArt Kit"></button>
+            <button
+              type="button"
+              class="rp-card-hit-btn"
+              data-go-view="kit"
+              data-go-title="Royal Prestige® BaristArt Kit"
+              aria-label="Abrir ficha Royal Prestige BaristArt Kit"
+              data-aria-es="Abrir ficha Royal Prestige BaristArt Kit"
+              data-aria-en="Open Royal Prestige BaristArt Kit details"
+            ></button>
             <div class="rp-card-media">
-              <span class="rp-card-pill">Set Creativo • 6 Elementos</span>
+              <span
+                class="rp-card-pill"
+                data-es="Set Creativo • 6 Elementos"
+                data-en="Creative Set • 6 Items"
+              >Set Creativo • 6 Elementos</span>
               <img
                 src="rc_images/kit_barista.png"
                 onerror="if(!this.dataset.try1){this.dataset.try1='1';this.src='rc_images/kit_barista.jpg';}else if(!this.dataset.try2){this.dataset.try2='1';this.src='rc_images/kit_barista.jpeg';}"
                 alt="Royal Prestige BaristArt Kit"
-                loading="lazy">
+                loading="lazy"
+              >
             </div>
             <div class="rp-card-body">
-              <span class="rp-card-sku">PRODUCTO 02 • ARTE DEL CAFÉ</span>
+              <span
+                class="rp-card-sku"
+                data-es="PRODUCTO 02 • ARTE DEL CAFÉ"
+                data-en="PRODUCT 02 • COFFEE ARTISTRY"
+              >PRODUCTO 02 • ARTE DEL CAFÉ</span>
               <h3>Royal Prestige® BaristArt Kit</h3>
-              <p class="rp-card-desc">
+              <p
+                class="rp-card-desc"
+                data-es="Estuche completo con libro de café y recetas, molinillo, espumador eléctrico, cuchara-clip, plantillas decorativas y popotes metálicos."
+                data-en="Complete kit featuring a coffee &amp; recipe book, grinder, electric milk frother, scoop clip, decorative latte stencils, and metal straws."
+              >
                 Estuche completo con libro de café y recetas, molinillo, espumador eléctrico, cuchara-clip, plantillas decorativas y popotes metálicos.
               </p>
               <div class="rp-card-specs-mini">
-                <span class="rp-mini-tag">✦ Molinillo y espumador</span>
-                <span class="rp-mini-tag">✦ Plantillas latte art</span>
-                <span class="rp-mini-tag">✦ Recetario incluido</span>
+                <span class="rp-mini-tag" data-es="✦ Molinillo y espumador" data-en="✦ Grinder &amp; frother">✦ Molinillo y espumador</span>
+                <span class="rp-mini-tag" data-es="✦ Plantillas latte art" data-en="✦ Latte art stencils">✦ Plantillas latte art</span>
+                <span class="rp-mini-tag" data-es="✦ Recetario incluido" data-en="✦ Recipe book included">✦ Recetario incluido</span>
               </div>
               <button type="button" class="rp-card-cta-btn" data-go-view="kit" data-go-title="Royal Prestige® BaristArt Kit">
-                <span>Abrir ficha de BaristArt Kit</span>
+                <span data-es="Abrir ficha de BaristArt Kit" data-en="Open BaristArt Kit details">Abrir ficha de BaristArt Kit</span>
                 <span aria-hidden="true">→</span>
               </button>
             </div>
@@ -1633,28 +1791,49 @@
 
           <!-- 3. CHOCOLATERA -->
           <article class="rp-card" data-cat="te-choco">
-            <button type="button" class="rp-card-hit-btn" data-go-view="chocolatera" data-go-title="Royal Prestige® Chocolatera" aria-label="Abrir ficha Royal Prestige Chocolatera"></button>
+            <button
+              type="button"
+              class="rp-card-hit-btn"
+              data-go-view="chocolatera"
+              data-go-title="Royal Prestige® Chocolatera"
+              aria-label="Abrir ficha Royal Prestige Chocolatera"
+              data-aria-es="Abrir ficha Royal Prestige Chocolatera"
+              data-aria-en="Open Royal Prestige Chocolatera details"
+            ></button>
             <div class="rp-card-media">
-              <span class="rp-card-pill">Tradición y Espuma</span>
+              <span
+                class="rp-card-pill"
+                data-es="Tradición y Espuma"
+                data-en="Tradition &amp; Froth"
+              >Tradición y Espuma</span>
               <img
                 src="rc_images/chocolatera.png"
                 onerror="if(!this.dataset.try1){this.dataset.try1='1';this.src='rc_images/chocolatera.jpg';}else if(!this.dataset.try2){this.dataset.try2='1';this.src='rc_images/chocolatera.jpeg';}"
                 alt="Royal Prestige Chocolatera"
-                loading="lazy">
+                loading="lazy"
+              >
             </div>
             <div class="rp-card-body">
-              <span class="rp-card-sku">PRODUCTO 03 • BEBIDAS EN FAMILIA</span>
+              <span
+                class="rp-card-sku"
+                data-es="PRODUCTO 03 • BEBIDAS EN FAMILIA"
+                data-en="PRODUCT 03 • FAMILY HOT DRINKS"
+              >PRODUCTO 03 • BEBIDAS EN FAMILIA</span>
               <h3>Royal Prestige® Chocolatera</h3>
-              <p class="rp-card-desc">
+              <p
+                class="rp-card-desc"
+                data-es="Diseño estilizado en acero inoxidable pensado para preparar y servir chocolate caliente con total comodidad en distintos tipos de estufa."
+                data-en="Sleek stainless steel silhouette designed to prepare and pour rich hot chocolate effortlessly across multiple stovetop types."
+              >
                 Diseño estilizado en acero inoxidable pensado para preparar y servir chocolate caliente con total comodidad en distintos tipos de estufa.
               </p>
               <div class="rp-card-specs-mini">
-                <span class="rp-mini-tag">✦ Acero inoxidable</span>
-                <span class="rp-mini-tag">✦ Cono y tapa incluidos</span>
-                <span class="rp-mini-tag">✦ Multiuso en estufa</span>
+                <span class="rp-mini-tag" data-es="✦ Acero inoxidable" data-en="✦ Stainless steel">✦ Acero inoxidable</span>
+                <span class="rp-mini-tag" data-es="✦ Cono y tapa incluidos" data-en="✦ Cone &amp; lid included">✦ Cono y tapa incluidos</span>
+                <span class="rp-mini-tag" data-es="✦ Multiuso en estufa" data-en="✦ Multi-stovetop use">✦ Multiuso en estufa</span>
               </div>
               <button type="button" class="rp-card-cta-btn" data-go-view="chocolatera" data-go-title="Royal Prestige® Chocolatera">
-                <span>Abrir ficha de Chocolatera</span>
+                <span data-es="Abrir ficha de Chocolatera" data-en="Open Chocolatera details">Abrir ficha de Chocolatera</span>
                 <span aria-hidden="true">→</span>
               </button>
             </div>
@@ -1662,28 +1841,49 @@
 
           <!-- 4. ROYAL ESPRESSO -->
           <article class="rp-card" data-cat="cafe">
-            <button type="button" class="rp-card-hit-btn" data-go-view="espresso" data-go-title="Royal Prestige® Royal Espresso" aria-label="Abrir ficha Royal Prestige Royal Espresso"></button>
+            <button
+              type="button"
+              class="rp-card-hit-btn"
+              data-go-view="espresso"
+              data-go-title="Royal Prestige® Royal Espresso"
+              aria-label="Abrir ficha Royal Prestige Royal Espresso"
+              data-aria-es="Abrir ficha Royal Prestige Royal Espresso"
+              data-aria-en="Open Royal Prestige Royal Espresso details"
+            ></button>
             <div class="rp-card-media">
-              <span class="rp-card-pill">Estilo Italiano • 2 Tamaños</span>
+              <span
+                class="rp-card-pill"
+                data-es="Estilo Italiano • 2 Tamaños"
+                data-en="Italian Style • 2 Sizes"
+              >Estilo Italiano • 2 Tamaños</span>
               <img
                 src="rc_images/espresso_6_10.png"
                 onerror="if(!this.dataset.try1){this.dataset.try1='1';this.src='rc_images/espresso_6_10.jpg';}else if(!this.dataset.try2){this.dataset.try2='1';this.src='rc_images/espresso_6_10.jpeg';}"
                 alt="Royal Prestige Royal Espresso"
-                loading="lazy">
+                loading="lazy"
+              >
             </div>
             <div class="rp-card-body">
-              <span class="rp-card-sku">PRODUCTO 04 • ESPRESSO EN ESTUFA</span>
+              <span
+                class="rp-card-sku"
+                data-es="PRODUCTO 04 • ESPRESSO EN ESTUFA"
+                data-en="PRODUCT 04 • STOVETOP ESPRESSO"
+              >PRODUCTO 04 • ESPRESSO EN ESTUFA</span>
               <h3>Royal Prestige® Royal Espresso</h3>
-              <p class="rp-card-desc">
+              <p
+                class="rp-card-desc"
+                data-es="Cafetera clásica y compacta disponible en dos tamaños para preparar café estilo italiano en estufas de gas, eléctricas o de inducción."
+                data-en="Classic, compact espresso maker available in two sizes to brew authentic Italian-style coffee on gas, electric, or induction stovetops."
+              >
                 Cafetera clásica y compacta disponible en dos tamaños para preparar café estilo italiano en estufas de gas, eléctricas o de inducción.
               </p>
               <div class="rp-card-specs-mini">
-                <span class="rp-mini-tag">✦ 2 Presentaciones</span>
-                <span class="rp-mini-tag">✦ Gas, eléctrica e inducción</span>
-                <span class="rp-mini-tag">✦ Diseño clásico</span>
+                <span class="rp-mini-tag" data-es="✦ 2 Presentaciones" data-en="✦ 2 Sizes">✦ 2 Presentaciones</span>
+                <span class="rp-mini-tag" data-es="✦ Gas, eléctrica e inducción" data-en="✦ Gas, electric &amp; induction">✦ Gas, eléctrica e inducción</span>
+                <span class="rp-mini-tag" data-es="✦ Diseño clásico" data-en="✦ Classic design">✦ Diseño clásico</span>
               </div>
               <button type="button" class="rp-card-cta-btn" data-go-view="espresso" data-go-title="Royal Prestige® Royal Espresso">
-                <span>Abrir ficha de Royal Espresso</span>
+                <span data-es="Abrir ficha de Royal Espresso" data-en="Open Royal Espresso details">Abrir ficha de Royal Espresso</span>
                 <span aria-hidden="true">→</span>
               </button>
             </div>
@@ -1691,28 +1891,49 @@
 
           <!-- 5. EXPERTEA -->
           <article class="rp-card" data-cat="te-choco">
-            <button type="button" class="rp-card-hit-btn" data-go-view="expertea" data-go-title="Royal Prestige® ExperTea" aria-label="Abrir ficha Royal Prestige ExperTea"></button>
+            <button
+              type="button"
+              class="rp-card-hit-btn"
+              data-go-view="expertea"
+              data-go-title="Royal Prestige® ExperTea"
+              aria-label="Abrir ficha Royal Prestige ExperTea"
+              data-aria-es="Abrir ficha Royal Prestige ExperTea"
+              data-aria-en="Open Royal Prestige ExperTea details"
+            ></button>
             <div class="rp-card-media">
-              <span class="rp-card-pill">Té e Infusiones</span>
+              <span
+                class="rp-card-pill"
+                data-es="Té e Infusiones"
+                data-en="Tea &amp; Infusions"
+              >Té e Infusiones</span>
               <img
                 src="rc_images/expert_tea.png"
                 onerror="if(!this.dataset.try1){this.dataset.try1='1';this.src='rc_images/expert_tea.jpg';}else if(!this.dataset.try2){this.dataset.try2='1';this.src='rc_images/expert_tea.jpeg';}"
                 alt="Royal Prestige ExperTea"
-                loading="lazy">
+                loading="lazy"
+              >
             </div>
             <div class="rp-card-body">
-              <span class="rp-card-sku">PRODUCTO 05 • ARMONÍA EN TÉ</span>
+              <span
+                class="rp-card-sku"
+                data-es="PRODUCTO 05 • ARMONÍA EN TÉ"
+                data-en="PRODUCT 05 • TEA HARMONY"
+              >PRODUCTO 05 • ARMONÍA EN TÉ</span>
               <h3>Royal Prestige® ExperTea</h3>
-              <p class="rp-card-desc">
+              <p
+                class="rp-card-desc"
+                data-es="Tetera en acero inoxidable de amplia capacidad con mango de posiciones cómodas, pico vertedor protegido y componentes internos para infusiones."
+                data-en="Generous-capacity stainless steel teapot featuring a multi-position comfort handle, protected spout cap, and built-in infuser components."
+              >
                 Tetera en acero inoxidable de amplia capacidad con mango de posiciones cómodas, pico vertedor protegido y componentes internos para infusiones.
               </p>
               <div class="rp-card-specs-mini">
-                <span class="rp-mini-tag">✦ Acero inoxidable</span>
-                <span class="rp-mini-tag">✦ Infusor interno</span>
-                <span class="rp-mini-tag">✦ Catálogo propio</span>
+                <span class="rp-mini-tag" data-es="✦ Acero inoxidable" data-en="✦ Stainless steel">✦ Acero inoxidable</span>
+                <span class="rp-mini-tag" data-es="✦ Infusor interno" data-en="✦ Built-in infuser">✦ Infusor interno</span>
+                <span class="rp-mini-tag" data-es="✦ Catálogo propio" data-en="✦ Dedicated catalog">✦ Catálogo propio</span>
               </div>
               <button type="button" class="rp-card-cta-btn" data-go-view="expertea" data-go-title="Royal Prestige® ExperTea">
-                <span>Abrir ficha de ExperTea</span>
+                <span data-es="Abrir ficha de ExperTea" data-en="Open ExperTea details">Abrir ficha de ExperTea</span>
                 <span aria-hidden="true">→</span>
               </button>
             </div>
@@ -1726,41 +1947,95 @@
     <div class="rp-lux-divider" aria-hidden="true"></div>
 
     <!-- TEATRO MULTIMEDIA GENERAL -->
-    <section class="rp-cinema-band" aria-label="Videos destacados de Café, Té y Chocolate">
+    <section
+      class="rp-cinema-band"
+      aria-label="Videos destacados de Café, Té y Chocolate"
+      data-aria-es="Videos destacados de Café, Té y Chocolate"
+      data-aria-en="Featured Coffee, Tea &amp; Hot Chocolate videos"
+    >
       <div class="rp-wrap">
 
         <div class="rp-section-head">
-          <div class="rp-eyebrow">✦ Demostraciones en Video</div>
-          <h2 class="rp-section-title">Mira la colección en <em>acción</em></h2>
-          <p class="rp-section-sub">
+          <div class="rp-eyebrow" data-es="✦ Demostraciones en Video" data-en="✦ Video Demonstrations">✦ Demostraciones en Video</div>
+          <h2
+            class="rp-section-title"
+            data-html-es="Mira la colección en <em>acción</em>"
+            data-html-en="Watch the collection in <em>action</em>"
+          >Mira la colección en <em>acción</em></h2>
+          <p
+            class="rp-section-sub"
+            data-es="Selecciona cualquiera de las cinco presentaciones para ver su video principal o abre su ficha individual para más cápsulas."
+            data-en="Select any of the five presentations to watch its main showcase video, or open its individual sheet for additional clips."
+          >
             Selecciona cualquiera de las cinco presentaciones para ver su video principal o abre su ficha individual para más cápsulas.
           </p>
         </div>
 
         <div class="rp-ct-theater">
-          <div class="rp-cttabs rp-cttabs--five" role="tablist" aria-label="Videos de Café, Té y Chocolate">
-            <button type="button" class="rp-cttab is-active" data-yt-id="iy4tTfyv_wY" data-yt-title="Te presentamos el nuevo Royal Prestige Barista">
-              <span class="rp-cttab-num">01 • Prensa Térmica</span>
+          <div
+            class="rp-cttabs rp-cttabs--five"
+            role="tablist"
+            aria-label="Videos de Café, Té y Chocolate"
+            data-aria-es="Videos de Café, Té y Chocolate"
+            data-aria-en="Coffee, Tea &amp; Hot Chocolate videos"
+          >
+            <button
+              type="button"
+              class="rp-cttab is-active"
+              data-yt-id="iy4tTfyv_wY"
+              data-yt-title="Te presentamos el nuevo Royal Prestige Barista"
+              data-yt-title-es="Te presentamos el nuevo Royal Prestige Barista"
+              data-yt-title-en="Introducing the New Royal Prestige Barista"
+            >
+              <span class="rp-cttab-num" data-es="01 • Prensa Térmica" data-en="01 • Thermal Press">01 • Prensa Térmica</span>
               <span class="rp-cttab-title">Royal Prestige® Barista</span>
             </button>
 
-            <button type="button" class="rp-cttab" data-yt-id="1bpewZi0r5w" data-yt-title="Te presentamos el nuevo Royal Prestige BaristArt Kit">
-              <span class="rp-cttab-num">02 • Set Creativo</span>
+            <button
+              type="button"
+              class="rp-cttab"
+              data-yt-id="1bpewZi0r5w"
+              data-yt-title="Te presentamos el nuevo Royal Prestige BaristArt Kit"
+              data-yt-title-es="Te presentamos el nuevo Royal Prestige BaristArt Kit"
+              data-yt-title-en="Introducing the New Royal Prestige BaristArt Kit"
+            >
+              <span class="rp-cttab-num" data-es="02 • Set Creativo" data-en="02 • Creative Set">02 • Set Creativo</span>
               <span class="rp-cttab-title">BaristArt Kit</span>
             </button>
 
-            <button type="button" class="rp-cttab" data-yt-id="gk83JE7u_QI" data-yt-title="Royal Prestige Chocolatera">
-              <span class="rp-cttab-num">03 • Tradición</span>
+            <button
+              type="button"
+              class="rp-cttab"
+              data-yt-id="gk83JE7u_QI"
+              data-yt-title="Royal Prestige Chocolatera"
+              data-yt-title-es="Royal Prestige Chocolatera"
+              data-yt-title-en="Royal Prestige Chocolatera"
+            >
+              <span class="rp-cttab-num" data-es="03 • Tradición" data-en="03 • Tradition">03 • Tradición</span>
               <span class="rp-cttab-title">Chocolatera</span>
             </button>
 
-            <button type="button" class="rp-cttab" data-yt-id="ACweIGyBcsg" data-yt-title="Royal Prestige Espresso">
-              <span class="rp-cttab-num">04 • Aroma de Italia</span>
+            <button
+              type="button"
+              class="rp-cttab"
+              data-yt-id="ACweIGyBcsg"
+              data-yt-title="Royal Prestige Espresso"
+              data-yt-title-es="Royal Prestige Espresso"
+              data-yt-title-en="Royal Prestige Espresso"
+            >
+              <span class="rp-cttab-num" data-es="04 • Aroma de Italia" data-en="04 • Taste of Italy">04 • Aroma de Italia</span>
               <span class="rp-cttab-title">Royal Espresso</span>
             </button>
 
-            <button type="button" class="rp-cttab" data-yt-id="wLxEnTmpoIo" data-yt-title="Royal Prestige ExperTea">
-              <span class="rp-cttab-num">05 • Infusiones</span>
+            <button
+              type="button"
+              class="rp-cttab"
+              data-yt-id="wLxEnTmpoIo"
+              data-yt-title="Royal Prestige ExperTea"
+              data-yt-title-es="Royal Prestige ExperTea"
+              data-yt-title-en="Royal Prestige ExperTea"
+            >
+              <span class="rp-cttab-num" data-es="05 • Infusiones" data-en="05 • Infusions">05 • Infusiones</span>
               <span class="rp-cttab-title">ExperTea</span>
             </button>
           </div>
@@ -1770,9 +2045,11 @@
               <iframe
                 src="https://www.youtube.com/embed/iy4tTfyv_wY"
                 title="Te presentamos el nuevo Royal Prestige Barista"
+                data-title-es="Te presentamos el nuevo Royal Prestige Barista"
+                data-title-en="Introducing the New Royal Prestige Barista"
                 loading="lazy"
-                allowfullscreen>
-              </iframe>
+                allowfullscreen
+              ></iframe>
             </div>
           </div>
         </div>
@@ -1783,13 +2060,26 @@
     <div class="rp-lux-divider" aria-hidden="true"></div>
 
     <!-- TABLA COMPARATIVA -->
-    <section class="rp-ct-compare" aria-label="Comparativa Café, Té y Chocolate">
+    <section
+      class="rp-ct-compare"
+      aria-label="Comparativa Café, Té y Chocolate"
+      data-aria-es="Comparativa Café, Té y Chocolate"
+      data-aria-en="Coffee, Tea &amp; Hot Chocolate Comparison"
+    >
       <div class="rp-wrap">
 
         <div class="rp-section-head">
-          <div class="rp-eyebrow">✦ Resumen de la Categoría</div>
-          <h2 class="rp-section-title">Compara las <em>5 Opciones</em></h2>
-          <p class="rp-section-sub">
+          <div class="rp-eyebrow" data-es="✦ Resumen de la Categoría" data-en="✦ Category Overview">✦ Resumen de la Categoría</div>
+          <h2
+            class="rp-section-title"
+            data-html-es="Compara las <em>5 Opciones</em>"
+            data-html-en="Compare the <em>5 Options</em>"
+          >Compara las <em>5 Opciones</em></h2>
+          <p
+            class="rp-section-sub"
+            data-es="Encuentra el equipo o accesorio ideal según el tipo de bebida que más disfrutas preparar."
+            data-en="Find the ideal brewer or accessory based on the hot beverages you enjoy preparing most."
+          >
             Encuentra el equipo o accesorio ideal según el tipo de bebida que más disfrutas preparar.
           </p>
         </div>
@@ -1798,48 +2088,48 @@
           <table class="rp-table">
             <thead>
               <tr>
-                <th>Producto</th>
-                <th>Especialidad</th>
-                <th>Atributo destacado</th>
-                <th>Catálogo</th>
-                <th>Ficha</th>
+                <th data-es="Producto" data-en="Product">Producto</th>
+                <th data-es="Especialidad" data-en="Specialty">Especialidad</th>
+                <th data-es="Atributo destacado" data-en="Key Feature">Atributo destacado</th>
+                <th data-es="Catálogo" data-en="Catalog">Catálogo</th>
+                <th data-es="Ficha" data-en="Details">Ficha</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <td><div class="rp-row-name"><span>Royal Prestige® Barista</span><span class="rp-row-badge">French Press</span></div></td>
-                <td>Café de especialidad</td>
-                <td>Doble pared (~2 h caliente), filtro inox y base inducción</td>
-                <td>Barista + Nobel</td>
-                <td><button type="button" class="rp-table-btn" data-go-view="barista" data-go-title="Royal Prestige® Barista">Ver ficha →</button></td>
+                <td data-es="Café de especialidad" data-en="Specialty coffee">Café de especialidad</td>
+                <td data-es="Doble pared (~2 h caliente), filtro inox y base inducción" data-en="Double wall (~2 hr hot), stainless filter &amp; induction base">Doble pared (~2 h caliente), filtro inox y base inducción</td>
+                <td data-es="Barista + Nobel" data-en="Barista + Novel">Barista + Nobel</td>
+                <td><button type="button" class="rp-table-btn" data-go-view="barista" data-go-title="Royal Prestige® Barista" data-es="Ver ficha →" data-en="View details →">Ver ficha →</button></td>
               </tr>
               <tr>
-                <td><div class="rp-row-name"><span>Royal Prestige® BaristArt Kit</span><span class="rp-row-badge">6 Elementos</span></div></td>
-                <td>Arte y decoración de café</td>
-                <td>Molinillo, espumador eléctrico, plantillas, recetario y más</td>
-                <td>General Nobel</td>
-                <td><button type="button" class="rp-table-btn" data-go-view="kit" data-go-title="Royal Prestige® BaristArt Kit">Ver ficha →</button></td>
+                <td><div class="rp-row-name"><span>Royal Prestige® BaristArt Kit</span><span class="rp-row-badge" data-es="6 Elementos" data-en="6 Items">6 Elementos</span></div></td>
+                <td data-es="Arte y decoración de café" data-en="Coffee art &amp; garnishing">Arte y decoración de café</td>
+                <td data-es="Molinillo, espumador eléctrico, plantillas, recetario y más" data-en="Grinder, electric frother, stencils, recipe book &amp; more">Molinillo, espumador eléctrico, plantillas, recetario y más</td>
+                <td data-es="General Nobel" data-en="General Novel">General Nobel</td>
+                <td><button type="button" class="rp-table-btn" data-go-view="kit" data-go-title="Royal Prestige® BaristArt Kit" data-es="Ver ficha →" data-en="View details →">Ver ficha →</button></td>
               </tr>
               <tr>
-                <td><div class="rp-row-name"><span>Royal Prestige® Chocolatera</span><span class="rp-row-badge">Cacao</span></div></td>
-                <td>Chocolate y bebidas calientes</td>
-                <td>Diseño estilizado fácil de servir y apto para estufas</td>
-                <td>General Nobel</td>
-                <td><button type="button" class="rp-table-btn" data-go-view="chocolatera" data-go-title="Royal Prestige® Chocolatera">Ver ficha →</button></td>
+                <td><div class="rp-row-name"><span>Royal Prestige® Chocolatera</span><span class="rp-row-badge" data-es="Cacao" data-en="Cocoa">Cacao</span></div></td>
+                <td data-es="Chocolate y bebidas calientes" data-en="Hot chocolate &amp; warm drinks">Chocolate y bebidas calientes</td>
+                <td data-es="Diseño estilizado fácil de servir y apto para estufas" data-en="Sleek easy-pour design compatible with stovetops">Diseño estilizado fácil de servir y apto para estufas</td>
+                <td data-es="General Nobel" data-en="General Novel">General Nobel</td>
+                <td><button type="button" class="rp-table-btn" data-go-view="chocolatera" data-go-title="Royal Prestige® Chocolatera" data-es="Ver ficha →" data-en="View details →">Ver ficha →</button></td>
               </tr>
               <tr>
-                <td><div class="rp-row-name"><span>Royal Prestige® Royal Espresso</span><span class="rp-row-badge">2 Tamaños</span></div></td>
-                <td>Café estilo italiano</td>
-                <td>Apta para gas, eléctrica o inducción en 6 y 10 tazas</td>
-                <td>General Nobel</td>
-                <td><button type="button" class="rp-table-btn" data-go-view="espresso" data-go-title="Royal Prestige® Royal Espresso">Ver ficha →</button></td>
+                <td><div class="rp-row-name"><span>Royal Prestige® Royal Espresso</span><span class="rp-row-badge" data-es="2 Tamaños" data-en="2 Sizes">2 Tamaños</span></div></td>
+                <td data-es="Café estilo italiano" data-en="Italian-style coffee">Café estilo italiano</td>
+                <td data-es="Apta para gas, eléctrica o inducción en 6 y 10 tazas" data-en="Gas, electric, or induction-ready in 6 &amp; 10-cup sizes">Apta para gas, eléctrica o inducción en 6 y 10 tazas</td>
+                <td data-es="General Nobel" data-en="General Novel">General Nobel</td>
+                <td><button type="button" class="rp-table-btn" data-go-view="espresso" data-go-title="Royal Prestige® Royal Espresso" data-es="Ver ficha →" data-en="View details →">Ver ficha →</button></td>
               </tr>
               <tr>
-                <td><div class="rp-row-name"><span>Royal Prestige® ExperTea</span><span class="rp-row-badge">Infusiones</span></div></td>
-                <td>Té de hojas e infusiones</td>
-                <td>Acero inoxidable, mango multiposición y pico protegido</td>
-                <td>ExperTea + Nobel</td>
-                <td><button type="button" class="rp-table-btn" data-go-view="expertea" data-go-title="Royal Prestige® ExperTea">Ver ficha →</button></td>
+                <td><div class="rp-row-name"><span>Royal Prestige® ExperTea</span><span class="rp-row-badge" data-es="Infusiones" data-en="Infusions">Infusiones</span></div></td>
+                <td data-es="Té de hojas e infusiones" data-en="Loose-leaf tea &amp; infusions">Té de hojas e infusiones</td>
+                <td data-es="Acero inoxidable, mango multiposición y pico protegido" data-en="Stainless steel, multi-position handle &amp; protected spout">Acero inoxidable, mango multiposición y pico protegido</td>
+                <td data-es="ExperTea + Nobel" data-en="ExperTea + Novel">ExperTea + Nobel</td>
+                <td><button type="button" class="rp-table-btn" data-go-view="expertea" data-go-title="Royal Prestige® ExperTea" data-es="Ver ficha →" data-en="View details →">Ver ficha →</button></td>
               </tr>
             </tbody>
           </table>
@@ -1849,26 +2139,70 @@
     </section>
 
     <!-- CATÁLOGOS Y CIERRE DE COLECCIÓN -->
-    <section class="rp-closing-band" aria-label="Catálogos y contacto Café, Té y Chocolate">
+    <section
+      class="rp-closing-band"
+      aria-label="Catálogos y contacto Café, Té y Chocolate"
+      data-aria-es="Catálogos y contacto Café, Té y Chocolate"
+      data-aria-en="Coffee, Tea &amp; Hot Chocolate catalogs and contact"
+    >
       <div class="rp-companion-bar">
-        <span class="rp-companion-label">✦ Explorar Catálogos Oficiales</span>
+        <span class="rp-companion-label" data-es="✦ Explorar Catálogos Oficiales" data-en="✦ Explore Official Catalogs">✦ Explorar Catálogos Oficiales</span>
         <div class="rp-companion-links">
-          <a class="rp-companion-pill" href="https://online.flippingbook.com/view/583852121/" target="_blank" rel="noopener noreferrer">Ver Catálogo General Nobel ↗</a>
-          <a class="rp-companion-pill" href="catalogos/rp_catalogo_barista.pdf" target="_blank" rel="noopener noreferrer">Catálogo Barista (PDF) ↗</a>
-          <a class="rp-companion-pill" href="catalogos/rp_catalogo_esper_tea.pdf" target="_blank" rel="noopener noreferrer">Catálogo ExperTea (PDF) ↗</a>
+          <a
+            class="rp-companion-pill"
+            href="https://online.flippingbook.com/view/583852121/"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-es="Ver Catálogo General Nobel ↗"
+            data-en="View General Novel Catalog ↗"
+          >Ver Catálogo General Nobel ↗</a>
+          <a
+            class="rp-companion-pill"
+            href="catalogos/rp_catalogo_barista.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-es="Catálogo Barista (PDF) ↗"
+            data-en="Barista Catalog (PDF) ↗"
+          >Catálogo Barista (PDF) ↗</a>
+          <a
+            class="rp-companion-pill"
+            href="catalogos/rp_catalogo_esper_tea.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-es="Catálogo ExperTea (PDF) ↗"
+            data-en="ExperTea Catalog (PDF) ↗"
+          >Catálogo ExperTea (PDF) ↗</a>
         </div>
       </div>
 
       <div class="rp-final-box">
         <div class="rp-final-seal">
-          <img src="rc_images/rp_sello.png" alt="Sello Oficial RP Miracle">
+          <img
+            src="rc_images/rp_sello.png"
+            alt="Sello Oficial RP Miracle"
+            data-alt-es="Sello Oficial RP Miracle"
+            data-alt-en="RP Miracle Official Seal"
+          >
         </div>
-        <h3>¿Quieres llevar esta línea de <em>Café, Té y Chocolate</em> a casa?</h3>
-        <p>Escríbenos y te asesoramos para elegir la presentación ideal según tu cocina y tus bebidas favoritas.</p>
+        <h3
+          data-html-es="¿Quieres llevar esta línea de <em>Café, Té y Chocolate</em> a casa?"
+          data-html-en="Ready to bring this <em>Coffee, Tea &amp; Hot Chocolate</em> line home?"
+        >¿Quieres llevar esta línea de <em>Café, Té y Chocolate</em> a casa?</h3>
+        <p
+          data-es="Escríbenos y te asesoramos para elegir la presentación ideal según tu cocina y tus bebidas favoritas."
+          data-en="Message us for personalized guidance on choosing the ideal presentation for your kitchen and favorite drinks."
+        >Escríbenos y te asesoramos para elegir la presentación ideal según tu cocina y tus bebidas favoritas.</p>
         <div class="rp-final-actions">
-          <a class="rp-btn-lux-gold" href="/contacto"><span>Solicitar Demostración</span><span aria-hidden="true">→</span></a>
-          <a class="rp-btn-lux-outline" href="https://wa.me/18183078642?text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20la%20l%C3%ADnea%20de%20Caf%C3%A9,%20T%C3%A9%20y%20Chocolate%20de%20RP%20Miracle" target="_blank" rel="noopener noreferrer"><span>Hablar por WhatsApp</span></a>
-          <a class="rp-btn-lux-outline" href="/accesorios"><span>← Volver a Accesorios</span></a>
+          <a class="rp-btn-lux-gold" href="/contacto"><span data-es="Solicitar Demostración" data-en="Request Demonstration">Solicitar Demostración</span><span aria-hidden="true">→</span></a>
+          <a
+            class="rp-btn-lux-outline"
+            href="https://wa.me/18183078642?text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20la%20l%C3%ADnea%20de%20Caf%C3%A9,%20T%C3%A9%20y%20Chocolate%20de%20RP%20Miracle"
+            data-href-es="https://wa.me/18183078642?text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20la%20l%C3%ADnea%20de%20Caf%C3%A9,%20T%C3%A9%20y%20Chocolate%20de%20RP%20Miracle"
+            data-href-en="https://wa.me/18183078642?text=Hello,%20I%20would%20like%20information%20about%20the%20RP%20Miracle%20Coffee,%20Tea%20%26%20Hot%20Chocolate%20line"
+            target="_blank"
+            rel="noopener noreferrer"
+          ><span data-es="Hablar por WhatsApp" data-en="Chat on WhatsApp">Hablar por WhatsApp</span></a>
+          <a class="rp-btn-lux-outline" href="/accesorios"><span data-es="← Volver a Accesorios" data-en="← Back to Accessories">← Volver a Accesorios</span></a>
         </div>
       </div>
     </section>
