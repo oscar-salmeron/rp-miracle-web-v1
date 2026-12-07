@@ -1,8 +1,13 @@
-<div data-spa-title style="display:none;">Accesorios | Organización, Mesa y Cocina | RP Miracle</div>
+<div
+  data-spa-title
+  style="display:none;"
+  data-es="Accesorios | Organización, Mesa y Cocina | RP Miracle"
+  data-en="Accessories | Storage, Serveware &amp; Kitchen | RP Miracle"
+>Accesorios | Organización, Mesa y Cocina | RP Miracle</div>
 
 <section
   id="spaAccesoriosLineContent"
-  onclick="(function(e,root){var el=e.target&&e.target.nodeType===1?e.target:(e.target?e.target.parentElement:null);if(!el)return;var vBtn=el.closest('[data-go-view]');if(vBtn&&root.contains(vBtn)){e.preventDefault();var target=vBtn.getAttribute('data-go-view');var ttl=vBtn.getAttribute('data-go-title')||'';root.querySelectorAll('.rp-acc-view.is-active iframe').forEach(function(f){var s=f.getAttribute('src');if(s)f.setAttribute('src',s);});root.querySelectorAll('.rp-accnav-btn[data-go-view]').forEach(function(b){var act=b.getAttribute('data-go-view')===target;b.classList.toggle('is-active',act);b.setAttribute('aria-selected',act?'true':'false');});root.querySelectorAll('.rp-acc-view').forEach(function(sec){sec.classList.toggle('is-active',sec.getAttribute('data-view')===target);});var bcRoot=root.querySelector('#rpAccBcRoot');var bcSep=root.querySelector('#rpAccBcSubSep');var bcSub=root.querySelector('#rpAccBcSubName');if(bcRoot&&bcSep&&bcSub){if(target==='coleccion'){bcRoot.classList.add('is-current');bcSep.style.display='none';bcSub.style.display='none';}else{bcRoot.classList.remove('is-current');bcSep.style.display='inline';bcSub.style.display='inline';bcSub.textContent=ttl;}}root.scrollIntoView({behavior:'smooth',block:'start'});return;}var fBtn=el.closest('[data-filter-cat]');if(fBtn&&root.contains(fBtn)){var cat=fBtn.getAttribute('data-filter-cat');var gridId=fBtn.getAttribute('data-filter-grid');var bar=fBtn.closest('.rp-filter-bar');if(bar){bar.querySelectorAll('[data-filter-cat]').forEach(function(b){b.classList.toggle('is-active',b===fBtn);});}var grid=gridId?root.querySelector('#'+gridId):null;if(grid){grid.querySelectorAll('[data-cat]').forEach(function(k){k.style.display=(cat==='all'||k.getAttribute('data-cat')===cat)?'':'none';});}return;}var yBtn=el.closest('[data-yt-id]');if(yBtn&&root.contains(yBtn)){if(yBtn.classList.contains('is-active'))return;var th=yBtn.closest('.rp-acc-theater');if(!th)return;th.querySelectorAll('[data-yt-id]').forEach(function(x){x.classList.toggle('is-active',x===yBtn);});var stg=th.querySelector('.rp-cinema-stage');if(!stg)return;var ifr=document.createElement('iframe');ifr.src='https://www.youtube.com/embed/'+yBtn.getAttribute('data-yt-id');ifr.title=yBtn.getAttribute('data-yt-title')||'Video Royal Prestige';ifr.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';ifr.allowFullscreen=true;stg.innerHTML='';stg.appendChild(ifr);}})(event,this)">
+  onclick="(function(e,root){var el=e.target&&e.target.nodeType===1?e.target:(e.target?e.target.parentElement:null);if(!el)return;var isEn=window.getSiteLang&&window.getSiteLang()==='en';var vBtn=el.closest('[data-go-view]');if(vBtn&&root.contains(vBtn)){e.preventDefault();var target=vBtn.getAttribute('data-go-view');var ttlEs=vBtn.getAttribute('data-go-title-es')||vBtn.getAttribute('data-go-title')||'';var ttlEn=vBtn.getAttribute('data-go-title-en')||ttlEs;root.querySelectorAll('.rp-acc-view.is-active iframe').forEach(function(f){var s=f.getAttribute('src');if(s)f.setAttribute('src',s);});root.querySelectorAll('.rp-accnav-btn[data-go-view]').forEach(function(b){var act=b.getAttribute('data-go-view')===target;b.classList.toggle('is-active',act);b.setAttribute('aria-selected',act?'true':'false');});root.querySelectorAll('.rp-acc-view').forEach(function(sec){sec.classList.toggle('is-active',sec.getAttribute('data-view')===target);});var bcRoot=root.querySelector('#rpAccBcRoot');var bcSep=root.querySelector('#rpAccBcSubSep');var bcSub=root.querySelector('#rpAccBcSubName');if(bcRoot&&bcSep&&bcSub){if(target==='coleccion'){bcRoot.classList.add('is-current');bcSep.style.display='none';bcSub.style.display='none';}else{bcRoot.classList.remove('is-current');bcSep.style.display='inline';bcSub.style.display='inline';bcSub.setAttribute('data-es',ttlEs);bcSub.setAttribute('data-en',ttlEn);bcSub.textContent=isEn?ttlEn:ttlEs;}}root.scrollIntoView({behavior:'smooth',block:'start'});return;}var fBtn=el.closest('[data-filter-cat]');if(fBtn&&root.contains(fBtn)){var cat=fBtn.getAttribute('data-filter-cat');var gridId=fBtn.getAttribute('data-filter-grid');var bar=fBtn.closest('.rp-filter-bar');if(bar){bar.querySelectorAll('[data-filter-cat]').forEach(function(b){b.classList.toggle('is-active',b===fBtn);});}var grid=gridId?root.querySelector('#'+gridId):null;if(grid){grid.querySelectorAll('[data-cat]').forEach(function(k){k.style.display=(cat==='all'||k.getAttribute('data-cat')===cat)?'':'none';});}return;}var yBtn=el.closest('[data-yt-id]');if(yBtn&&root.contains(yBtn)){if(yBtn.classList.contains('is-active'))return;var th=yBtn.closest('.rp-acc-theater');if(!th)return;th.querySelectorAll('[data-yt-id]').forEach(function(x){x.classList.toggle('is-active',x===yBtn);});var stg=th.querySelector('.rp-cinema-stage');if(!stg)return;var ytEs=yBtn.getAttribute('data-yt-title-es')||yBtn.getAttribute('data-yt-title')||'Video Royal Prestige';var ytEn=yBtn.getAttribute('data-yt-title-en')||ytEs;var ifr=document.createElement('iframe');ifr.src='https://www.youtube.com/embed/'+yBtn.getAttribute('data-yt-id');ifr.title=isEn?ytEn:ytEs;ifr.setAttribute('data-title-es',ytEs);ifr.setAttribute('data-title-en',ytEn);ifr.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';ifr.allowFullscreen=true;stg.innerHTML='';stg.appendChild(ifr);}})(event,this)">
 
   <style>
     /* =========================================================
@@ -1291,12 +1296,24 @@
   <!-- ===== RUTA DE NAVEGACIÓN SUPERIOR ===== -->
   <div class="rp-top-portal">
     <div class="rp-wrap">
-      <nav class="rp-breadcrumbs" aria-label="Ruta de navegación">
-        <a href="/">Inicio</a>
+      <nav
+        class="rp-breadcrumbs"
+        aria-label="Ruta de navegación"
+        data-aria-es="Ruta de navegación"
+        data-aria-en="Breadcrumb"
+      >
+        <a href="/" data-es="Inicio" data-en="Home">Inicio</a>
         <span aria-hidden="true">/</span>
-        <a href="/productos">Productos</a>
+        <a href="/productos" data-es="Productos" data-en="Products">Productos</a>
         <span aria-hidden="true">/</span>
-        <button type="button" id="rpAccBcRoot" class="rp-bc-btn is-current" data-go-view="coleccion">Accesorios</button>
+        <button
+          type="button"
+          id="rpAccBcRoot"
+          class="rp-bc-btn is-current"
+          data-go-view="coleccion"
+          data-es="Accesorios"
+          data-en="Accessories"
+        >Accesorios</button>
         <span id="rpAccBcSubSep" aria-hidden="true" style="display:none;">/</span>
         <span id="rpAccBcSubName" class="rp-bc-sub" style="display:none;"></span>
       </nav>
@@ -1305,20 +1322,72 @@
 
   <!-- ===== BARRA DE MENÚ INTERNO MULTIPÁGINA ===== -->
   <div class="rp-accnav-shell">
-    <div class="rp-accnav-bar" role="tablist" aria-label="Menú de categorías de Accesorios">
-      <button type="button" role="tab" aria-selected="true" class="rp-accnav-btn is-active" data-go-view="coleccion">
+    <div
+      class="rp-accnav-bar"
+      role="tablist"
+      aria-label="Menú de categorías de Accesorios"
+      data-aria-es="Menú de categorías de Accesorios"
+      data-aria-en="Accessories categories menu"
+    >
+      <button
+        type="button"
+        role="tab"
+        aria-selected="true"
+        class="rp-accnav-btn is-active"
+        data-go-view="coleccion"
+        data-es="✦ Vista General (4)"
+        data-en="✦ Overview (4)"
+      >
         ✦ Vista General (4)
       </button>
-      <button type="button" role="tab" aria-selected="false" class="rp-accnav-btn" data-go-view="almacenamiento" data-go-title="Almacenamiento">
+      <button
+        type="button"
+        role="tab"
+        aria-selected="false"
+        class="rp-accnav-btn"
+        data-go-view="almacenamiento"
+        data-go-title="Almacenamiento"
+        data-go-title-es="Almacenamiento"
+        data-go-title-en="Storage"
+        data-es="01 • Almacenamiento (3)"
+        data-en="01 • Storage (3)"
+      >
         01 • Almacenamiento (3)
       </button>
-      <button type="button" role="tab" aria-selected="false" class="rp-accnav-btn" data-go-view="servir" data-go-title="Juegos para Servir">
+      <button
+        type="button"
+        role="tab"
+        aria-selected="false"
+        class="rp-accnav-btn"
+        data-go-view="servir"
+        data-go-title="Juegos para Servir"
+        data-go-title-es="Juegos para Servir"
+        data-go-title-en="Serving Sets"
+        data-es="02 • Juegos para Servir (6)"
+        data-en="02 • Serving Sets (6)"
+      >
         02 • Juegos para Servir (6)
       </button>
-      <button type="button" role="tab" aria-selected="false" class="rp-accnav-btn" data-go-view="miscelaneo" data-go-title="Misceláneo">
+      <button
+        type="button"
+        role="tab"
+        aria-selected="false"
+        class="rp-accnav-btn"
+        data-go-view="miscelaneo"
+        data-go-title="Misceláneo"
+        data-go-title-es="Misceláneo"
+        data-go-title-en="Miscellaneous"
+        data-es="03 • Misceláneo (9)"
+        data-en="03 • Miscellaneous (9)"
+      >
         03 • Misceláneo (9)
       </button>
-      <a class="rp-accnav-btn rp-accnav-btn--ext" href="/cafe_te_chocolate">
+      <a
+        class="rp-accnav-btn rp-accnav-btn--ext"
+        href="/cafe_te_chocolate"
+        data-es="04 • Café, Té y Chocolate ↗"
+        data-en="04 • Coffee, Tea &amp; Hot Chocolate ↗"
+      >
         04 • Café, Té y Chocolate ↗
       </a>
     </div>
@@ -1329,46 +1398,67 @@
        ========================================================= -->
   <div class="rp-acc-view is-active" data-view="coleccion">
 
-    <section class="rp-acc-hero" aria-label="Presentación Línea de Accesorios Royal Prestige">
+    <section
+      class="rp-acc-hero"
+      aria-label="Presentación Línea de Accesorios Royal Prestige"
+      data-aria-es="Presentación Línea de Accesorios Royal Prestige"
+      data-aria-en="Royal Prestige Accessories Line Showcase"
+    >
       <div class="rp-wrap">
         <div class="rp-hero-grid">
           <div class="rp-hero-copy">
-            <div class="rp-eyebrow">✦ Colección Integral • 4 Especialidades</div>
-            <h1>Línea de <em>Accesorios</em></h1>
-            <p class="rp-hero-tagline">
+            <div
+              class="rp-eyebrow"
+              data-es="✦ Colección Integral • 4 Especialidades"
+              data-en="✦ Complete Collection • 4 Specialties"
+            >✦ Colección Integral • 4 Especialidades</div>
+            <h1
+              data-html-es="Línea de <em>Accesorios</em>"
+              data-html-en="<em>Accessories</em> Line"
+            >Línea de <em>Accesorios</em></h1>
+            <p
+              class="rp-hero-tagline"
+              data-es="Organización inteligente, servicio elegante en mesa y herramientas que multiplican tu cocina."
+              data-en="Smart organization, elegant table service, and tools that multiply your kitchen's potential."
+            >
               Organización inteligente, servicio elegante en mesa y herramientas que multiplican tu cocina.
             </p>
-            <p class="rp-hero-lead">
+            <p
+              class="rp-hero-lead"
+              data-html-es="Explora la colección completa de accesorios <strong>Royal Prestige®</strong> reunida en un solo espacio interactivo: soluciones de almacenamiento y mezcla, piezas para hornear y servir, utensilios especializados y nuestra boutique de café, té y chocolate."
+              data-html-en="Explore the complete <strong>Royal Prestige®</strong> accessories collection united in one interactive space: mixing and storage solutions, bakeware and serving sets, specialized kitchen tools, and our coffee, tea, and hot chocolate boutique."
+            >
               Explora la colección completa de accesorios <strong>Royal Prestige®</strong> reunida en un solo espacio interactivo: soluciones de almacenamiento y mezcla, piezas para hornear y servir, utensilios especializados y nuestra boutique de café, té y chocolate.
             </p>
 
             <div class="rp-hero-actions">
               <a class="rp-btn-lux-gold" href="/contacto">
-                <span>Solicitar Información</span>
+                <span data-es="Solicitar Información" data-en="Request Information">Solicitar Información</span>
                 <span aria-hidden="true">→</span>
               </a>
               <a
                 class="rp-btn-lux-outline"
                 href="https://online.flippingbook.com/view/583852121/"
                 target="_blank"
-                rel="noopener noreferrer">
-                <span>Ver Catálogo General Nobel</span>
+                rel="noopener noreferrer"
+              >
+                <span data-es="Ver Catálogo General Nobel" data-en="View General Novel Catalog">Ver Catálogo General Nobel</span>
                 <span aria-hidden="true">↗</span>
               </a>
             </div>
 
             <div class="rp-hero-pillars">
               <div>
-                <span class="rp-pillar-val">Preparación</span>
-                <span class="rp-pillar-lbl">Mixing Bowls y corte gourmet</span>
+                <span class="rp-pillar-val" data-es="Preparación" data-en="Prep &amp; Storage">Preparación</span>
+                <span class="rp-pillar-lbl" data-es="Mixing Bowls y corte gourmet" data-en="Mixing Bowls &amp; gourmet prep">Mixing Bowls y corte gourmet</span>
               </div>
               <div>
-                <span class="rp-pillar-val">Mesa &amp; Horno</span>
-                <span class="rp-pillar-lbl">Juegos en acero inoxidable</span>
+                <span class="rp-pillar-val" data-es="Mesa &amp; Horno" data-en="Table &amp; Oven">Mesa &amp; Horno</span>
+                <span class="rp-pillar-lbl" data-es="Juegos en acero inoxidable" data-en="Stainless steel sets">Juegos en acero inoxidable</span>
               </div>
               <div>
-                <span class="rp-pillar-val">Innovación</span>
-                <span class="rp-pillar-lbl">Warmer Pro, Smart Temp y más</span>
+                <span class="rp-pillar-val" data-es="Innovación" data-en="Innovation">Innovación</span>
+                <span class="rp-pillar-lbl" data-es="Warmer Pro, Smart Temp y más" data-en="Warmer Pro, Smart Temp &amp; more">Warmer Pro, Smart Temp y más</span>
               </div>
             </div>
           </div>
@@ -1377,7 +1467,10 @@
             <img
               src="rc_images/cat_accesorios_hero.png"
               onerror="if(!this.dataset.try1){this.dataset.try1='1';this.src='rc_images/cat_accesorios_hero.jpg';}else if(!this.dataset.try2){this.dataset.try2='1';this.src='rc_images/cat_accesorios_hero.jpeg';}else if(!this.dataset.try3){this.dataset.try3='1';this.src='rc_images/almacenamiento.png';}"
-              alt="Colección de Accesorios Royal Prestige RP Miracle">
+              alt="Colección de Accesorios Royal Prestige RP Miracle"
+              data-alt-es="Colección de Accesorios Royal Prestige RP Miracle"
+              data-alt-en="Royal Prestige Accessories Collection RP Miracle"
+            >
           </div>
         </div>
       </div>
@@ -1386,39 +1479,64 @@
     <div class="rp-lux-divider" aria-hidden="true"></div>
 
     <!-- ADN DE LA LÍNEA -->
-    <section class="rp-acc-dna" aria-label="Pilares de la línea de Accesorios">
+    <section
+      class="rp-acc-dna"
+      aria-label="Pilares de la línea de Accesorios"
+      data-aria-es="Pilares de la línea de Accesorios"
+      data-aria-en="Accessories Line Pillars"
+    >
       <div class="rp-wrap">
         <div class="rp-section-head">
-          <div class="rp-eyebrow">✦ Cuatro Mundos Culinarios</div>
-          <h2 class="rp-section-title">El complemento exacto para <em>cada momento</em></h2>
-          <p class="rp-section-sub">
+          <div class="rp-eyebrow" data-es="✦ Cuatro Mundos Culinarios" data-en="✦ Four Culinary Worlds">✦ Cuatro Mundos Culinarios</div>
+          <h2
+            class="rp-section-title"
+            data-html-es="El complemento exacto para <em>cada momento</em>"
+            data-html-en="The right companion for <em>every moment</em>"
+          >El complemento exacto para <em>cada momento</em></h2>
+          <p
+            class="rp-section-sub"
+            data-es="Diseñados bajo el mismo estándar estético y funcional de tus sistemas de cocción Royal Prestige®."
+            data-en="Crafted to the same aesthetic and functional standard as your Royal Prestige® cooking systems."
+          >
             Diseñados bajo el mismo estándar estético y funcional de tus sistemas de cocción Royal Prestige®.
           </p>
         </div>
 
         <div class="rp-dna-grid">
           <article class="rp-dna-card">
-            <span class="rp-dna-kicker">01 • Almacenamiento</span>
-            <h3>Mezcla y Conserva</h3>
-            <p>Mixing Bowls con rallador y 6 cuchillas intercambiables más sets de recipientes de 6 y 8 piezas para refrigerar o congelar.</p>
+            <span class="rp-dna-kicker" data-es="01 • Almacenamiento" data-en="01 • Storage">01 • Almacenamiento</span>
+            <h3 data-es="Mezcla y Conserva" data-en="Mix &amp; Preserve">Mezcla y Conserva</h3>
+            <p
+              data-es="Mixing Bowls con rallador y 6 cuchillas intercambiables más sets de recipientes de 6 y 8 piezas para refrigerar o congelar."
+              data-en="Mixing Bowls with a grater lid and 6 interchangeable blades plus 6- and 8-piece container sets to refrigerate or freeze."
+            >Mixing Bowls con rallador y 6 cuchillas intercambiables más sets de recipientes de 6 y 8 piezas para refrigerar o congelar.</p>
           </article>
 
           <article class="rp-dna-card">
-            <span class="rp-dna-kicker">02 • Mesa y Horno</span>
-            <h3>Juegos para Servir</h3>
-            <p>Seis colecciones en acero inoxidable para hornear pizzas y pasteles, cocinar con utensilios y lucir postres o café en mesa.</p>
+            <span class="rp-dna-kicker" data-es="02 • Mesa y Horno" data-en="02 • Table &amp; Oven">02 • Mesa y Horno</span>
+            <h3 data-es="Juegos para Servir" data-en="Serving Sets">Juegos para Servir</h3>
+            <p
+              data-es="Seis colecciones en acero inoxidable para hornear pizzas y pasteles, cocinar con utensilios y lucir postres o café en mesa."
+              data-en="Six stainless steel collections for baking pizzas and cakes, cooking with precision utensils, and serving desserts or coffee."
+            >Seis colecciones en acero inoxidable para hornear pizzas y pasteles, cocinar con utensilios y lucir postres o café en mesa.</p>
           </article>
 
           <article class="rp-dna-card">
-            <span class="rp-dna-kicker">03 • Misceláneo</span>
-            <h3>Apoyo Especializado</h3>
-            <p>Nueve soluciones que abarcan desde Perfect Pop, Warmer Pro y Smart Temp hasta la Máquina de Ensaladas de 5 conos.</p>
+            <span class="rp-dna-kicker" data-es="03 • Misceláneo" data-en="03 • Miscellaneous">03 • Misceláneo</span>
+            <h3 data-es="Apoyo Especializado" data-en="Specialized Support">Apoyo Especializado</h3>
+            <p
+              data-es="Nueve soluciones que abarcan desde Perfect Pop, Warmer Pro y Smart Temp hasta la Máquina de Ensaladas de 5 conos."
+              data-en="Nine solutions spanning from Perfect Pop, Warmer Pro, and Smart Temp to the 5-cone Salad Machine."
+            >Nueve soluciones que abarcan desde Perfect Pop, Warmer Pro y Smart Temp hasta la Máquina de Ensaladas de 5 conos.</p>
           </article>
 
           <article class="rp-dna-card">
-            <span class="rp-dna-kicker">04 • Bebidas Calientes</span>
-            <h3>Café, Té y Chocolate</h3>
-            <p>Prensa francesa térmica Barista, BaristArt Kit, Chocolatera, Royal Espresso e infusiones en ExperTea.</p>
+            <span class="rp-dna-kicker" data-es="04 • Bebidas Calientes" data-en="04 • Hot Beverages">04 • Bebidas Calientes</span>
+            <h3 data-es="Café, Té y Chocolate" data-en="Coffee, Tea &amp; Hot Chocolate">Café, Té y Chocolate</h3>
+            <p
+              data-es="Prensa francesa térmica Barista, BaristArt Kit, Chocolatera, Royal Espresso e infusiones en ExperTea."
+              data-en="Barista thermal French press, BaristArt Kit, Chocolatera, Royal Espresso, and ExperTea infusions."
+            >Prensa francesa térmica Barista, BaristArt Kit, Chocolatera, Royal Espresso e infusiones en ExperTea.</p>
           </article>
         </div>
       </div>
@@ -1427,12 +1545,25 @@
     <div class="rp-lux-divider" aria-hidden="true"></div>
 
     <!-- LAS 4 CATEGORÍAS PRINCIPALES -->
-    <section class="rp-acc-models" aria-label="Categorías de Accesorios">
+    <section
+      class="rp-acc-models"
+      aria-label="Categorías de Accesorios"
+      data-aria-es="Categorías de Accesorios"
+      data-aria-en="Accessories Categories"
+    >
       <div class="rp-wrap">
         <div class="rp-section-head">
-          <div class="rp-eyebrow">✦ Selección Oficial</div>
-          <h2 class="rp-section-title">Explora las <em>Categorías</em></h2>
-          <p class="rp-section-sub">
+          <div class="rp-eyebrow" data-es="✦ Selección Oficial" data-en="✦ Official Selection">✦ Selección Oficial</div>
+          <h2
+            class="rp-section-title"
+            data-html-es="Explora las <em>Categorías</em>"
+            data-html-en="Explore the <em>Categories</em>"
+          >Explora las <em>Categorías</em></h2>
+          <p
+            class="rp-section-sub"
+            data-es="Abre cualquiera de las secciones para consultar todos sus productos, medidas, catálogos y demostraciones en video."
+            data-en="Open any section to browse all its products, dimensions, catalogs, and video demonstrations."
+          >
             Abre cualquiera de las secciones para consultar todos sus productos, medidas, catálogos y demostraciones en video.
           </p>
         </div>
@@ -1441,28 +1572,60 @@
 
           <!-- 1. ALMACENAMIENTO -->
           <article class="rp-card">
-            <button type="button" class="rp-card-hit-btn" data-go-view="almacenamiento" data-go-title="Almacenamiento" aria-label="Abrir Almacenamiento"></button>
+            <button
+              type="button"
+              class="rp-card-hit-btn"
+              data-go-view="almacenamiento"
+              data-go-title="Almacenamiento"
+              data-go-title-es="Almacenamiento"
+              data-go-title-en="Storage"
+              aria-label="Abrir Almacenamiento"
+              data-aria-es="Abrir Almacenamiento"
+              data-aria-en="Open Storage"
+            ></button>
             <div class="rp-card-media rp-card-media--wide">
-              <span class="rp-card-pill rp-card-pill--gold">Organización • 3 Grupos</span>
+              <span
+                class="rp-card-pill rp-card-pill--gold"
+                data-es="Organización • 3 Grupos"
+                data-en="Organization • 3 Groups"
+              >Organización • 3 Grupos</span>
               <img
                 src="rc_images/almacenamiento.png"
                 onerror="if(!this.dataset.try1){this.dataset.try1='1';this.src='rc_images/almacenamiento.jpg';}else if(!this.dataset.try2){this.dataset.try2='1';this.src='rc_images/almacenamiento.jpeg';}"
                 alt="Almacenamiento Royal Prestige"
-                loading="lazy">
+                data-alt-es="Almacenamiento Royal Prestige"
+                data-alt-en="Royal Prestige Storage"
+                loading="lazy"
+              >
             </div>
             <div class="rp-card-body">
-              <span class="rp-card-sku">SECCIÓN 01 • PREPARACIÓN Y CONSERVACIÓN</span>
-              <h3>Almacenamiento</h3>
-              <p class="rp-card-desc">
+              <span
+                class="rp-card-sku"
+                data-es="SECCIÓN 01 • PREPARACIÓN Y CONSERVACIÓN"
+                data-en="SECTION 01 • PREP &amp; PRESERVATION"
+              >SECCIÓN 01 • PREPARACIÓN Y CONSERVACIÓN</span>
+              <h3 data-es="Almacenamiento" data-en="Storage">Almacenamiento</h3>
+              <p
+                class="rp-card-desc"
+                data-es="Soluciones prácticas para rallar, mezclar, refrigerar, congelar y organizar ingredientes con Royal Prestige® Mixing Bowls y juegos de recipientes de 6 y 8 piezas."
+                data-en="Practical solutions to grate, mix, refrigerate, freeze, and organize ingredients with Royal Prestige® Mixing Bowls plus 6- and 8-piece container sets."
+              >
                 Soluciones prácticas para rallar, mezclar, refrigerar, congelar y organizar ingredientes con Royal Prestige® Mixing Bowls y juegos de recipientes de 6 y 8 piezas.
               </p>
               <div class="rp-card-specs-mini">
-                <span class="rp-mini-tag">✦ Mixing Bowls + 6 cuchillas</span>
-                <span class="rp-mini-tag">✦ Set 6 recipientes</span>
-                <span class="rp-mini-tag">✦ Set 8 recipientes</span>
+                <span class="rp-mini-tag" data-es="✦ Mixing Bowls + 6 cuchillas" data-en="✦ Mixing Bowls + 6 blades">✦ Mixing Bowls + 6 cuchillas</span>
+                <span class="rp-mini-tag" data-es="✦ Set 6 recipientes" data-en="✦ 6-Container Set">✦ Set 6 recipientes</span>
+                <span class="rp-mini-tag" data-es="✦ Set 8 recipientes" data-en="✦ 8-Container Set">✦ Set 8 recipientes</span>
               </div>
-              <button type="button" class="rp-card-cta-btn" data-go-view="almacenamiento" data-go-title="Almacenamiento">
-                <span>Explorar Almacenamiento</span>
+              <button
+                type="button"
+                class="rp-card-cta-btn"
+                data-go-view="almacenamiento"
+                data-go-title="Almacenamiento"
+                data-go-title-es="Almacenamiento"
+                data-go-title-en="Storage"
+              >
+                <span data-es="Explorar Almacenamiento" data-en="Explore Storage">Explorar Almacenamiento</span>
                 <span aria-hidden="true">→</span>
               </button>
             </div>
@@ -1470,28 +1633,60 @@
 
           <!-- 2. JUEGOS PARA SERVIR -->
           <article class="rp-card">
-            <button type="button" class="rp-card-hit-btn" data-go-view="servir" data-go-title="Juegos para Servir" aria-label="Abrir Juegos para Servir"></button>
+            <button
+              type="button"
+              class="rp-card-hit-btn"
+              data-go-view="servir"
+              data-go-title="Juegos para Servir"
+              data-go-title-es="Juegos para Servir"
+              data-go-title-en="Serving Sets"
+              aria-label="Abrir Juegos para Servir"
+              data-aria-es="Abrir Juegos para Servir"
+              data-aria-en="Open Serving Sets"
+            ></button>
             <div class="rp-card-media rp-card-media--wide">
-              <span class="rp-card-pill">Mesa y Horno • 6 Grupos</span>
+              <span
+                class="rp-card-pill"
+                data-es="Mesa y Horno • 6 Grupos"
+                data-en="Table &amp; Oven • 6 Groups"
+              >Mesa y Horno • 6 Grupos</span>
               <img
                 src="rc_images/juegos_servir.png"
                 onerror="if(!this.dataset.try1){this.dataset.try1='1';this.src='rc_images/juegos_servir.jpg';}else if(!this.dataset.try2){this.dataset.try2='1';this.src='rc_images/juegos_servir.jpeg';}"
                 alt="Juegos para Servir Royal Prestige"
-                loading="lazy">
+                data-alt-es="Juegos para Servir Royal Prestige"
+                data-alt-en="Royal Prestige Serving Sets"
+                loading="lazy"
+              >
             </div>
             <div class="rp-card-body">
-              <span class="rp-card-sku">SECCIÓN 02 • ACERO INOXIDABLE</span>
-              <h3>Juegos para Servir</h3>
-              <p class="rp-card-desc">
+              <span
+                class="rp-card-sku"
+                data-es="SECCIÓN 02 • ACERO INOXIDABLE"
+                data-en="SECTION 02 • STAINLESS STEEL"
+              >SECCIÓN 02 • ACERO INOXIDABLE</span>
+              <h3 data-es="Juegos para Servir" data-en="Serving Sets">Juegos para Servir</h3>
+              <p
+                class="rp-card-desc"
+                data-es="Reúne juego para hornear de 7 piezas, set de 6 utensilios de cocina, juegos para servir Deluxe y Complementario, azucarera con jarro para leche y copas térmicas para helado."
+                data-en="Unites the 7-piece bakeware set, 6-piece kitchen utensil set, Deluxe and Complementary serving sets, sugar &amp; creamer set, and thermal ice cream cups."
+              >
                 Reúne juego para hornear de 7 piezas, set de 6 utensilios de cocina, juegos para servir Deluxe y Complementario, azucarera con jarro para leche y copas térmicas para helado.
               </p>
               <div class="rp-card-specs-mini">
-                <span class="rp-mini-tag">✦ Hornear 7 pzas</span>
-                <span class="rp-mini-tag">✦ Utensilios y servicio</span>
-                <span class="rp-mini-tag">✦ Copas y azucarera</span>
+                <span class="rp-mini-tag" data-es="✦ Hornear 7 pzas" data-en="✦ 7-Pc Bakeware">✦ Hornear 7 pzas</span>
+                <span class="rp-mini-tag" data-es="✦ Utensilios y servicio" data-en="✦ Utensils &amp; serving">✦ Utensilios y servicio</span>
+                <span class="rp-mini-tag" data-es="✦ Copas y azucarera" data-en="✦ Cups &amp; creamer set">✦ Copas y azucarera</span>
               </div>
-              <button type="button" class="rp-card-cta-btn" data-go-view="servir" data-go-title="Juegos para Servir">
-                <span>Explorar Juegos para Servir</span>
+              <button
+                type="button"
+                class="rp-card-cta-btn"
+                data-go-view="servir"
+                data-go-title="Juegos para Servir"
+                data-go-title-es="Juegos para Servir"
+                data-go-title-en="Serving Sets"
+              >
+                <span data-es="Explorar Juegos para Servir" data-en="Explore Serving Sets">Explorar Juegos para Servir</span>
                 <span aria-hidden="true">→</span>
               </button>
             </div>
@@ -1499,28 +1694,60 @@
 
           <!-- 3. MISCELÁNEO -->
           <article class="rp-card">
-            <button type="button" class="rp-card-hit-btn" data-go-view="miscelaneo" data-go-title="Misceláneo" aria-label="Abrir Misceláneo"></button>
+            <button
+              type="button"
+              class="rp-card-hit-btn"
+              data-go-view="miscelaneo"
+              data-go-title="Misceláneo"
+              data-go-title-es="Misceláneo"
+              data-go-title-en="Miscellaneous"
+              aria-label="Abrir Misceláneo"
+              data-aria-es="Abrir Misceláneo"
+              data-aria-en="Open Miscellaneous"
+            ></button>
             <div class="rp-card-media rp-card-media--wide">
-              <span class="rp-card-pill">Complementos • 9 Grupos</span>
+              <span
+                class="rp-card-pill"
+                data-es="Complementos • 9 Grupos"
+                data-en="Add-Ons • 9 Groups"
+              >Complementos • 9 Grupos</span>
               <img
                 src="rc_images/miscelaneo.png"
                 onerror="if(!this.dataset.try1){this.dataset.try1='1';this.src='rc_images/miscelaneo.jpg';}else if(!this.dataset.try2){this.dataset.try2='1';this.src='rc_images/miscelaneo.jpeg';}"
                 alt="Misceláneo Royal Prestige"
-                loading="lazy">
+                data-alt-es="Misceláneo Royal Prestige"
+                data-alt-en="Royal Prestige Miscellaneous Accessories"
+                loading="lazy"
+              >
             </div>
             <div class="rp-card-body">
-              <span class="rp-card-sku">SECCIÓN 03 • INNOVACIÓN EN COCINA</span>
-              <h3>Misceláneo</h3>
-              <p class="rp-card-desc">
+              <span
+                class="rp-card-sku"
+                data-es="SECCIÓN 03 • INNOVACIÓN EN COCINA"
+                data-en="SECTION 03 • KITCHEN INNOVATION"
+              >SECCIÓN 03 • INNOVACIÓN EN COCINA</span>
+              <h3 data-es="Misceláneo" data-en="Miscellaneous">Misceláneo</h3>
+              <p
+                class="rp-card-desc"
+                data-es="Integra Perfect Pop, Warmer Pro, Smart Temp, Accesorios Precision Series™, Base Magnética, Tazón Baño María, Colador de Pasta 8 qt, Tablas de Bambú y Máquina de Ensaladas."
+                data-en="Features Perfect Pop, Warmer Pro, Smart Temp, Precision Series™ Kitchen Tools, Magnetic Trivet, Double Boiler Inset, 8-Qt Pasta Colander, Bamboo Cutting Boards, and the Salad Machine."
+              >
                 Integra Perfect Pop, Warmer Pro, Smart Temp, Accesorios Precision Series™, Base Magnética, Tazón Baño María, Colador de Pasta 8 qt, Tablas de Bambú y Máquina de Ensaladas.
               </p>
               <div class="rp-card-specs-mini">
-                <span class="rp-mini-tag">✦ 9 Productos</span>
-                <span class="rp-mini-tag">✦ 7 Videos oficiales</span>
-                <span class="rp-mini-tag">✦ Catálogos propios</span>
+                <span class="rp-mini-tag" data-es="✦ 9 Productos" data-en="✦ 9 Products">✦ 9 Productos</span>
+                <span class="rp-mini-tag" data-es="✦ 7 Videos oficiales" data-en="✦ 7 Official videos">✦ 7 Videos oficiales</span>
+                <span class="rp-mini-tag" data-es="✦ Catálogos propios" data-en="✦ Dedicated catalogs">✦ Catálogos propios</span>
               </div>
-              <button type="button" class="rp-card-cta-btn" data-go-view="miscelaneo" data-go-title="Misceláneo">
-                <span>Explorar Misceláneo</span>
+              <button
+                type="button"
+                class="rp-card-cta-btn"
+                data-go-view="miscelaneo"
+                data-go-title="Misceláneo"
+                data-go-title-es="Misceláneo"
+                data-go-title-en="Miscellaneous"
+              >
+                <span data-es="Explorar Misceláneo" data-en="Explore Miscellaneous">Explorar Misceláneo</span>
                 <span aria-hidden="true">→</span>
               </button>
             </div>
@@ -1528,19 +1755,40 @@
 
           <!-- 4. CAFÉ, TÉ Y CHOCOLATE -->
           <article class="rp-card">
-            <a class="rp-card-hit-link" href="/cafe_te_chocolate" aria-label="Ir a Café, Té y Chocolate"></a>
+            <a
+              class="rp-card-hit-link"
+              href="/cafe_te_chocolate"
+              aria-label="Ir a Café, Té y Chocolate"
+              data-aria-es="Ir a Café, Té y Chocolate"
+              data-aria-en="Go to Coffee, Tea &amp; Hot Chocolate"
+            ></a>
             <div class="rp-card-media rp-card-media--wide">
-              <span class="rp-card-pill">Bebidas • 5 Presentaciones</span>
+              <span
+                class="rp-card-pill"
+                data-es="Bebidas • 5 Presentaciones"
+                data-en="Beverages • 5 Presentations"
+              >Bebidas • 5 Presentaciones</span>
               <img
                 src="rc_images/cafe_te_chocolate.png"
                 onerror="if(!this.dataset.try1){this.dataset.try1='1';this.src='rc_images/cafe_te_chocolate.jpg';}else if(!this.dataset.try2){this.dataset.try2='1';this.src='rc_images/cafe_te_chocolate.jpeg';}"
                 alt="Café, Té y Chocolate Royal Prestige"
-                loading="lazy">
+                data-alt-es="Café, Té y Chocolate Royal Prestige"
+                data-alt-en="Royal Prestige Coffee, Tea &amp; Hot Chocolate"
+                loading="lazy"
+              >
             </div>
             <div class="rp-card-body">
-              <span class="rp-card-sku">SECCIÓN 04 • BOUTIQUE DE BEBIDAS</span>
-              <h3>Café, Té y Chocolate</h3>
-              <p class="rp-card-desc">
+              <span
+                class="rp-card-sku"
+                data-es="SECCIÓN 04 • BOUTIQUE DE BEBIDAS"
+                data-en="SECTION 04 • BEVERAGE BOUTIQUE"
+              >SECCIÓN 04 • BOUTIQUE DE BEBIDAS</span>
+              <h3 data-es="Café, Té y Chocolate" data-en="Coffee, Tea &amp; Hot Chocolate">Café, Té y Chocolate</h3>
+              <p
+                class="rp-card-desc"
+                data-es="Accede a nuestra boutique dedicada con Royal Prestige® Barista, BaristArt Kit, Chocolatera, Royal Espresso (6 y 10 tazas) y tetera ExperTea."
+                data-en="Visit our dedicated boutique featuring Royal Prestige® Barista, BaristArt Kit, Chocolatera, Royal Espresso (6 &amp; 10 cups), and the ExperTea teapot."
+              >
                 Accede a nuestra boutique dedicada con Royal Prestige® Barista, BaristArt Kit, Chocolatera, Royal Espresso (6 y 10 tazas) y tetera ExperTea.
               </p>
               <div class="rp-card-specs-mini">
@@ -1549,7 +1797,7 @@
                 <span class="rp-mini-tag">✦ ExperTea</span>
               </div>
               <a class="rp-card-cta-link" href="/cafe_te_chocolate">
-                <span>Ir a Café, Té y Chocolate</span>
+                <span data-es="Ir a Café, Té y Chocolate" data-en="Go to Coffee, Tea &amp; Hot Chocolate">Ir a Café, Té y Chocolate</span>
                 <span aria-hidden="true">↗</span>
               </a>
             </div>
@@ -1562,33 +1810,80 @@
     <div class="rp-lux-divider" aria-hidden="true"></div>
 
     <!-- TEATRO MULTIMEDIA DESTACADO EN VISTA GENERAL -->
-    <section class="rp-cinema-band" aria-label="Videos destacados de Accesorios">
+    <section
+      class="rp-cinema-band"
+      aria-label="Videos destacados de Accesorios"
+      data-aria-es="Videos destacados de Accesorios"
+      data-aria-en="Featured Accessories videos"
+    >
       <div class="rp-wrap">
         <div class="rp-section-head">
-          <div class="rp-eyebrow">✦ Videos Destacados</div>
-          <h2 class="rp-section-title">Accesorios en <em>acción</em></h2>
-          <p class="rp-section-sub">
+          <div class="rp-eyebrow" data-es="✦ Videos Destacados" data-en="✦ Featured Videos">✦ Videos Destacados</div>
+          <h2
+            class="rp-section-title"
+            data-html-es="Accesorios en <em>acción</em>"
+            data-html-en="Accessories in <em>action</em>"
+          >Accesorios en <em>acción</em></h2>
+          <p
+            class="rp-section-sub"
+            data-es="Mira algunas de las innovaciones más buscadas de la colección o entra a cada sección para ver todas las cápsulas."
+            data-en="Watch some of the most sought-after innovations in the collection, or open each section to explore every video."
+          >
             Mira algunas de las innovaciones más buscadas de la colección o entra a cada sección para ver todas las cápsulas.
           </p>
         </div>
 
         <div class="rp-acc-theater">
-          <div class="rp-acctabs" role="tablist" aria-label="Videos destacados de Accesorios">
-            <button type="button" class="rp-acctab is-active" data-yt-id="Jv5rLapSqM8" data-yt-title="Conoce los nuevos Royal Prestige Mixing Bowls">
-              <span class="rp-acctab-num">01 • Almacenamiento</span>
+          <div
+            class="rp-acctabs"
+            role="tablist"
+            aria-label="Videos destacados de Accesorios"
+            data-aria-es="Videos destacados de Accesorios"
+            data-aria-en="Featured Accessories videos"
+          >
+            <button
+              type="button"
+              class="rp-acctab is-active"
+              data-yt-id="Jv5rLapSqM8"
+              data-yt-title="Conoce los nuevos Royal Prestige Mixing Bowls"
+              data-yt-title-es="Conoce los nuevos Royal Prestige Mixing Bowls"
+              data-yt-title-en="Meet the New Royal Prestige Mixing Bowls"
+            >
+              <span class="rp-acctab-num" data-es="01 • Almacenamiento" data-en="01 • Storage">01 • Almacenamiento</span>
               <span class="rp-acctab-title">Royal Prestige® Mixing Bowls</span>
             </button>
-            <button type="button" class="rp-acctab" data-yt-id="AYscfmVhG1s" data-yt-title="Royal Prestige Perfect Pop">
-              <span class="rp-acctab-num">02 • Cine en Casa</span>
+            <button
+              type="button"
+              class="rp-acctab"
+              data-yt-id="AYscfmVhG1s"
+              data-yt-title="Royal Prestige Perfect Pop"
+              data-yt-title-es="Royal Prestige Perfect Pop"
+              data-yt-title-en="Royal Prestige Perfect Pop"
+            >
+              <span class="rp-acctab-num" data-es="02 • Cine en Casa" data-en="02 • Movie Night">02 • Cine en Casa</span>
               <span class="rp-acctab-title">Royal Prestige® Perfect Pop</span>
             </button>
-            <button type="button" class="rp-acctab" data-yt-id="49jCCy9j2Rs" data-yt-title="Descubre el nuevo Royal Prestige Warmer Pro">
-              <span class="rp-acctab-num">03 • Calor Portátil</span>
+            <button
+              type="button"
+              class="rp-acctab"
+              data-yt-id="49jCCy9j2Rs"
+              data-yt-title="Descubre el nuevo Royal Prestige Warmer Pro"
+              data-yt-title-es="Descubre el nuevo Royal Prestige Warmer Pro"
+              data-yt-title-en="Discover the New Royal Prestige Warmer Pro"
+            >
+              <span class="rp-acctab-num" data-es="03 • Calor Portátil" data-en="03 • Portable Warmth">03 • Calor Portátil</span>
               <span class="rp-acctab-title">Royal Prestige® Warmer Pro</span>
             </button>
-            <button type="button" class="rp-acctab" data-yt-id="kue6JqBjfMA" data-yt-title="Máquina de Ensaladas Royal Prestige">
-              <span class="rp-acctab-num">04 • 5 Conos Inox</span>
-              <span class="rp-acctab-title">Máquina de Ensaladas Royal Prestige®</span>
+            <button
+              type="button"
+              class="rp-acctab"
+              data-yt-id="kue6JqBjfMA"
+              data-yt-title="Máquina de Ensaladas Royal Prestige"
+              data-yt-title-es="Máquina de Ensaladas Royal Prestige"
+              data-yt-title-en="Royal Prestige Salad Machine"
+            >
+              <span class="rp-acctab-num" data-es="04 • 5 Conos Inox" data-en="04 • 5 Stainless Cones">04 • 5 Conos Inox</span>
+              <span class="rp-acctab-title" data-es="Máquina de Ensaladas Royal Prestige®" data-en="Royal Prestige® Salad Machine">Máquina de Ensaladas Royal Prestige®</span>
             </button>
           </div>
 
@@ -1597,9 +1892,11 @@
               <iframe
                 src="https://www.youtube.com/embed/Jv5rLapSqM8"
                 title="Conoce los nuevos Royal Prestige Mixing Bowls"
+                data-title-es="Conoce los nuevos Royal Prestige Mixing Bowls"
+                data-title-en="Meet the New Royal Prestige Mixing Bowls"
                 loading="lazy"
-                allowfullscreen>
-              </iframe>
+                allowfullscreen
+              ></iframe>
             </div>
           </div>
         </div>
@@ -1609,12 +1906,25 @@
     <div class="rp-lux-divider" aria-hidden="true"></div>
 
     <!-- TABLA COMPARATIVA DE LAS 4 CATEGORÍAS -->
-    <section class="rp-acc-compare" aria-label="Comparativa de categorías de Accesorios">
+    <section
+      class="rp-acc-compare"
+      aria-label="Comparativa de categorías de Accesorios"
+      data-aria-es="Comparativa de categorías de Accesorios"
+      data-aria-en="Accessories Categories Comparison"
+    >
       <div class="rp-wrap">
         <div class="rp-section-head">
-          <div class="rp-eyebrow">✦ Panorama General</div>
-          <h2 class="rp-section-title">Compara las <em>4 Secciones</em></h2>
-          <p class="rp-section-sub">
+          <div class="rp-eyebrow" data-es="✦ Panorama General" data-en="✦ Full Overview">✦ Panorama General</div>
+          <h2
+            class="rp-section-title"
+            data-html-es="Compara las <em>4 Secciones</em>"
+            data-html-en="Compare the <em>4 Sections</em>"
+          >Compara las <em>4 Secciones</em></h2>
+          <p
+            class="rp-section-sub"
+            data-es="Ubica rápidamente dónde se encuentra cada accesorio complementario de Royal Prestige®."
+            data-en="Quickly find where every complementary Royal Prestige® accessory belongs."
+          >
             Ubica rápidamente dónde se encuentra cada accesorio complementario de Royal Prestige®.
           </p>
         </div>
@@ -1623,36 +1933,36 @@
           <table class="rp-table">
             <thead>
               <tr>
-                <th>Categoría</th>
-                <th>Contenido</th>
-                <th>Enfoque principal</th>
-                <th>Acceso</th>
+                <th data-es="Categoría" data-en="Category">Categoría</th>
+                <th data-es="Contenido" data-en="Contents">Contenido</th>
+                <th data-es="Enfoque principal" data-en="Primary Focus">Enfoque principal</th>
+                <th data-es="Acceso" data-en="Access">Acceso</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td><div class="rp-row-name"><span>Almacenamiento</span><span class="rp-row-badge">3 Grupos</span></div></td>
-                <td>Mixing Bowls (5.5 qt + 6 cuchillas) y Recipientes de 6 y 8 pzas</td>
-                <td>Mezclar, rallar, refrigerar, congelar y organizar</td>
-                <td><button type="button" class="rp-table-btn" data-go-view="almacenamiento" data-go-title="Almacenamiento">Abrir sección →</button></td>
+                <td><div class="rp-row-name"><span data-es="Almacenamiento" data-en="Storage">Almacenamiento</span><span class="rp-row-badge" data-es="3 Grupos" data-en="3 Groups">3 Grupos</span></div></td>
+                <td data-es="Mixing Bowls (5.5 qt + 6 cuchillas) y Recipientes de 6 y 8 pzas" data-en="Mixing Bowls (5.5 qt + 6 blades) &amp; 6- and 8-pc Container Sets">Mixing Bowls (5.5 qt + 6 cuchillas) y Recipientes de 6 y 8 pzas</td>
+                <td data-es="Mezclar, rallar, refrigerar, congelar y organizar" data-en="Mix, grate, refrigerate, freeze &amp; organize">Mezclar, rallar, refrigerar, congelar y organizar</td>
+                <td><button type="button" class="rp-table-btn" data-go-view="almacenamiento" data-go-title="Almacenamiento" data-go-title-es="Almacenamiento" data-go-title-en="Storage" data-es="Abrir sección →" data-en="Open section →">Abrir sección →</button></td>
               </tr>
               <tr>
-                <td><div class="rp-row-name"><span>Juegos para Servir</span><span class="rp-row-badge">6 Grupos</span></div></td>
-                <td>Hornear 7 pzas, Utensilios 6 pzas, Deluxe, Complementario, Copas y Azucarera</td>
-                <td>Hornear, cocinar y presentar con elegancia en mesa</td>
-                <td><button type="button" class="rp-table-btn" data-go-view="servir" data-go-title="Juegos para Servir">Abrir sección →</button></td>
+                <td><div class="rp-row-name"><span data-es="Juegos para Servir" data-en="Serving Sets">Juegos para Servir</span><span class="rp-row-badge" data-es="6 Grupos" data-en="6 Groups">6 Grupos</span></div></td>
+                <td data-es="Hornear 7 pzas, Utensilios 6 pzas, Deluxe, Complementario, Copas y Azucarera" data-en="7-Pc Bakeware, 6-Pc Utensils, Deluxe, Complementary, Ice Cream Cups &amp; Creamer Set">Hornear 7 pzas, Utensilios 6 pzas, Deluxe, Complementario, Copas y Azucarera</td>
+                <td data-es="Hornear, cocinar y presentar con elegancia en mesa" data-en="Bake, cook &amp; serve with elegance at the table">Hornear, cocinar y presentar con elegancia en mesa</td>
+                <td><button type="button" class="rp-table-btn" data-go-view="servir" data-go-title="Juegos para Servir" data-go-title-es="Juegos para Servir" data-go-title-en="Serving Sets" data-es="Abrir sección →" data-en="Open section →">Abrir sección →</button></td>
               </tr>
               <tr>
-                <td><div class="rp-row-name"><span>Misceláneo</span><span class="rp-row-badge">9 Grupos</span></div></td>
-                <td>Perfect Pop, Warmer Pro, Smart Temp, Precision, Base, Baño María, Colador, Bambú y Ensaladas</td>
-                <td>Control térmico, cortes gourmet y apoyo diario</td>
-                <td><button type="button" class="rp-table-btn" data-go-view="miscelaneo" data-go-title="Misceláneo">Abrir sección →</button></td>
+                <td><div class="rp-row-name"><span data-es="Misceláneo" data-en="Miscellaneous">Misceláneo</span><span class="rp-row-badge" data-es="9 Grupos" data-en="9 Groups">9 Grupos</span></div></td>
+                <td data-es="Perfect Pop, Warmer Pro, Smart Temp, Precision, Base, Baño María, Colador, Bambú y Ensaladas" data-en="Perfect Pop, Warmer Pro, Smart Temp, Precision Tools, Trivet, Double Boiler, Colander, Bamboo &amp; Salad Machine">Perfect Pop, Warmer Pro, Smart Temp, Precision, Base, Baño María, Colador, Bambú y Ensaladas</td>
+                <td data-es="Control térmico, cortes gourmet y apoyo diario" data-en="Thermal control, gourmet cuts &amp; everyday support">Control térmico, cortes gourmet y apoyo diario</td>
+                <td><button type="button" class="rp-table-btn" data-go-view="miscelaneo" data-go-title="Misceláneo" data-go-title-es="Misceláneo" data-go-title-en="Miscellaneous" data-es="Abrir sección →" data-en="Open section →">Abrir sección →</button></td>
               </tr>
               <tr>
-                <td><div class="rp-row-name"><span>Café, Té y Chocolate</span><span class="rp-row-badge">5 Grupos</span></div></td>
-                <td>Barista, BaristArt Kit, Chocolatera, Royal Espresso y ExperTea</td>
-                <td>Preparación y arte en bebidas calientes</td>
-                <td><a class="rp-table-btn" href="/cafe_te_chocolate">Ir a boutique ↗</a></td>
+                <td><div class="rp-row-name"><span data-es="Café, Té y Chocolate" data-en="Coffee, Tea &amp; Hot Chocolate">Café, Té y Chocolate</span><span class="rp-row-badge" data-es="5 Grupos" data-en="5 Groups">5 Grupos</span></div></td>
+                <td data-es="Barista, BaristArt Kit, Chocolatera, Royal Espresso y ExperTea" data-en="Barista, BaristArt Kit, Chocolatera, Royal Espresso &amp; ExperTea">Barista, BaristArt Kit, Chocolatera, Royal Espresso y ExperTea</td>
+                <td data-es="Preparación y arte en bebidas calientes" data-en="Brewing and artistry in hot beverages">Preparación y arte en bebidas calientes</td>
+                <td><a class="rp-table-btn" href="/cafe_te_chocolate" data-es="Ir a boutique ↗" data-en="Visit boutique ↗">Ir a boutique ↗</a></td>
               </tr>
             </tbody>
           </table>
@@ -1661,23 +1971,69 @@
     </section>
 
     <!-- CATÁLOGOS Y CIERRE -->
-    <section class="rp-closing-band" aria-label="Catálogos y asesoría de Accesorios">
+    <section
+      class="rp-closing-band"
+      aria-label="Catálogos y asesoría de Accesorios"
+      data-aria-es="Catálogos y asesoría de Accesorios"
+      data-aria-en="Accessories catalogs and consultation"
+    >
       <div class="rp-companion-bar">
-        <span class="rp-companion-label">✦ Catálogos Digitales Disponibles</span>
+        <span class="rp-companion-label" data-es="✦ Catálogos Digitales Disponibles" data-en="✦ Available Digital Catalogs">✦ Catálogos Digitales Disponibles</span>
         <div class="rp-companion-links">
-          <a class="rp-companion-pill" href="https://online.flippingbook.com/view/583852121/" target="_blank" rel="noopener noreferrer">Catálogo General Nobel ↗</a>
-          <a class="rp-companion-pill" href="catalogos/rp_catalogo_warmer_pro.pdf" target="_blank" rel="noopener noreferrer">Catálogo Warmer Pro (PDF) ↗</a>
-          <a class="rp-companion-pill" href="catalogos/rp_catalogo_maquina_ensalada.pdf" target="_blank" rel="noopener noreferrer">Catálogo Máquina de Ensaladas (PDF) ↗</a>
+          <a
+            class="rp-companion-pill"
+            href="https://online.flippingbook.com/view/583852121/"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-es="Catálogo General Nobel ↗"
+            data-en="General Novel Catalog ↗"
+          >Catálogo General Nobel ↗</a>
+          <a
+            class="rp-companion-pill"
+            href="catalogos/rp_catalogo_warmer_pro.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-es="Catálogo Warmer Pro (PDF) ↗"
+            data-en="Warmer Pro Catalog (PDF) ↗"
+          >Catálogo Warmer Pro (PDF) ↗</a>
+          <a
+            class="rp-companion-pill"
+            href="catalogos/rp_catalogo_maquina_ensalada.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-es="Catálogo Máquina de Ensaladas (PDF) ↗"
+            data-en="Salad Machine Catalog (PDF) ↗"
+          >Catálogo Máquina de Ensaladas (PDF) ↗</a>
         </div>
       </div>
 
       <div class="rp-final-box">
-        <div class="rp-final-seal"><img src="rc_images/rp_sello.png" alt="Sello Oficial RP Miracle"></div>
-        <h3>Encuentra los <em>accesorios ideales</em> para tu cocina</h3>
-        <p>Escríbenos y te ayudamos a elegir los complementos que mejor se adaptan a tus sistemas Royal Prestige®.</p>
+        <div class="rp-final-seal">
+          <img
+            src="rc_images/rp_sello.png"
+            alt="Sello Oficial RP Miracle"
+            data-alt-es="Sello Oficial RP Miracle"
+            data-alt-en="RP Miracle Official Seal"
+          >
+        </div>
+        <h3
+          data-html-es="Encuentra los <em>accesorios ideales</em> para tu cocina"
+          data-html-en="Find the <em>ideal accessories</em> for your kitchen"
+        >Encuentra los <em>accesorios ideales</em> para tu cocina</h3>
+        <p
+          data-es="Escríbenos y te ayudamos a elegir los complementos que mejor se adaptan a tus sistemas Royal Prestige®."
+          data-en="Message us and we will help you choose the companions that best complement your Royal Prestige® systems."
+        >Escríbenos y te ayudamos a elegir los complementos que mejor se adaptan a tus sistemas Royal Prestige®.</p>
         <div class="rp-final-actions">
-          <a class="rp-btn-lux-gold" href="/contacto"><span>Solicitar Información</span><span aria-hidden="true">→</span></a>
-          <a class="rp-btn-lux-outline" href="https://wa.me/18183078642?text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20la%20l%C3%ADnea%20de%20Accesorios%20de%20RP%20Miracle" target="_blank" rel="noopener noreferrer"><span>Hablar por WhatsApp</span></a>
+          <a class="rp-btn-lux-gold" href="/contacto"><span data-es="Solicitar Información" data-en="Request Information">Solicitar Información</span><span aria-hidden="true">→</span></a>
+          <a
+            class="rp-btn-lux-outline"
+            href="https://wa.me/18183078642?text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20la%20l%C3%ADnea%20de%20Accesorios%20de%20RP%20Miracle"
+            data-href-es="https://wa.me/18183078642?text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20la%20l%C3%ADnea%20de%20Accesorios%20de%20RP%20Miracle"
+            data-href-en="https://wa.me/18183078642?text=Hello,%20I%20would%20like%20information%20about%20the%20RP%20Miracle%20Accessories%20line"
+            target="_blank"
+            rel="noopener noreferrer"
+          ><span data-es="Hablar por WhatsApp" data-en="Chat on WhatsApp">Hablar por WhatsApp</span></a>
         </div>
       </div>
     </section>
@@ -1689,11 +2045,26 @@
        ========================================================= -->
   <div class="rp-acc-view" data-view="almacenamiento">
 
-    <section class="rp-pdp-hero-band" aria-label="Categoría Almacenamiento Royal Prestige">
+    <section
+      class="rp-pdp-hero-band"
+      aria-label="Categoría Almacenamiento Royal Prestige"
+      data-aria-es="Categoría Almacenamiento Royal Prestige"
+      data-aria-en="Royal Prestige Storage Category"
+    >
       <div class="rp-wrap">
         <div class="rp-back-strip">
-          <button type="button" class="rp-back-btn" data-go-view="coleccion">← Volver a Vista General de Accesorios</button>
-          <span class="rp-step-indicator">Sección 01 de 04 • Almacenamiento</span>
+          <button
+            type="button"
+            class="rp-back-btn"
+            data-go-view="coleccion"
+            data-es="← Volver a Vista General de Accesorios"
+            data-en="← Back to Accessories Overview"
+          >← Volver a Vista General de Accesorios</button>
+          <span
+            class="rp-step-indicator"
+            data-es="Sección 01 de 04 • Almacenamiento"
+            data-en="Section 01 of 04 • Storage"
+          >Sección 01 de 04 • Almacenamiento</span>
         </div>
 
         <div class="rp-pdp-hero">
@@ -1701,33 +2072,70 @@
             <img
               src="rc_images/almacenamiento.png"
               onerror="if(!this.dataset.try1){this.dataset.try1='1';this.src='rc_images/almacenamiento.jpg';}else if(!this.dataset.try2){this.dataset.try2='1';this.src='rc_images/almacenamiento.jpeg';}"
-              alt="Línea de Almacenamiento Royal Prestige">
+              alt="Línea de Almacenamiento Royal Prestige"
+              data-alt-es="Línea de Almacenamiento Royal Prestige"
+              data-alt-en="Royal Prestige Storage Line"
+            >
           </div>
 
           <div class="rp-pdp-copy">
-            <div class="rp-eyebrow">✦ Preparación y Conservación • 3 Grupos</div>
-            <h2>Línea de <em>Almacenamiento</em></h2>
-            <p class="rp-hero-tagline">
+            <div
+              class="rp-eyebrow"
+              data-es="✦ Preparación y Conservación • 3 Grupos"
+              data-en="✦ Prep &amp; Preservation • 3 Groups"
+            >✦ Preparación y Conservación • 3 Grupos</div>
+            <h2
+              data-html-es="Línea de <em>Almacenamiento</em>"
+              data-html-en="<em>Storage</em> Line"
+            >Línea de <em>Almacenamiento</em></h2>
+            <p
+              class="rp-hero-tagline"
+              data-es="Mezcla, ralla, prepara, refrigera y organiza tus alimentos con máxima practicidad."
+              data-en="Mix, grate, prep, refrigerate, and organize your food with maximum convenience."
+            >
               Mezcla, ralla, prepara, refrigera y organiza tus alimentos con máxima practicidad.
             </p>
-            <p class="rp-hero-lead">
+            <p
+              class="rp-hero-lead"
+              data-html-es="Esta selección reúne los versátiles <strong>Royal Prestige® Mixing Bowls</strong> (con tazón rallador de 5.5 qt y 6 cuchillas intercambiables) junto con los juegos de <strong>6 y 8 recipientes</strong> creados para conservar frescura y orden diario en tu cocina."
+              data-html-en="This selection brings together the versatile <strong>Royal Prestige® Mixing Bowls</strong> (including a 5.5-qt grater bowl with 6 interchangeable blades) alongside the <strong>6- and 8-piece container sets</strong> built to preserve freshness and everyday order in your kitchen."
+            >
               Esta selección reúne los versátiles <strong>Royal Prestige® Mixing Bowls</strong> (con tazón rallador de 5.5 qt y 6 cuchillas intercambiables) junto con los juegos de <strong>6 y 8 recipientes</strong> creados para conservar frescura y orden diario en tu cocina.
             </p>
 
             <div class="rp-meta-row">
-              <span class="rp-chip">Incluye: <strong>3 grupos de productos</strong></span>
-              <span class="rp-chip">Destacado: <strong>Grater Bowl 5.5 QT + 6 cuchillas</strong></span>
-              <span class="rp-chip">Recipientes: <strong>Juegos de 6 y 8 piezas</strong></span>
+              <span
+                class="rp-chip"
+                data-html-es="Incluye: <strong>3 grupos de productos</strong>"
+                data-html-en="Includes: <strong>3 product groups</strong>"
+              >Incluye: <strong>3 grupos de productos</strong></span>
+              <span
+                class="rp-chip"
+                data-html-es="Destacado: <strong>Grater Bowl 5.5 QT + 6 cuchillas</strong>"
+                data-html-en="Featured: <strong>5.5 QT Grater Bowl + 6 blades</strong>"
+              >Destacado: <strong>Grater Bowl 5.5 QT + 6 cuchillas</strong></span>
+              <span
+                class="rp-chip"
+                data-html-es="Recipientes: <strong>Juegos de 6 y 8 piezas</strong>"
+                data-html-en="Containers: <strong>6- &amp; 8-piece sets</strong>"
+              >Recipientes: <strong>Juegos de 6 y 8 piezas</strong></span>
             </div>
 
             <div class="rp-hero-actions">
-              <a class="rp-btn-lux-gold" href="/contacto"><span>Solicitar Información</span><span aria-hidden="true">→</span></a>
-              <a class="rp-btn-lux-outline" href="https://wa.me/18183078642?text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20Almacenamiento%20y%20Mixing%20Bowls%20de%20RP%20Miracle" target="_blank" rel="noopener noreferrer"><span>Consultar por WhatsApp</span></a>
+              <a class="rp-btn-lux-gold" href="/contacto"><span data-es="Solicitar Información" data-en="Request Information">Solicitar Información</span><span aria-hidden="true">→</span></a>
+              <a
+                class="rp-btn-lux-outline"
+                href="https://wa.me/18183078642?text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20Almacenamiento%20y%20Mixing%20Bowls%20de%20RP%20Miracle"
+                data-href-es="https://wa.me/18183078642?text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20Almacenamiento%20y%20Mixing%20Bowls%20de%20RP%20Miracle"
+                data-href-en="https://wa.me/18183078642?text=Hello,%20I%20would%20like%20information%20about%20RP%20Miracle%20Storage%20and%20Mixing%20Bowls"
+                target="_blank"
+                rel="noopener noreferrer"
+              ><span data-es="Consultar por WhatsApp" data-en="Ask on WhatsApp">Consultar por WhatsApp</span></a>
             </div>
 
             <div class="rp-doc-links">
               <a class="rp-brochure-link" href="https://online.flippingbook.com/view/583852121/" target="_blank" rel="noopener noreferrer">
-                <span>✦ Ver Catálogo Digital Nobel</span><span aria-hidden="true">↗</span>
+                <span data-es="✦ Ver Catálogo Digital Nobel" data-en="✦ View Digital Novel Catalog">✦ Ver Catálogo Digital Nobel</span><span aria-hidden="true">↗</span>
               </a>
             </div>
           </div>
@@ -1738,12 +2146,25 @@
     <div class="rp-lux-divider" aria-hidden="true"></div>
 
     <!-- LOS 3 PRODUCTOS DE ALMACENAMIENTO -->
-    <section class="rp-acc-models" aria-label="Productos de Almacenamiento">
+    <section
+      class="rp-acc-models"
+      aria-label="Productos de Almacenamiento"
+      data-aria-es="Productos de Almacenamiento"
+      data-aria-en="Storage Products"
+    >
       <div class="rp-wrap">
         <div class="rp-section-head">
-          <div class="rp-eyebrow">✦ Catálogo de Almacenamiento</div>
-          <h2 class="rp-section-title">Los 3 Conjuntos de <em>la Categoría</em></h2>
-          <p class="rp-section-sub">
+          <div class="rp-eyebrow" data-es="✦ Catálogo de Almacenamiento" data-en="✦ Storage Catalog">✦ Catálogo de Almacenamiento</div>
+          <h2
+            class="rp-section-title"
+            data-html-es="Los 3 Conjuntos de <em>la Categoría</em>"
+            data-html-en="The 3 Sets in <em>This Category</em>"
+          >Los 3 Conjuntos de <em>la Categoría</em></h2>
+          <p
+            class="rp-section-sub"
+            data-es="Desde rallado directo en tazón de acero inoxidable hasta conservación versátil en refrigerador o congelador."
+            data-en="From grating directly into a stainless steel bowl to versatile refrigerator and freezer storage."
+          >
             Desde rallado directo en tazón de acero inoxidable hasta conservación versátil en refrigerador o congelador.
           </p>
         </div>
@@ -1753,18 +2174,35 @@
           <!-- 1. MIXING BOWLS -->
           <article class="rp-card">
             <div class="rp-card-media">
-              <span class="rp-card-pill rp-card-pill--gold">5.5 QT + 6 Cuchillas</span>
+              <span
+                class="rp-card-pill rp-card-pill--gold"
+                data-es="5.5 QT + 6 Cuchillas"
+                data-en="5.5 QT + 6 Blades"
+              >5.5 QT + 6 Cuchillas</span>
               <img
                 src="rc_images/mixing_bowl.png"
                 onerror="if(!this.dataset.try1){this.dataset.try1='1';this.src='rc_images/mixing_bowl.jpg';}else if(!this.dataset.try2){this.dataset.try2='1';this.src='rc_images/mixing_bowl.jpeg';}"
                 alt="Royal Prestige Mixing Bowls"
-                loading="lazy">
+                loading="lazy"
+              >
             </div>
             <div class="rp-card-body">
-              <span class="rp-card-sku">PRODUCTO 01 • ACERO INOXIDABLE</span>
+              <span
+                class="rp-card-sku"
+                data-es="PRODUCTO 01 • ACERO INOXIDABLE"
+                data-en="PRODUCT 01 • STAINLESS STEEL"
+              >PRODUCTO 01 • ACERO INOXIDABLE</span>
               <h3>Royal Prestige® Mixing Bowls</h3>
-              <p class="rp-card-tagline">Cocina, mezcla, ralla y almacena comidas fácilmente.</p>
-              <p class="rp-card-desc">
+              <p
+                class="rp-card-tagline"
+                data-es="Cocina, mezcla, ralla y almacena comidas fácilmente."
+                data-en="Prep, mix, grate, and store meals effortlessly."
+              >Cocina, mezcla, ralla y almacena comidas fácilmente.</p>
+              <p
+                class="rp-card-desc"
+                data-html-es="Incluye tazones con base antideslizante y el <strong>5.5 QT Grater Mixing Bowl</strong> para rallar, cortar y rebanar directo en el bowl con 6 cuchillas intercambiables:"
+                data-html-en="Includes non-slip base bowls plus the <strong>5.5 QT Grater Mixing Bowl</strong> to grate, chop, and slice straight into the bowl with 6 interchangeable blades:"
+              >
                 Incluye tazones con base antideslizante y el <strong>5.5 QT Grater Mixing Bowl</strong> para rallar, cortar y rebanar directo en el bowl con 6 cuchillas intercambiables:
               </p>
               <ul class="rp-card-list">
@@ -1779,24 +2217,43 @@
           <!-- 2. RECIPIENTES 6 PIEZAS -->
           <article class="rp-card">
             <div class="rp-card-media">
-              <span class="rp-card-pill">Set Esencial • 6 Piezas</span>
+              <span
+                class="rp-card-pill"
+                data-es="Set Esencial • 6 Piezas"
+                data-en="Essential Set • 6 Pieces"
+              >Set Esencial • 6 Piezas</span>
               <img
                 src="rc_images/recipientes_6.png"
                 onerror="if(!this.dataset.try1){this.dataset.try1='1';this.src='rc_images/recipientes_6.jpg';}else if(!this.dataset.try2){this.dataset.try2='1';this.src='rc_images/recipientes_6.jpeg';}"
                 alt="Juego de 6 Recipientes para Almacenar Alimentos"
-                loading="lazy">
+                data-alt-es="Juego de 6 Recipientes para Almacenar Alimentos"
+                data-alt-en="6-Piece Food Storage Container Set"
+                loading="lazy"
+              >
             </div>
             <div class="rp-card-body">
-              <span class="rp-card-sku">PRODUCTO 02 • CONSERVACIÓN DIARIA</span>
-              <h3>Juego de 6 Recipientes</h3>
-              <p class="rp-card-tagline">Protege tus alimentos en tamaños prácticos y versátiles.</p>
-              <p class="rp-card-desc">
+              <span
+                class="rp-card-sku"
+                data-es="PRODUCTO 02 • CONSERVACIÓN DIARIA"
+                data-en="PRODUCT 02 • EVERYDAY STORAGE"
+              >PRODUCTO 02 • CONSERVACIÓN DIARIA</span>
+              <h3 data-es="Juego de 6 Recipientes" data-en="6-Piece Container Set">Juego de 6 Recipientes</h3>
+              <p
+                class="rp-card-tagline"
+                data-es="Protege tus alimentos en tamaños prácticos y versátiles."
+                data-en="Keep your food fresh in practical, versatile sizes."
+              >Protege tus alimentos en tamaños prácticos y versátiles.</p>
+              <p
+                class="rp-card-desc"
+                data-es="Diseñados para preparar, transportar, guardar, refrigerar, congelar y servir alimentos manteniendo el orden diario en tu cocina."
+                data-en="Designed to prep, transport, store, refrigerate, freeze, and serve food while keeping your kitchen organized every day."
+              >
                 Diseñados para preparar, transportar, guardar, refrigerar, congelar y servir alimentos manteniendo el orden diario en tu cocina.
               </p>
               <ul class="rp-card-list">
-                <li>Diferentes capacidades esenciales</li>
-                <li>Aptos para refrigerar y congelar</li>
-                <li>Prácticos para transportar y servir</li>
+                <li data-es="Diferentes capacidades esenciales" data-en="Assorted essential capacities">Diferentes capacidades esenciales</li>
+                <li data-es="Aptos para refrigerar y congelar" data-en="Refrigerator and freezer safe">Aptos para refrigerar y congelar</li>
+                <li data-es="Prácticos para transportar y servir" data-en="Convenient for taking on the go &amp; serving">Prácticos para transportar y servir</li>
               </ul>
             </div>
           </article>
@@ -1804,24 +2261,43 @@
           <!-- 3. RECIPIENTES 8 PIEZAS -->
           <article class="rp-card">
             <div class="rp-card-media">
-              <span class="rp-card-pill">Mayor Capacidad • 8 Piezas</span>
+              <span
+                class="rp-card-pill"
+                data-es="Mayor Capacidad • 8 Piezas"
+                data-en="Expanded Capacity • 8 Pieces"
+              >Mayor Capacidad • 8 Piezas</span>
               <img
                 src="rc_images/recipientes_8.png"
                 onerror="if(!this.dataset.try1){this.dataset.try1='1';this.src='rc_images/recipientes_8.jpg';}else if(!this.dataset.try2){this.dataset.try2='1';this.src='rc_images/recipientes_8.jpeg';}"
                 alt="Juego de 8 Recipientes para Almacenar Alimentos"
-                loading="lazy">
+                data-alt-es="Juego de 8 Recipientes para Almacenar Alimentos"
+                data-alt-en="8-Piece Food Storage Container Set"
+                loading="lazy"
+              >
             </div>
             <div class="rp-card-body">
-              <span class="rp-card-sku">PRODUCTO 03 • ORGANIZACIÓN FAMILIAR</span>
-              <h3>Juego de 8 Recipientes</h3>
-              <p class="rp-card-tagline">Conjunto ampliado para organizar toda tu semana.</p>
-              <p class="rp-card-desc">
+              <span
+                class="rp-card-sku"
+                data-es="PRODUCTO 03 • ORGANIZACIÓN FAMILIAR"
+                data-en="PRODUCT 03 • FAMILY ORGANIZATION"
+              >PRODUCTO 03 • ORGANIZACIÓN FAMILIAR</span>
+              <h3 data-es="Juego de 8 Recipientes" data-en="8-Piece Container Set">Juego de 8 Recipientes</h3>
+              <p
+                class="rp-card-tagline"
+                data-es="Conjunto ampliado para organizar toda tu semana."
+                data-en="Expanded set to organize your entire week."
+              >Conjunto ampliado para organizar toda tu semana.</p>
+              <p
+                class="rp-card-desc"
+                data-es="Amplía tu capacidad de almacenamiento con una combinación de formatos cuadrados y rectangulares para preparar, guardar, refrigerar, congelar y servir."
+                data-en="Expand your storage capacity with a combination of square and rectangular containers to prep, store, refrigerate, freeze, and serve."
+              >
                 Amplía tu capacidad de almacenamiento con una combinación de formatos cuadrados y rectangulares para preparar, guardar, refrigerar, congelar y servir.
               </p>
               <ul class="rp-card-list">
-                <li>Variedad amplia de tamaños apilables</li>
-                <li>Conservación ordenada en alacena o frío</li>
-                <li>Complemento ideal de la línea</li>
+                <li data-es="Variedad amplia de tamaños apilables" data-en="Wide variety of stackable sizes">Variedad amplia de tamaños apilables</li>
+                <li data-es="Conservación ordenada en alacena o frío" data-en="Tidy pantry, fridge, or freezer storage">Conservación ordenada en alacena o frío</li>
+                <li data-es="Complemento ideal de la línea" data-en="Ideal companion to the storage line">Complemento ideal de la línea</li>
               </ul>
             </div>
           </article>
@@ -1833,30 +2309,55 @@
     <div class="rp-lux-divider" aria-hidden="true"></div>
 
     <!-- BENEFICIOS ALMACENAMIENTO -->
-    <section class="rp-love-band" aria-label="Beneficios de Almacenamiento">
+    <section
+      class="rp-love-band"
+      aria-label="Beneficios de Almacenamiento"
+      data-aria-es="Beneficios de Almacenamiento"
+      data-aria-en="Storage Benefits"
+    >
       <div class="rp-wrap">
         <div class="rp-section-head">
-          <div class="rp-eyebrow">✦ Ventajas Clave</div>
-          <h2 class="rp-section-title">Por qué elegir <em>Almacenamiento</em></h2>
-          <p class="rp-section-sub">Orden y eficiencia desde el corte previo hasta la conservación final.</p>
+          <div class="rp-eyebrow" data-es="✦ Ventajas Clave" data-en="✦ Key Advantages">✦ Ventajas Clave</div>
+          <h2
+            class="rp-section-title"
+            data-html-es="Por qué elegir <em>Almacenamiento</em>"
+            data-html-en="Why choose <em>Storage</em>"
+          >Por qué elegir <em>Almacenamiento</em></h2>
+          <p
+            class="rp-section-sub"
+            data-es="Orden y eficiencia desde el corte previo hasta la conservación final."
+            data-en="Order and efficiency from initial food prep to final preservation."
+          >Orden y eficiencia desde el corte previo hasta la conservación final.</p>
         </div>
 
         <div class="rp-love-grid">
           <article class="rp-love-card">
-            <h3>Preparación más Práctica</h3>
-            <p>Ralla, rebana o espiraliza directamente dentro del tazón de 5.5 qt manteniendo tu encimera limpia y ordenada.</p>
+            <h3 data-es="Preparación más Práctica" data-en="Streamlined Meal Prep">Preparación más Práctica</h3>
+            <p
+              data-es="Ralla, rebana o espiraliza directamente dentro del tazón de 5.5 qt manteniendo tu encimera limpia y ordenada."
+              data-en="Grate, slice, or spiralize directly into the 5.5-qt bowl while keeping your countertop clean and tidy."
+            >Ralla, rebana o espiraliza directamente dentro del tazón de 5.5 qt manteniendo tu encimera limpia y ordenada.</p>
           </article>
           <article class="rp-love-card">
-            <h3>Conservación Organizada</h3>
-            <p>Los juegos de 6 y 8 recipientes se apilan con facilidad optimizando el espacio en refrigerador, congelador y alacena.</p>
+            <h3 data-es="Conservación Organizada" data-en="Organized Preservation">Conservación Organizada</h3>
+            <p
+              data-es="Los juegos de 6 y 8 recipientes se apilan con facilidad optimizando el espacio en refrigerador, congelador y alacena."
+              data-en="The 6- and 8-piece container sets stack effortlessly, maximizing space in your fridge, freezer, and pantry."
+            >Los juegos de 6 y 8 recipientes se apilan con facilidad optimizando el espacio en refrigerador, congelador y alacena.</p>
           </article>
           <article class="rp-love-card">
-            <h3>Versatilidad en Cada Etapa</h3>
-            <p>Abarca desde el marinado y mezcla de ingredientes hasta el transporte seguro de comidas ya elaboradas.</p>
+            <h3 data-es="Versatilidad en Cada Etapa" data-en="Versatility at Every Step">Versatilidad en Cada Etapa</h3>
+            <p
+              data-es="Abarca desde el marinado y mezcla de ingredientes hasta el transporte seguro de comidas ya elaboradas."
+              data-en="Covers everything from marinating and mixing ingredients to safely transporting prepared meals."
+            >Abarca desde el marinado y mezcla de ingredientes hasta el transporte seguro de comidas ya elaboradas.</p>
           </article>
           <article class="rp-love-card">
-            <h3>Durabilidad y Diseño</h3>
-            <p>Acero inoxidable con bases antideslizantes en los tazones y cuerpos translúcidos de fácil identificación en los recipientes.</p>
+            <h3 data-es="Durabilidad y Diseño" data-en="Durability &amp; Design">Durabilidad y Diseño</h3>
+            <p
+              data-es="Acero inoxidable con bases antideslizantes en los tazones y cuerpos translúcidos de fácil identificación en los recipientes."
+              data-en="Stainless steel bowls with non-slip bases paired with easy-view translucent storage containers."
+            >Acero inoxidable con bases antideslizantes en los tazones y cuerpos translúcidos de fácil identificación en los recipientes.</p>
           </article>
         </div>
       </div>
@@ -1865,23 +2366,56 @@
     <div class="rp-lux-divider" aria-hidden="true"></div>
 
     <!-- TEATRO DE 2 VIDEOS DE MIXING BOWLS -->
-    <section class="rp-cinema-band" aria-label="Videos de Royal Prestige Mixing Bowls">
+    <section
+      class="rp-cinema-band"
+      aria-label="Videos de Royal Prestige Mixing Bowls"
+      data-aria-es="Videos de Royal Prestige Mixing Bowls"
+      data-aria-en="Royal Prestige Mixing Bowls videos"
+    >
       <div class="rp-wrap">
         <div class="rp-section-head">
-          <div class="rp-eyebrow">✦ Demostraciones en Video</div>
-          <h2 class="rp-section-title">Descubre los <em>Mixing Bowls</em></h2>
-          <p class="rp-section-sub">Conoce su presentación oficial y los consejos prácticos junto al Chef Omar.</p>
+          <div class="rp-eyebrow" data-es="✦ Demostraciones en Video" data-en="✦ Video Demonstrations">✦ Demostraciones en Video</div>
+          <h2
+            class="rp-section-title"
+            data-html-es="Descubre los <em>Mixing Bowls</em>"
+            data-html-en="Discover the <em>Mixing Bowls</em>"
+          >Descubre los <em>Mixing Bowls</em></h2>
+          <p
+            class="rp-section-sub"
+            data-es="Conoce su presentación oficial y los consejos prácticos junto al Chef Omar."
+            data-en="Watch their official showcase and practical prep tips with Chef Omar."
+          >Conoce su presentación oficial y los consejos prácticos junto al Chef Omar.</p>
         </div>
 
         <div class="rp-acc-theater">
-          <div class="rp-acctabs" role="tablist" aria-label="Videos de Mixing Bowls">
-            <button type="button" class="rp-acctab is-active" data-yt-id="Jv5rLapSqM8" data-yt-title="Conoce los nuevos Royal Prestige Mixing Bowls">
-              <span class="rp-acctab-num">01 • Presentación Oficial</span>
-              <span class="rp-acctab-title">Conoce los nuevos Royal Prestige® Mixing Bowls</span>
+          <div
+            class="rp-acctabs"
+            role="tablist"
+            aria-label="Videos de Mixing Bowls"
+            data-aria-es="Videos de Mixing Bowls"
+            data-aria-en="Mixing Bowls videos"
+          >
+            <button
+              type="button"
+              class="rp-acctab is-active"
+              data-yt-id="Jv5rLapSqM8"
+              data-yt-title="Conoce los nuevos Royal Prestige Mixing Bowls"
+              data-yt-title-es="Conoce los nuevos Royal Prestige Mixing Bowls"
+              data-yt-title-en="Meet the New Royal Prestige Mixing Bowls"
+            >
+              <span class="rp-acctab-num" data-es="01 • Presentación Oficial" data-en="01 • Official Showcase">01 • Presentación Oficial</span>
+              <span class="rp-acctab-title" data-es="Conoce los nuevos Royal Prestige® Mixing Bowls" data-en="Meet the New Royal Prestige® Mixing Bowls">Conoce los nuevos Royal Prestige® Mixing Bowls</span>
             </button>
-            <button type="button" class="rp-acctab" data-yt-id="LggddajOKlA" data-yt-title="Chef Omar te enseña sobre los nuevos Royal Prestige Mixing Bowls">
-              <span class="rp-acctab-num">02 • Con el Chef Omar</span>
-              <span class="rp-acctab-title">Funciones y cuchillas de los Mixing Bowls</span>
+            <button
+              type="button"
+              class="rp-acctab"
+              data-yt-id="LggddajOKlA"
+              data-yt-title="Chef Omar te enseña sobre los nuevos Royal Prestige Mixing Bowls"
+              data-yt-title-es="Chef Omar te enseña sobre los nuevos Royal Prestige Mixing Bowls"
+              data-yt-title-en="Chef Omar Demonstrates the New Royal Prestige Mixing Bowls"
+            >
+              <span class="rp-acctab-num" data-es="02 • Con el Chef Omar" data-en="02 • With Chef Omar">02 • Con el Chef Omar</span>
+              <span class="rp-acctab-title" data-es="Funciones y cuchillas de los Mixing Bowls" data-en="Mixing Bowls Functions &amp; Blades">Funciones y cuchillas de los Mixing Bowls</span>
             </button>
           </div>
 
@@ -1890,33 +2424,83 @@
               <iframe
                 src="https://www.youtube.com/embed/Jv5rLapSqM8"
                 title="Conoce los nuevos Royal Prestige Mixing Bowls"
+                data-title-es="Conoce los nuevos Royal Prestige Mixing Bowls"
+                data-title-en="Meet the New Royal Prestige Mixing Bowls"
                 loading="lazy"
-                allowfullscreen>
-              </iframe>
+                allowfullscreen
+              ></iframe>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="rp-closing-band" aria-label="Navegación y cierre Almacenamiento">
+    <section
+      class="rp-closing-band"
+      aria-label="Navegación y cierre Almacenamiento"
+      data-aria-es="Navegación y cierre Almacenamiento"
+      data-aria-en="Storage navigation and contact"
+    >
       <div class="rp-companion-bar">
-        <span class="rp-companion-label">✦ Continúa Explorando Accesorios</span>
+        <span class="rp-companion-label" data-es="✦ Continúa Explorando Accesorios" data-en="✦ Continue Exploring Accessories">✦ Continúa Explorando Accesorios</span>
         <div class="rp-companion-links">
-          <button type="button" class="rp-companion-pill" data-go-view="servir" data-go-title="Juegos para Servir">02 • Juegos para Servir (6) →</button>
-          <button type="button" class="rp-companion-pill" data-go-view="miscelaneo" data-go-title="Misceláneo">03 • Misceláneo (9) →</button>
-          <a class="rp-companion-pill" href="/cafe_te_chocolate">04 • Café, Té y Chocolate ↗</a>
+          <button
+            type="button"
+            class="rp-companion-pill"
+            data-go-view="servir"
+            data-go-title="Juegos para Servir"
+            data-go-title-es="Juegos para Servir"
+            data-go-title-en="Serving Sets"
+            data-es="02 • Juegos para Servir (6) →"
+            data-en="02 • Serving Sets (6) →"
+          >02 • Juegos para Servir (6) →</button>
+          <button
+            type="button"
+            class="rp-companion-pill"
+            data-go-view="miscelaneo"
+            data-go-title="Misceláneo"
+            data-go-title-es="Misceláneo"
+            data-go-title-en="Miscellaneous"
+            data-es="03 • Misceláneo (9) →"
+            data-en="03 • Miscellaneous (9) →"
+          >03 • Misceláneo (9) →</button>
+          <a
+            class="rp-companion-pill"
+            href="/cafe_te_chocolate"
+            data-es="04 • Café, Té y Chocolate ↗"
+            data-en="04 • Coffee, Tea &amp; Hot Chocolate ↗"
+          >04 • Café, Té y Chocolate ↗</a>
         </div>
       </div>
 
       <div class="rp-final-box">
-        <div class="rp-final-seal"><img src="rc_images/rp_sello.png" alt="Sello Oficial RP Miracle"></div>
-        <h3>¿Quieres conocer mejor <em>Almacenamiento?</em></h3>
-        <p>Escríbenos y te asesoramos para integrar los Mixing Bowls o los juegos de recipientes a tu hogar.</p>
+        <div class="rp-final-seal">
+          <img
+            src="rc_images/rp_sello.png"
+            alt="Sello Oficial RP Miracle"
+            data-alt-es="Sello Oficial RP Miracle"
+            data-alt-en="RP Miracle Official Seal"
+          >
+        </div>
+        <h3
+          data-html-es="¿Quieres conocer mejor <em>Almacenamiento?</em>"
+          data-html-en="Want to learn more about <em>Storage?</em>"
+        >¿Quieres conocer mejor <em>Almacenamiento?</em></h3>
+        <p
+          data-es="Escríbenos y te asesoramos para integrar los Mixing Bowls o los juegos de recipientes a tu hogar."
+          data-en="Message us for personalized guidance on adding the Mixing Bowls or storage container sets to your home."
+        >Escríbenos y te asesoramos para integrar los Mixing Bowls o los juegos de recipientes a tu hogar.</p>
         <div class="rp-final-actions">
-          <a class="rp-btn-lux-gold" href="/contacto"><span>Solicitar Información</span><span aria-hidden="true">→</span></a>
-          <a class="rp-btn-lux-outline" href="https://wa.me/18183078642?text=Hola,%20deseo%20informaci%C3%B3n%20sobre%20la%20categor%C3%ADa%20Almacenamiento" target="_blank" rel="noopener noreferrer"><span>Hablar por WhatsApp</span></a>
-          <button type="button" class="rp-btn-lux-outline" data-go-view="coleccion"><span>← Volver a Vista General</span></button>
+          <a class="rp-btn-lux-gold" href="/contacto"><span data-es="Solicitar Información" data-en="Request Information">Solicitar Información</span><span aria-hidden="true">→</span></a>
+          <a
+            class="rp-btn-lux-outline"
+            href="https://wa.me/18183078642?text=Hola,%20deseo%20informaci%C3%B3n%20sobre%20la%20categor%C3%ADa%20Almacenamiento"
+            data-href-es="https://wa.me/18183078642?text=Hola,%20deseo%20informaci%C3%B3n%20sobre%20la%20categor%C3%ADa%20Almacenamiento"
+            data-href-en="https://wa.me/18183078642?text=Hello,%20I%20would%20like%20information%20about%20the%20Storage%20category"
+            target="_blank"
+            rel="noopener noreferrer"
+          ><span data-es="Hablar por WhatsApp" data-en="Chat on WhatsApp">Hablar por WhatsApp</span></a>
+          <button type="button" class="rp-btn-lux-outline" data-go-view="coleccion"><span data-es="← Volver a Vista General" data-en="← Back to Overview">← Volver a Vista General</span></button>
         </div>
       </div>
     </section>
